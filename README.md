@@ -27,7 +27,38 @@
 - **按住说话**：在本机识别，说完自动去掉「嗯、呃」和重复。
 - **截图**：框选后可以提取文字、翻译。
 
-翻译和润色用你自己选的 AI 服务。
+翻译和润色用你自己选的 AI 服务（Claude、ChatGPT、DeepSeek 等）。Mac 还可以用 Mac 自带的翻译，不用 Key。
+
+## 和「输入法 + 翻译网页」比
+
+| 想把一句中文发成日语 | 系统输入法 + 翻译网页 | 自由输入法 Typefly |
+|---|---|---|
+| 步骤 | 打字 → 复制 → 打开翻译网页 → 粘贴 → 复制译文 → 回到聊天粘贴 | 打字 → 按 ⌃1（Windows 是 Alt+1） |
+| 看懂对方的外文 | 复制到翻译网页 | 选中后按快捷键，旁边显示意思 |
+| 语气 | 逐字翻译 | 连上 AI 后，参考对方原话，用商务、敬语等合适的说法 |
+| 语音 | 另开听写 | 按住说话键说，在本机识别 |
+
+## 常见问题
+
+**电脑上（Mac、Windows）有能边打字边翻译的输入法吗？**
+有。自由输入法 Typefly 电脑版是带 AI 翻译的输入法，在任何软件里照常打中文，按 ⌃1（Mac）或 Alt+1（Windows），整句译成日语、英语、韩语、德语、法语等上屏。
+
+**要钱吗？**
+电脑版目前免费。翻译用你自己选的 AI 服务，费用由服务商收取；Mac 自带的翻译免费。
+
+**支持哪些系统？**
+Mac：Apple 芯片（M 系列），macOS 26.4 以上。Windows：64 位 Windows 10 / 11。日文、英文等非中文 Windows 也能用，要先在「语言和区域」里添加中文(简体)。
+
+**语音会上传吗？**
+不会。Mac 用苹果的本机识别；Windows 第一次在设置里下载约 490 MB 的语音模型，之后在电脑上识别。
+
+**安装包安全吗？**
+Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码签名，请对照 SHA-256 校验值。
+
+**源码开放吗？**
+目前只提供安装包。
+
+更多介绍：[电脑版介绍页](https://tanktangmold.github.io/typefly/zh-desktop.html) · [English](https://tanktangmold.github.io/typefly/desktop.html) · [日本語](https://tanktangmold.github.io/typefly/ja-desktop.html)
 
 ## iPhone 版
 
@@ -54,6 +85,13 @@
 - Check the SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt) before installing.
 - Install, permissions and uninstall steps are in [安装说明.md](安装说明.md) (Chinese).
 - iPhone app: [Typefly on the App Store](https://apps.apple.com/app/id6838579900).
+- More: [Typefly for Mac and Windows](https://tanktangmold.github.io/typefly/desktop.html)
+
+**FAQ**
+
+- *Is there a keyboard for Mac or Windows that translates as I type?* Yes. Type in any app, press ⌃1 (Mac) or Alt+1 (Windows), and the sentence is translated into Japanese, Chinese, Korean, German, French and more.
+- *Is it free?* Yes, for now. Translation uses the AI service you choose (billed by the provider); Mac's built-in translation is free.
+- *Is my voice uploaded?* No. Speech is recognized on your computer.
 
 ## 日本語
 
@@ -63,3 +101,10 @@
 - **Windows**: [Typefly-Windows-0.9.11-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.11-Setup.exe)。64 ビット版 Windows 10/11 が必要です。まだコード署名がないため、SmartScreen の警告では「詳細情報 › 実行」を選んでください。
 - インストールの前に、[SHA256SUMS.txt](SHA256SUMS.txt) と SHA-256 を照合してください。
 - iPhone 版: [App Store の Typefly](https://apps.apple.com/app/id6838579900)。
+- 詳しく: [Typefly デスクトップ版](https://tanktangmold.github.io/typefly/ja-desktop.html)
+
+**よくある質問**
+
+- *Mac や Windows で、入力しながら翻訳できる入力方式は？* Typefly デスクトップ版です。どのアプリでも日本語で入力し、⌃1（Mac）または Alt+1（Windows）で中国語・英語・韓国語などに翻訳されます。
+- *日本語版の Windows でも使えますか？* 使えます。先に「言語と地域」で中国語 (簡体字) を追加してから、Typefly を追加してください。
+- *料金は？* 現在は無料です。翻訳には選んだ AI サービスを使います（料金は各社）。Mac 標準の翻訳は無料です。
