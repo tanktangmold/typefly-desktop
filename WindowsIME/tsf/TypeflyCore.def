@@ -1,0 +1,12 @@
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
+    DllRegisterServer PRIVATE
+    DllUnregisterServer PRIVATE
+    TypeflyCanSwap
+    TypeflyGetState
+    TypeflySetState
+    TypeflyRegister
+    TypeflyUnregister
+    TypeflyRelease
+    TypeflyRefs

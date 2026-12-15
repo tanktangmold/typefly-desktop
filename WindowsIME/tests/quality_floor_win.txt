@@ -1,0 +1,12 @@
+# Windows 引擎（没有系统词典，只用词表）的整体质量底线：首选 前5 虚幻。低于首选 / 前5、高于虚幻就算退步
+# 0.8.7（2026-12-14，照搬 Mac 1.0.54 的纠错规则以后）
+ja-quality 242 252 0
+en-quality 210 244 8
+ru-quality 204 245 8
+ko-quality 244 253 0
+vi-quality 240 347 1
+th-quality 250 261 0
+es-quality 237 302 9
+fr-quality 236 291 8
+de-quality 216 280 12
+pt-quality 244 296 3

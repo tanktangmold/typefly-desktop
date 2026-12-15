@@ -1,0 +1,81 @@
+pinyin_dict.txt (word<TAB>frequency<TAB>pinyin syllables) is merged from these sources:
+
+1. Android Open Source Project, PinyinIME, jni/data/rawdict_utf16_65105_freq.txt
+   Copyright (C) 2009 The Android Open Source Project. Apache License 2.0.
+2. jieba, jieba/dict.txt (https://github.com/fxsjy/jieba). Copyright (c) 2013 Sun Junyi. MIT License.
+3. phrase-pinyin-data, pinyin.txt and large_pinyin.txt (https://github.com/mozillazg/phrase-pinyin-data). Copyright (c) mozillazg. MIT License.
+4. pinyin-data, pinyin.txt (https://github.com/mozillazg/pinyin-data). Copyright (c) mozillazg. MIT License.
+5. THUOCL: Tsinghua Open Chinese Lexicon (https://github.com/thunlp/THUOCL). Copyright (c) 2018 THUNLP. MIT License.
+   Han Shiyi, Zhang Yuhui, Ma Yunshan, Tu Cunchao, Guo Zhipeng, Liu Zhiyuan, Sun Maosong. THUOCL: Tsinghua Open Chinese Lexicon. 2016.
+6. CC-CEDICT (https://cc-cedict.org/wiki/), published by MDBG (https://www.mdbg.net/chinese/dictionary?page=cc-cedict).
+   Creative Commons Attribution-ShareAlike 4.0 International License. Only words and their pinyin were used.
+7. Titles of Chinese Wikipedia articles (https://zh.wikipedia.org/) by Wikipedia contributors, with pinyin, as published by
+   fcitx5-pinyin-zhwiki (https://github.com/felixonmars/fcitx5-pinyin-zhwiki). Creative Commons Attribution-ShareAlike 4.0
+   International License (https://dumps.wikimedia.org/legal.html). Only titles of articles with at least 100 visits a month
+   in the Chinese Wikipedia clickstream (https://dumps.wikimedia.org/other/clickstream/, CC0) were used; the clickstream
+   was also used for ranking. No article text is included.
+
+Modifications: converted to UTF-8, tone marks removed (ü written as v), rare-character entries removed,
+frequencies of other sources rescaled to the AOSP scale, words whose reading could not be determined were dropped.
+Steps 1-4 are done by tools/build_dict.py, steps 5-7 by tools/extend_pinyin_dict.py.
+
+Additional words and phrases in tools/extra_words.txt, tools/chat_phrases.txt and tools/new_words.txt were written for this app.
+
+License of this file: because it contains material from CC-CEDICT and Wikipedia, pinyin_dict.txt as a whole is
+distributed under the Creative Commons Attribution-ShareAlike 4.0 International License
+(https://creativecommons.org/licenses/by-sa/4.0/). The parts that come from the Apache and MIT licensed sources above
+are also available under those licenses. This license covers only the dictionary file, not the rest of the app.
+
+pinyin_bigram.txt (which words are often used together, and how common words are in everyday speech) was
+counted by tools/build_bigram.swift from the Mandarin sentences of Tatoeba (https://tatoeba.org),
+licensed CC BY 2.0 FR (https://creativecommons.org/licenses/by/2.0/fr/). Only word statistics are
+included, not the sentences.
+
+-------------------------------------------------------------------------------
+THUOCL (MIT License)
+-------------------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2018 THUNLP
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+jieba (MIT License)
+-------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2013 Sun Junyi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

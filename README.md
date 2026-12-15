@@ -55,8 +55,8 @@ Mac：Apple 芯片（M 系列），macOS 26.4 以上。Windows：64 位 Windows 
 **安装包安全吗？**
 Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码签名，请对照 SHA-256 校验值。
 
-**源码开放吗？**
-目前只提供安装包。
+**源码公开吗？**
+公开。个人可以免费使用、阅读、修改、自己编译（包括用在自己的工作里）；商业用途需要另外取得授权，见下面的「源码与许可」。
 
 更多介绍：[电脑版介绍页](https://tanktangmold.github.io/typefly/zh-desktop.html) · [English](https://tanktangmold.github.io/typefly/desktop.html) · [日本語](https://tanktangmold.github.io/typefly/ja-desktop.html)
 
@@ -70,9 +70,34 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 - 语音在本机识别。
 - 截图只在你按快捷键时拍，不存、不上传。
 
-## 第三方许可
+## 源码与许可
 
-安装包里带着词库和语音识别组件，它们的许可证随包附上（`*_LICENSE.txt`）。
+这个仓库公开的是**电脑版**（Mac、Windows）的源码。iPhone 版不在这里，也不公开。
+
+**许可证：[PolyForm Noncommercial 1.0.0](LICENSE.md)，另外给个人一项额外许可。**下面是通俗说明，以 [LICENSE.md](LICENSE.md) 原文为准：
+
+| 用途 | 可以吗 |
+|---|---|
+| 个人下载、安装、使用（包括用在自己的工作和生意往来里） | ✅ 免费 |
+| 阅读源码、学习、修改、自己编译给自己用 | ✅ 免费 |
+| 学校、公益组织、政府机构等非营利组织使用 | ✅ 免费 |
+| 卖它、把它（或改过的版本）打包进收费产品或服务 | ❌ 需要商业授权 |
+| 把源码或改写后的代码用在商业产品、在线服务里 | ❌ 需要商业授权 |
+| 公司给员工或客户统一安装、部署 | ❌ 需要商业授权 |
+
+**商业授权请联系：tank.tang.mold@gmail.com**
+
+词库、词表、whisper.cpp 等第三方部分沿用各自的许可证，不受上面的限制，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+### 自己编译
+
+- **Mac**（Apple 芯片，macOS 26.4 以上，装好 Xcode）：运行 `MacIME/build.sh`。加 `--install` 会装到本机的 `~/Library/Input Methods`。签名、公证要用你自己的 Developer ID（`MacIME/release.sh`）。
+- **Windows**（在 Mac 上交叉编译）：
+  1. 运行 `brew install mingw-w64 makensis`，并在 `~/.dotnet` 装好 .NET 10 SDK；
+  2. 用 `WindowsIME/tools/build_asr.sh <whisper.cpp 源码目录>` 编好语音识别 DLL；
+  3. 运行 `WindowsIME/build.sh`，得到安装程序。
+
+  详见 [WindowsIME/README.md](WindowsIME/README.md)。
 
 ---
 
@@ -85,6 +110,7 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 - Check the SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt) before installing.
 - Install, permissions and uninstall steps are in [安装说明.md](安装说明.md) (Chinese).
 - iPhone app: [Typefly on the App Store](https://apps.apple.com/app/id6838579900).
+- **Source and license**: this repository contains the source of the desktop versions (not the iPhone app). License: [PolyForm Noncommercial 1.0.0](LICENSE.md) plus an additional permission for individuals: anyone may use Typefly for free, including in their own work, and may read, change and build the source for noncommercial purposes. Commercial use (selling or bundling it, using the code in commercial products or services, company-wide deployment) needs a commercial license: tank.tang.mold@gmail.com. Third-party parts keep their own licenses ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 - More: [Typefly for Mac and Windows](https://tanktangmold.github.io/typefly/desktop.html)
 
 **FAQ**
@@ -101,6 +127,7 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 - **Windows**: [Typefly-Windows-0.9.11-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.11-Setup.exe)。64 ビット版 Windows 10/11 が必要です。まだコード署名がないため、SmartScreen の警告では「詳細情報 › 実行」を選んでください。
 - インストールの前に、[SHA256SUMS.txt](SHA256SUMS.txt) と SHA-256 を照合してください。
 - iPhone 版: [App Store の Typefly](https://apps.apple.com/app/id6838579900)。
+- **ソースコードとライセンス**: このリポジトリはデスクトップ版のソースです（iPhone 版は含みません）。[PolyForm Noncommercial 1.0.0](LICENSE.md) に個人向けの追加許諾を付けています。個人は仕事を含めて無料で使え、非営利目的ならソースの閲覧・改変・ビルドもできます。販売・同梱、商用製品やサービスへのコード利用、企業での一括導入には商用ライセンスが必要です（tank.tang.mold@gmail.com）。
 - 詳しく: [Typefly デスクトップ版](https://tanktangmold.github.io/typefly/ja-desktop.html)
 
 **よくある質問**

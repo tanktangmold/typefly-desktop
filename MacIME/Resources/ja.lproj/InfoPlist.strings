@@ -1,0 +1,6 @@
+"CFBundleName" = "Typefly";
+"CFBundleDisplayName" = "Typefly";
+"com.tank.inputmethod.Typefly" = "Typefly";
+"com.tank.inputmethod.Typefly.pinyin" = "Typefly";
+"NSMicrophoneUsageDescription" = "話すキー（初期設定は右 ⌥）を押している間、話した内容を聞き取ります。音声はこの Mac の中だけで認識し、保存・送信しません。";
+"NSSpeechRecognitionUsageDescription" = "話すキーを押して話した内容をこの Mac 上で文字にします（端末内で認識し、音声は外に出ません）。";

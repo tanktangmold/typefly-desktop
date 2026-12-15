@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- 自由输入法的后台程序：AI 翻译 / 润色 / 表情包、设置窗口、拷贝外文显示意思。输入法 DLL 用命名管道找它。
+       在 Mac 上用 EnableWindowsTargeting 编译，发布成一个独立 exe（Windows 上不用装 .NET）。 -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Typefly</AssemblyName>
+    <RootNamespace>Typefly</RootNamespace>
+    <ApplicationIcon>Typefly.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <Version>0.9.10</Version>
+    <Product>Typefly</Product>
+    <Company>Typefly</Company>
+    <Description>自由输入法后台程序</Description>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Typefly.ico" LogicalName="Typefly.ico" />
+    <EmbeddedResource Include="strings.json" LogicalName="strings.json" Condition="Exists('strings.json')" />
+  </ItemGroup>
+
+</Project>

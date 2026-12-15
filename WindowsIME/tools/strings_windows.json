@@ -1,0 +1,992 @@
+{
+  "1. 打开 设置 › 时间和语言 › 语言和区域": {
+    "en": "1. Open Settings › Time & language › Language & region",
+    "ja": "1. 設定 › 時刻と言語 › 言語と地域 を開く",
+    "zh-Hant": "1. 開啟 設定 › 時間與語言 › 語言與地區"
+  },
+  "1–9 或点一下拷贝 · ←→ 选 · Tab 换一批 · Esc 关闭": {
+    "en": "1–9 or click to copy · ←→ select · Tab more · Esc close",
+    "ja": "1–9 かクリックでコピー · ←→ 選ぶ · Tab 別のセット · Esc 閉じる",
+    "zh-Hant": "1–9 或點一下複製 · ←→ 選 · Tab 換一批 · Esc 關閉"
+  },
+  "2. 中文(简体，中国) 右边的「…」› 语言选项": {
+    "en": "2. Next to Chinese (Simplified, China) click \"…\" › Language options",
+    "ja": "2. 中国語 (簡体字、中国) の右の「…」› 言語のオプション",
+    "zh-Hant": "2. 中文(簡體，中國) 右邊的「…」› 語言選項"
+  },
+  "3. 键盘 › 添加键盘 › 自由输入法 Typefly": {
+    "en": "3. Keyboards › Add a keyboard › 自由输入法 Typefly",
+    "ja": "3. キーボード › キーボードの追加 › 自由输入法 Typefly",
+    "zh-Hant": "3. 鍵盤 › 新增鍵盤 › 自由输入法 Typefly"
+  },
+  "AI 不肯回答这个问题": {
+    "en": "The AI declined to answer this",
+    "ja": "AI がこの質問への回答を断りました",
+    "zh-Hant": "AI 不肯回答這個問題"
+  },
+  "AI 画图要先接上 AI 服务：右键任务栏的「中」› 设置": {
+    "en": "AI drawing needs an AI service: right-click 中 on the taskbar › Settings",
+    "ja": "AI で描くには AI サービスの設定が必要です：タスクバーの「中」を右クリック › 設定",
+    "zh-Hant": "AI 畫圖要先接上 AI 服務：在工作列的「中」按右鍵 › 設定"
+  },
+  "AI 的回答太长，被截断了": {
+    "en": "The AI's answer was too long and got cut off",
+    "ja": "AI の回答が長すぎて途中で切れました",
+    "zh-Hant": "AI 的回答太長，被截斷了"
+  },
+  "AI 的回答看不懂，再试一次？": {
+    "en": "Couldn't read the AI's answer. Try again?",
+    "ja": "AI の回答を読み取れませんでした。もう一度試しますか？",
+    "zh-Hant": "看不懂 AI 的回答，再試一次？"
+  },
+  "ChatGPT 连接已失效：右键任务栏的「中」› 设置，重新连接 ChatGPT": {
+    "en": "The ChatGPT connection has expired: right-click 中 on the taskbar › Settings and connect ChatGPT again",
+    "ja": "ChatGPT の接続が切れました：タスクバーの「中」を右クリック › 設定 で ChatGPT に接続し直してください",
+    "zh-Hant": "ChatGPT 連線已失效：在工作列的「中」按右鍵 › 設定，重新連接 ChatGPT"
+  },
+  "Ctrl+. 随时切换。数字、字母后面的点保持半角：3.14、example.com": {
+    "en": "Ctrl+. switches any time. A dot after a digit or letter stays half-width: 3.14, example.com",
+    "ja": "Ctrl+. でいつでも切り替え。数字や英字のあとのピリオドは半角のまま：3.14、example.com",
+    "zh-Hant": "Ctrl+. 隨時切換。數字、字母後面的點保持半形：3.14、example.com"
+  },
+  "F6～F10 打日文时用来换假名，不能拿来按住说话": {
+    "en": "F6–F10 convert kana when typing Japanese, so they can't be the talk key",
+    "ja": "F6～F10 は日本語入力のかな変換に使うため、押して話すキーにはできません",
+    "zh-Hant": "F6～F10 打日文時用來換假名，不能拿來按住說話"
+  },
+  "Shift 用来换输入语言，不能拿来按住说话": {
+    "en": "Shift switches input languages, so it can't be the talk key",
+    "ja": "Shift は入力言語の切り替えに使うため、押して話すキーにはできません",
+    "zh-Hant": "Shift 用來換輸入語言，不能拿來按住說話"
+  },
+  "Windows 桌面用管理员身份在跑，翻译键在各个程序里都拦不到：请重启电脑": {
+    "en": "The Windows desktop is running as administrator, so the translate keys can't be caught in any app: please restart the computer",
+    "ja": "Windows のデスクトップが管理者として動いているため、どのアプリでも翻訳キーを受け取れません：パソコンを再起動してください",
+    "zh-Hant": "Windows 桌面用系統管理員身分在跑，翻譯鍵在各個程式裡都攔不到：請重新開機"
+  },
+  "Windows 连按 5 次 Shift 会弹出「你想启用粘滞键吗？」。点这里只关掉这个快捷方式（Windows 设置 › 辅助功能 › 键盘 › 粘滞键的键盘快捷方式），粘滞键本身和其他设置都不变，以后可以在那里再打开。": {
+    "en": "Pressing Shift 5 times in a row makes Windows ask \"Do you want to turn on Sticky Keys?\". Click here to turn off only that shortcut (Windows Settings › Accessibility › Keyboard › Keyboard shortcut for Sticky keys). Sticky Keys itself and all other settings stay as they are, and you can turn the shortcut back on there.",
+    "ja": "Shift を 5 回続けて押すと、Windows が「固定キー機能を有効にしますか？」と表示します。ここをクリックすると、このショートカットだけをオフにします（Windows の設定 › アクセシビリティ › キーボード › 固定キーのキーボード ショートカット）。固定キー機能そのものや他の設定は変わらず、あとでそこから再びオンにできます。",
+    "zh-Hant": "Windows 連按 5 次 Shift 會彈出「你要開啟相黏鍵嗎？」。點這裡只關掉這個快速鍵（Windows 設定 › 協助工具 › 鍵盤 › 相黏鍵的鍵盤快速鍵），相黏鍵本身和其他設定都不變，以後可以在那裡再開啟。"
+  },
+  "Windows 键留给系统，不能拿来按住说话": {
+    "en": "The Windows key belongs to the system and can't be the talk key",
+    "ja": "Windows キーはシステム用のため、押して話すキーにはできません",
+    "zh-Hant": "Windows 鍵留給系統，不能拿來按住說話"
+  },
+  "iPhone 版自由输入法 Typefly：在微信、WhatsApp、LINE 里用母语打字，直接发外文。": {
+    "en": "Typefly for iPhone: type in your own language in WhatsApp, LINE or WeChat and send it in theirs.",
+    "ja": "iPhone 版 Typefly：LINE や WhatsApp、WeChat で母語のまま打って、外国語で送れます。",
+    "zh-Hant": "iPhone 版自由輸入法 Typefly：在微信、WhatsApp、LINE 裡用母語打字，直接發外文。"
+  },
+  "{0}的意思": {
+    "en": "Meaning of the {0} text",
+    "ja": "{0}の意味",
+    "zh-Hant": "{0}的意思"
+  },
+  "{0}：译成输入语言列表里写着这个键的语言（15 分钟内选过对方的话就写成回复）· {1}：润色（打字时、刚打完一句、选中一段都行）· 选中一段连按两下 Ctrl：译成键号最小、不是这段字的语言\nTab：有候选时选下一个（⇧Tab 上一个），没在打字时照常给程序 · `：把这句做成表情包\n选中外文连按两下 Ctrl+C：看中文意思\nShift：轮流换打开的输入语言 · Esc：清掉正在打的、翻译途中取消\n按住{2}：语音输入 · {3}：截图": {
+    "en": "{0}: translate into the input language that shows this key (a reply, if you selected their message in the last 15 minutes) · {1}: polish (while typing, right after a sentence, or on a selection) · Select text and press Ctrl twice: translate into the language with the lowest key that isn't the text's own\nTab: next candidate (⇧Tab: previous); when you're not typing it goes to the app · `: make this sentence a sticker\nSelect foreign text and press Ctrl+C twice: see the meaning\nShift: cycle through the input languages you switched on · Esc: clear what you're typing, or cancel a translation\nHold {2}: voice input · {3}: screenshot",
+    "ja": "{0}：入力言語の一覧でそのキーが書かれた言語に翻訳（15 分以内に相手のメッセージを選択していれば返信を作成）· {1}：推敲（入力中、一文を打った直後、選択中どれでも）· 選択して Ctrl を 2 回：キー番号がいちばん小さい、その文と違う言語に翻訳\nTab：候補があれば次の候補（⇧Tab で前の候補）、入力中でなければアプリへ · `：この文でスタンプを作る\n外国語を選択して Ctrl+C を 2 回：意味を表示\nShift：オンにした入力言語を順番に切り替え · Esc：入力中の文字を消す、翻訳を取り消す\n{2} 長押し：音声入力 · {3}：スクリーンショット",
+    "zh-Hant": "{0}：譯成輸入語言列表裡寫著這個鍵的語言（15 分鐘內選過對方的話就寫成回覆）· {1}：潤飾（打字時、剛打完一句、選取一段都行）· 選取一段連按兩下 Ctrl：譯成鍵號最小、不是這段字的語言\nTab：有候選時選下一個（⇧Tab 上一個），沒在打字時照常交給程式 · `：把這句做成表情包\n選取外文連按兩下 Ctrl+C：看中文意思\nShift：輪流換開啟的輸入語言 · Esc：清掉正在打的、翻譯途中取消\n按住{2}：語音輸入 · {3}：截圖"
+  },
+  "、": {
+    "en": ", ",
+    "ja": "、",
+    "zh-Hant": "、"
+  },
+  "「{0}」用管理员身份开着，翻译键在里面拦不到：关掉它再正常打开（不要选「以管理员身份运行」）": {
+    "en": "“{0}” is running as administrator, so the translate keys can't be caught there: close it and open it normally (not “Run as administrator”)",
+    "ja": "「{0}」が管理者として開いているため、その中では翻訳キーを受け取れません：閉じて普通に開き直してください（「管理者として実行」は選ばない）",
+    "zh-Hant": "「{0}」用系統管理員身分開著，翻譯鍵在裡面攔不到：關掉它再正常打開（不要選「以系統管理員身分執行」）"
+  },
+  "一键修复": {
+    "en": "One-click repair",
+    "ja": "ワンクリック修復",
+    "zh-Hant": "一鍵修復"
+  },
+  "下载的文件不完整，请再下一次": {
+    "en": "The downloaded file is incomplete. Please download again",
+    "ja": "ダウンロードしたファイルが不完全です。もう一度ダウンロードしてください",
+    "zh-Hant": "下載的檔案不完整，請再下載一次"
+  },
+  "下载语音模型": {
+    "en": "Download speech model",
+    "ja": "音声モデルをダウンロード",
+    "zh-Hant": "下載語音模型"
+  },
+  "不用": {
+    "en": "Off",
+    "ja": "なし",
+    "zh-Hant": "不用"
+  },
+  "中": {
+    "en": "Medium",
+    "ja": "中",
+    "zh-Hant": "中"
+  },
+  "中文简体": {
+    "en": "Simplified Chinese",
+    "ja": "中国語（簡体字）",
+    "zh-Hant": "中文簡體"
+  },
+  "中文繁体": {
+    "en": "Traditional Chinese",
+    "ja": "中国語（繁体字）",
+    "zh-Hant": "中文繁體"
+  },
+  "中文（简体）": {
+    "en": "Chinese (Simplified)",
+    "ja": "中国語（簡体字）",
+    "zh-Hant": "中文（簡體）"
+  },
+  "中文（繁体）": {
+    "en": "Chinese (Traditional)",
+    "ja": "中国語（繁体字）",
+    "zh-Hant": "中文（繁體）"
+  },
+  "以后新打开的程序都用自由输入法 Typefly。已经开着的程序按 Win + 空格，选「自由输入法 Typefly」。": {
+    "en": "Apps you open from now on use Typefly. In apps already open, press Win + Space and choose Typefly.",
+    "ja": "これから開くアプリはTypeflyを使います。開いているアプリでは Win + スペースで「Typefly」を選んでください。",
+    "zh-Hant": "以後新開的程式都用自由輸入法 Typefly。已經開著的程式按 Win + 空白鍵，選「自由輸入法 Typefly」。"
+  },
+  "会做这些：\n· 翻译键、润色键回到默认（Alt+1、Alt+2…、Alt+`）\n· 删掉旧版本留下的设置\n· 卡片位置回到默认\n· 重启后台程序（几秒钟）\n\n不会动：常用词、AI 服务设置和 Key、输入语言开关、说话风格、用量记录。\n\n现在修复吗？": {
+    "en": "This will:\n· Reset the translate and polish keys (Alt+1, Alt+2…, Alt+`)\n· Delete settings left by old versions\n· Put cards back in their default place\n· Restart the background app (a few seconds)\n\nNot touched: learned words, AI service settings and key, input language switches, writing style, usage records.\n\nRepair now?",
+    "ja": "次のことをします：\n· 翻訳キーと推敲キーを既定に戻す（Alt+1、Alt+2…、Alt+`）\n· 古いバージョンが残した設定を消す\n· カードの位置を既定に戻す\n· バックグラウンドのアプリを再起動（数秒）\n\n変えないもの：よく使う語、AI サービスの設定とキー、入力言語のスイッチ、話し方、使用記録。\n\n今すぐ修復しますか？",
+    "zh-Hant": "會做這些：\n· 翻譯鍵、潤色鍵回到預設（Alt+1、Alt+2…、Alt+`）\n· 刪掉舊版本留下的設定\n· 卡片位置回到預設\n· 重新啟動背景程式（幾秒鐘）\n\n不會動：常用詞、AI 服務設定和 Key、輸入語言開關、說話風格、用量紀錄。\n\n現在修復嗎？"
+  },
+  "俄文、韩文、泰文按这种语言的标准键位打（俄文 ЙЦУКЕН、韩文两班式、泰文 Kedmanee），越南文用 Telex（aa = â，s = 声调），葡萄牙文和 Windows 的美式国际键盘一样用死键（' a = á，~ a = ã，' c = ç，' 空格 = '）。打的词下面有候选，空格上屏，拼错了会帮你改。": {
+    "en": "Russian, Korean and Thai use each language's standard layout (Russian ЙЦУКЕН, Korean 2-Set, Thai Kedmanee); Vietnamese uses Telex (aa = â, s = tone); Portuguese uses dead keys like Windows' US-International keyboard (' a = á, ~ a = ã, ' c = ç, ' Space = '). Suggestions appear under the word; Space enters it, and misspellings are fixed for you.",
+    "ja": "ロシア語・韓国語・タイ語はその言語の標準配列（ロシア語 ЙЦУКЕН、韓国語 2ボル式、タイ語 Kedmanee）、ベトナム語は Telex（aa = â、s = 声調）、ポルトガル語は Windows の米国-インターナショナル配列と同じデッドキー（' a = á、~ a = ã、' c = ç、' スペース = '）で入力します。単語の下に候補が出て、スペースで確定。つづりの間違いは自動で直します。",
+    "zh-Hant": "俄文、韓文、泰文按這種語言的標準鍵位打（俄文 ЙЦУКЕН、韓文兩班式、泰文 Kedmanee），越南文用 Telex（aa = â，s = 聲調），葡萄牙文和 Windows 的美式國際鍵盤一樣用死鍵（' a = á，~ a = ã，' c = ç，' 空白 = '）。打的詞下面有候選，空白鍵上屏，拼錯了會幫你改。"
+  },
+  "俄文、韩文、越南文、西班牙文、法文、德文、葡萄牙文词表": {
+    "en": "Russian, Korean, Vietnamese, Spanish, French, German and Portuguese word lists",
+    "ja": "ロシア語・韓国語・ベトナム語・スペイン語・フランス語・ドイツ語・ポルトガル語の単語リスト",
+    "zh-Hant": "俄文、韓文、越南文、西班牙文、法文、德文、葡萄牙文詞表"
+  },
+  "俄文（ЙЦУКЕН）": {
+    "en": "Russian (ЙЦУКЕН)",
+    "ja": "ロシア語（ЙЦУКЕН）",
+    "zh-Hant": "俄文（ЙЦУКЕН）"
+  },
+  "保存 Ctrl+S": {
+    "en": "Save Ctrl+S",
+    "ja": "保存 Ctrl+S",
+    "zh-Hant": "儲存 Ctrl+S"
+  },
+  "候选条": {
+    "en": "Candidate bar",
+    "ja": "候補バー",
+    "zh-Hant": "候選列"
+  },
+  "先在设置里下载语音模型": {
+    "en": "Download the speech model in Settings first",
+    "ja": "先に設定で音声モデルをダウンロードしてください",
+    "zh-Hant": "先在設定裡下載語音模型"
+  },
+  "先填 API Key": {
+    "en": "Enter the API key first",
+    "ja": "先に API キーを入力してください",
+    "zh-Hant": "請先填 API Key"
+  },
+  "关": {
+    "en": "Off",
+    "ja": "オフ",
+    "zh-Hant": "關"
+  },
+  "关掉“按 5 次 Shift 弹出粘滞键”": {
+    "en": "Turn off \"press Shift 5 times for Sticky Keys\"",
+    "ja": "「Shift を 5 回押すと固定キー」をオフにする",
+    "zh-Hant": "關掉「按 5 次 Shift 彈出相黏鍵」"
+  },
+  "关掉后这个键还给别的程序；任务栏「中」的菜单里、下面的「现在截图」照样能截": {
+    "en": "When off, the key is left to other apps; you can still take a screenshot from the taskbar input menu or \"Take a screenshot now\" below",
+    "ja": "オフにするとこのキーはほかのアプリに戻ります。タスクバーの入力メニューや下の「今すぐスクリーンショット」からは撮れます",
+    "zh-Hant": "關掉後這個鍵還給別的程式；工作列「中」的選單裡、下面的「現在截圖」照樣能截"
+  },
+  "内置 {0} 种输入语言。打开开关就是添加这种输入法，打字时单按 Shift 按下面的顺序轮流切换。右边的键是「译成这种语言」的快捷键，点它再按新的组合键就能改；关着的语言打开开关就能用，会自动分到一个空着的键。": {
+    "en": "{0} input languages are built in. Switching one on adds it as an input method; while typing, a single Shift cycles through them in the order below. The key on the right is the shortcut that translates into that language: click it and press a new key combination to change it. A language that is off is ready as soon as you switch it on, and it gets the next free key.",
+    "ja": "{0} 種類の入力言語が組み込まれています。スイッチをオンにするとその入力方式が追加され、入力中に Shift を単独で押すと下の順に切り替わります。右側のキーは「この言語に翻訳」のショートカットで、クリックして新しい組み合わせを押すと変更できます。オフの言語はスイッチをオンにするとすぐ使え、空いているキーが自動で割り当てられます。",
+    "zh-Hant": "內建 {0} 種輸入語言。打開開關就是新增這種輸入法，打字時單按 Shift 按下面的順序輪流切換。右邊的鍵是「譯成這種語言」的快速鍵，點它再按新的組合鍵就能改；關著的語言打開開關就能用，會自動分到一個空著的鍵。"
+  },
+  "出错了：{0}": {
+    "en": "Something went wrong: {0}",
+    "ja": "エラー：{0}",
+    "zh-Hant": "出錯了：{0}"
+  },
+  "刚才打字的程序里还是旧版输入法 {0}：切到别的窗口再切回来就换成新版": {
+    "en": "The app you just typed in still has the old keyboard {0}: switch to another window and back to load the new one",
+    "ja": "さっき入力したアプリではまだ古い入力法 {0} が動いています：別のウインドウに切り替えて戻ると新しい版になります",
+    "zh-Hant": "剛才打字的程式裡還是舊版輸入法 {0}：切到別的視窗再切回來就換成新版"
+  },
+  "删掉语音模型？按住说话要再下载才能用": {
+    "en": "Delete the speech model? Hold-to-talk needs it downloaded again",
+    "ja": "音声モデルを削除しますか？押したまま話すには再ダウンロードが必要です",
+    "zh-Hant": "刪掉語音模型？按住說話要再下載才能用"
+  },
+  "删除语音模型": {
+    "en": "Delete speech model",
+    "ja": "音声モデルを削除",
+    "zh-Hant": "刪除語音模型"
+  },
+  "别的输入法": {
+    "en": "Another input method",
+    "ja": "別の入力方式",
+    "zh-Hant": "別的輸入法"
+  },
+  "加好后按 Win + 空格，选「自由输入法 Typefly」就能用。": {
+    "en": "Then press Win + Space and pick 自由输入法 Typefly.",
+    "ja": "追加したら Win + スペースで「自由输入法 Typefly」を選ぶと使えます。",
+    "zh-Hant": "加好後按 Win + 空白鍵，選「自由输入法 Typefly」就能用。"
+  },
+  "去掉嗯、呃、重复和说错改口的地方，改掉明显听错的字，不改意思。会多用一次 AI（用上面选的 AI 服务）；没填 AI 时原样上屏": {
+    "en": "Removes ums, repeats and self-corrections and fixes obvious mishearings without changing the meaning. Uses AI one more time (the AI service above); without AI the text goes in as is",
+    "ja": "「えー」「あの」、繰り返し、言い直しを取り除き、明らかな聞き間違いを直します。意味は変えません。AI を 1 回多く使います（上で選んだ AI）。AI 未設定ならそのまま入力",
+    "zh-Hant": "去掉嗯、呃、重複和說錯改口的地方，改掉明顯聽錯的字，不改意思。會多用一次 AI（用上面選的 AI 服務）；沒填 AI 時原樣上屏"
+  },
+  "取消下载": {
+    "en": "Cancel download",
+    "ja": "ダウンロードを中止",
+    "zh-Hant": "取消下載"
+  },
+  "只在你按回车翻译、选润色风格、做表情包、拷贝外文时发送。Key 用你的 Windows 账号加密，存在这台电脑上。": {
+    "en": "Text is sent only when you press Enter to translate, pick a polish style, make stickers or copy foreign text. Keys are encrypted with your Windows account and stay on this PC.",
+    "ja": "送信するのは、Enter で翻訳するとき、整えるスタイルを選んだとき、スタンプを作るとき、外国語をコピーしたときだけです。キーは Windows アカウントで暗号化してこの PC に保存します。",
+    "zh-Hant": "只在你按 Enter 翻譯、選潤飾風格、做貼圖、複製外文時傳送。Key 用你的 Windows 帳號加密，存在這台電腦上。"
+  },
+  "右 Alt": {
+    "en": "Right Alt",
+    "ja": "右 Alt",
+    "zh-Hant": "右 Alt"
+  },
+  "右 Ctrl": {
+    "en": "Right Ctrl",
+    "ja": "右 Ctrl",
+    "zh-Hant": "右 Ctrl"
+  },
+  "同意发送": {
+    "en": "Consent",
+    "ja": "送信への同意",
+    "zh-Hant": "同意傳送"
+  },
+  "后台程序还是 {0}，新装的是 {1}：点「一键修复」重启它": {
+    "en": "The background app is still {0}, but {1} is installed: click “One-click repair” to restart it",
+    "ja": "バックグラウンドのアプリはまだ {0}、インストールされたのは {1} です：「ワンクリック修復」で再起動してください",
+    "zh-Hant": "背景程式還是 {0}，新裝的是 {1}：點「一鍵修復」重新啟動它"
+  },
+  "在聊天窗口里选中对方的话，再到输入框打你想回的意思，按 {0}：照对方的话写成回复，语言看你按的键（点「回复」就用对方的语言）。15 分钟内有效，再晚就照常翻译，对方的话只当参考": {
+    "en": "Select their message in a chat window, then type what you want to say in the input box and press {0}: Typefly writes a reply based on their message, in the language of the key you pressed (clicking 回复 uses their language). Works for 15 minutes; after that it translates as usual and only uses their message as background.",
+    "ja": "チャット画面で相手のメッセージを選択し、入力欄に返したい内容を入力して {0} を押すと、相手のメッセージをふまえて、押したキーの言語で返信を作ります（「回复」をクリックすると相手の言語）。15 分間有効で、それ以降はふつうに翻訳し、相手のメッセージは参考にするだけです。",
+    "zh-Hant": "在聊天視窗裡選取對方的話，再到輸入框打你想回的意思，按 {0}：照對方的話寫成回覆，語言看你按的鍵（點「回覆」就用對方的語言）。15 分鐘內有效，再晚就照常翻譯，對方的話只當參考"
+  },
+  "复制": {
+    "en": "Copy",
+    "ja": "コピー",
+    "zh-Hant": "複製"
+  },
+  "大": {
+    "en": "Large",
+    "ja": "大",
+    "zh-Hant": "大"
+  },
+  "大小": {
+    "en": "Size",
+    "ja": "サイズ",
+    "zh-Hant": "大小"
+  },
+  "完成：拷贝到剪贴板 Enter": {
+    "en": "Done: copy to clipboard Enter",
+    "ja": "完了：クリップボードにコピー Enter",
+    "zh-Hant": "完成：複製到剪貼簿 Enter"
+  },
+  "小": {
+    "en": "Small",
+    "ja": "小",
+    "zh-Hant": "小"
+  },
+  "屏幕向导是自由输入法 Typefly的扩展，要另外装：解压 Typefly-Guide-Windows 压缩包，双击里面的「安装屏幕向导.cmd」。": {
+    "en": "The Screen Guide is a Typefly extension installed separately: unzip Typefly-Guide-Windows and double-click “安装屏幕向导.cmd” inside.",
+    "ja": "画面ガイドは Typefly の拡張機能で、別にインストールします：Typefly-Guide-Windows の zip を展開し、中の「安装屏幕向导.cmd」をダブルクリックしてください。",
+    "zh-Hant": "螢幕嚮導是自由輸入法 Typefly的擴充功能，要另外安裝：解壓縮 Typefly-Guide-Windows 壓縮檔，按兩下裡面的「安装屏幕向导.cmd」。"
+  },
+  "屏幕向导还没装": {
+    "en": "The Screen Guide isn't installed",
+    "ja": "画面ガイドはまだインストールされていません",
+    "zh-Hant": "螢幕嚮導還沒安裝"
+  },
+  "左边的 Ctrl、Alt 组合键常用，不能拿来按住说话": {
+    "en": "Left Ctrl and Alt are used for shortcuts, so they can't be the talk key",
+    "ja": "左の Ctrl・Alt はショートカットに使うため、押して話すキーにはできません",
+    "zh-Hant": "左邊的 Ctrl、Alt 組合鍵常用，不能拿來按住說話"
+  },
+  "已下载 · {0} MB": {
+    "en": "Downloaded · {0} MB",
+    "ja": "ダウンロード済み · {0} MB",
+    "zh-Hant": "已下載 · {0} MB"
+  },
+  "已取消": {
+    "en": "Cancelled",
+    "ja": "キャンセルしました",
+    "zh-Hant": "已取消"
+  },
+  "已复制": {
+    "en": "Copied",
+    "ja": "コピーしました",
+    "zh-Hant": "已複製"
+  },
+  "已复制，Ctrl+V 粘贴": {
+    "en": "Copied. Paste with Ctrl+V",
+    "ja": "コピーしました。Ctrl+V で貼り付け",
+    "zh-Hant": "已複製，Ctrl+V 貼上"
+  },
+  "已设成默认输入法": {
+    "en": "Set as the default input method",
+    "ja": "既定の入力方式にしました",
+    "zh-Hant": "已設成預設輸入法"
+  },
+  "帮助": {
+    "en": "Help",
+    "ja": "ヘルプ",
+    "zh-Hant": "說明"
+  },
+  "德文": {
+    "en": "German",
+    "ja": "ドイツ語",
+    "zh-Hant": "德文"
+  },
+  "快捷键不灵、卡片位置不对、升级后有奇怪的问题时用：快捷键回到默认（Alt+数字、Alt+`），删掉旧版本留下的设置，重启后台程序。不动常用词、AI 设置和 Key、输入语言开关、用量记录。": {
+    "en": "Use it when shortcuts don't work, cards show up in the wrong place, or something is odd after an update: resets the shortcuts (Alt+number, Alt+`), deletes settings left by old versions and restarts the background app. Learned words, AI settings and key, input language switches and usage records stay.",
+    "ja": "ショートカットが効かない、カードの位置がおかしい、更新後に変なときに：ショートカットを既定（Alt+数字、Alt+`）に戻し、古いバージョンの設定を消して、バックグラウンドのアプリを再起動します。よく使う語、AI 設定とキー、入力言語のスイッチ、使用記録はそのままです。",
+    "zh-Hant": "快捷鍵不靈、卡片位置不對、升級後有奇怪的問題時用：快捷鍵回到預設（Alt+數字、Alt+`），刪掉舊版本留下的設定，重新啟動背景程式。不動常用詞、AI 設定和 Key、輸入語言開關、用量紀錄。"
+  },
+  "截图保存到": {
+    "en": "Save screenshots to",
+    "ja": "スクリーンショットの保存先",
+    "zh-Hant": "截圖儲存到"
+  },
+  "截图快捷键": {
+    "en": "Screenshot shortcut",
+    "ja": "スクリーンショットのショートカット",
+    "zh-Hant": "截圖快速鍵"
+  },
+  "截图键 {0} 被别的程序占用了：在设置 › 截图 里换一个键": {
+    "en": "The screenshot key {0} is taken by another app: choose another key in Settings › Screenshot",
+    "ja": "スクリーンショットキー {0} はほかのアプリが使っています：設定 › スクリーンショット で別のキーにしてください",
+    "zh-Hant": "截圖鍵 {0} 被別的程式佔用了：在設定 › 截圖 裡換一個鍵"
+  },
+  "打不开浏览器，请检查 Windows 的默认浏览器设置": {
+    "en": "Couldn't open the browser. Check the default browser setting in Windows",
+    "ja": "ブラウザを開けません。Windows の既定のブラウザ設定を確認してください",
+    "zh-Hant": "打不開瀏覽器，請檢查 Windows 的預設瀏覽器設定"
+  },
+  "打中文时不是用自由输入法 Typefly，看不到「译成日文」按钮。点这里改成自由输入法 Typefly": {
+    "en": "Chinese typing isn't using Typefly, so the Translate buttons don't appear. Click to make Typefly the default",
+    "ja": "中国語入力がTypeflyではないため、「日本語に翻訳」ボタンが出ません。ここをクリックして既定にします",
+    "zh-Hant": "打中文時不是用自由輸入法 Typefly，看不到「譯成日文」按鈕。點這裡改成自由輸入法 Typefly"
+  },
+  "打字时候选条上、刚打完一句时出「译」「润」按钮。不开也能用快捷键": {
+    "en": "Shows 译 / 润 buttons on the candidate bar and after a sentence. Shortcuts work either way",
+    "ja": "入力中の候補バーと、文を打ち終えたときに「译」「润」ボタンを出します。オフでもショートカットは使えます",
+    "zh-Hant": "打字時候選列上、剛打完一句時出「譯」「潤」按鈕。不開也能用快速鍵"
+  },
+  "打开后自动分键": {
+    "en": "Gets a key when turned on",
+    "ja": "オンにするとキーが割り当てられます",
+    "zh-Hant": "打開後自動分鍵"
+  },
+  "打开语言和区域设置": {
+    "en": "Open Language & region settings",
+    "ja": "「言語と地域」の設定を開く",
+    "zh-Hant": "開啟語言與地區設定"
+  },
+  "打英文时下面出单词，空格上屏，拼错了帮你改。关掉后字母直接打出去，和系统英文键盘一样。数字、@、点后面的字母（账号、邮箱）总是原样打，密码框里不出联想": {
+    "en": "While typing English, words appear below; Space inserts and fixes typos. Turn off to type letters directly, like the system English keyboard. Letters after digits, @ or a dot (accounts, emails) are always typed as is, and password boxes never show suggestions.",
+    "ja": "英語を入力すると下に単語が出て、スペースで確定、つづりの間違いも直します。オフにすると、システムの英語キーボードと同じく文字をそのまま入力します。数字・@・ドットの後の文字（アカウント、メール）は常にそのまま入力され、パスワード欄では候補を出しません。",
+    "zh-Hant": "打英文時下面出單字，空格上屏，拼錯了幫你改。關掉後字母直接打出去，和系統英文鍵盤一樣。數字、@、點後面的字母（帳號、郵件）總是原樣打，密碼框裡不出聯想"
+  },
+  "找不到在哪？（屏幕向导）": {
+    "en": "Can't find it? (Screen Guide)",
+    "ja": "見つからない？（画面ガイド）",
+    "zh-Hant": "找不到在哪？（螢幕嚮導）"
+  },
+  "把 AI 写好的外文再翻回母语给你看（不上屏），发之前一眼看出它说了什么、语气对不对。每次多用一次 AI": {
+    "en": "Translates the AI-written text back into your language (not typed in), so before sending you can see at a glance what it says and whether the tone is right. Uses one more AI request each time.",
+    "ja": "AI が書いた外国語を母語に訳し戻して見せます（入力はされません）。送る前に、何と書いてあるか、口調が合っているかがひと目でわかります。毎回 AI を 1 回多く使います。",
+    "zh-Hant": "把 AI 寫好的外文再翻回母語給你看（不上屏），發之前一眼看出它說了什麼、語氣對不對。每次多用一次 AI"
+  },
+  "拷贝失败：剪贴板被别的程序占用，请再试一次": {
+    "en": "Couldn't copy: another app is using the clipboard. Please try again",
+    "ja": "コピーできません：ほかのアプリがクリップボードを使用中です。もう一度お試しください",
+    "zh-Hant": "複製失敗：剪貼簿被別的程式占用，請再試一次"
+  },
+  "按 Ctrl + V 粘贴，再按回车发出去": {
+    "en": "Press Ctrl + V to paste, then Enter to send",
+    "ja": "Ctrl + V で貼り付けて、Enter で送信",
+    "zh-Hant": "按 Ctrl + V 貼上，再按 Enter 傳出去"
+  },
+  "按 {0} 或点「现在截图」：点一下选窗口，或拖出一块。能画框、箭头、马赛克、写字，提取文字、翻译、钉在屏幕上。Enter 拷贝，Ctrl+S 保存，Esc 退出。": {
+    "en": "Press {0} or click \"Take a screenshot now\": click a window or drag an area. Draw boxes, arrows, mosaic or text; extract text, translate, pin it on screen. Enter copies, Ctrl+S saves, Esc exits.",
+    "ja": "{0} を押すか「今すぐスクリーンショット」：ウィンドウをクリックするか範囲をドラッグ。枠・矢印・モザイク・文字を描き、文字の抽出、翻訳、画面にピン留め。Enter でコピー、Ctrl+S で保存、Esc で終了。",
+    "zh-Hant": "按 {0} 或點「現在截圖」：點一下選視窗，或拖出一塊。能畫框、箭頭、馬賽克、寫字，擷取文字、翻譯、釘在螢幕上。Enter 複製，Ctrl+S 儲存，Esc 退出。"
+  },
+  "按一个键…": {
+    "en": "Press a key…",
+    "ja": "キーを押してください…",
+    "zh-Hant": "按一個鍵…"
+  },
+  "按住{0}": {
+    "en": "Hold {0}",
+    "ja": "{0} 長押し",
+    "zh-Hant": "按住{0}"
+  },
+  "按住{0} 说话，松开就上屏到光标处。按住时按别的键、或按 Esc 取消；短按照常用": {
+    "en": "Hold {0} and talk; release to type it at the cursor. Press another key or Esc while holding to cancel; a short press works as usual",
+    "ja": "{0} を押したまま話し、離すとカーソル位置に入力。押している間にほかのキーか Esc でキャンセル。短く押すと通常どおり",
+    "zh-Hant": "按住{0} 說話，放開就上屏到游標處。按住時按別的鍵、或按 Esc 取消；短按照常用"
+  },
+  "按住说话的键": {
+    "en": "Hold-to-talk key",
+    "ja": "押して話すキー",
+    "zh-Hant": "按住說話的鍵"
+  },
+  "按新的快捷键…": {
+    "en": "Press the new shortcut…",
+    "ja": "新しいショートカットを押してください…",
+    "zh-Hant": "按新的快速鍵…"
+  },
+  "按每次调用返回的 tokens 记账，Claude 按官方价估算，其他服务商按你填的单价。ChatGPT 订阅走套餐额度，不另外收费。实际以服务商账单为准。": {
+    "en": "Counted from the tokens each call reports. Claude uses official prices; other providers use the prices you enter. A ChatGPT subscription uses your plan's quota at no extra cost. Your provider's bill is what counts.",
+    "ja": "呼び出しごとに返る tokens で集計します。Claude は公式価格、ほかのサービスは入力した単価で見積もります。ChatGPT サブスクはプランの枠内で追加料金はありません。実際の金額はサービスの請求書をご確認ください。",
+    "zh-Hant": "按每次呼叫回傳的 tokens 記帳，Claude 按官方價估算，其他服務商按你填的單價。ChatGPT 訂閱走方案額度，不另外收費。實際以服務商帳單為準。"
+  },
+  "按钮上写快捷键": {
+    "en": "Show shortcuts on buttons",
+    "ja": "ボタンにショートカットを表示",
+    "zh-Hant": "按鈕上寫快速鍵"
+  },
+  "撤销 Ctrl+Z": {
+    "en": "Undo Ctrl+Z",
+    "ja": "取り消す Ctrl+Z",
+    "zh-Hant": "復原 Ctrl+Z"
+  },
+  "改键时按退格 = 不用这个键。在任何 App 里选中一段字也能按语言键：能改的地方直接换成译文，只读的在旁边弹出译文。": {
+    "en": "When changing a key, Backspace = no key. Select text in any app and press a language key: editable text is replaced with the translation, read-only text gets it in a card beside it.",
+    "ja": "キー変更中に Backspace = キーなし。どのアプリでも文字を選んで言語キーを押せます：編集できる所は訳文に置き換え、読み取り専用は横に訳文を表示。",
+    "zh-Hant": "改鍵時按退格 = 不用這個鍵。在任何 App 裡選取一段字也能按語言鍵：能改的地方直接換成譯文，唯讀的在旁邊跳出譯文。"
+  },
+  "数字": {
+    "en": "number",
+    "ja": "数字",
+    "zh-Hant": "數字"
+  },
+  "显示翻译按钮": {
+    "en": "Show the translate button",
+    "ja": "翻訳ボタンを表示",
+    "zh-Hant": "顯示翻譯按鈕"
+  },
+  "显示语言按钮": {
+    "en": "Show the language button",
+    "ja": "言語ボタンを表示",
+    "zh-Hant": "顯示語言按鈕"
+  },
+  "最后一种输入语言关不掉。": {
+    "en": "The last input language can't be turned off.",
+    "ja": "最後の入力言語はオフにできません。",
+    "zh-Hant": "最後一種輸入語言關不掉。"
+  },
+  "本机回调地址打不开，请重试": {
+    "en": "Couldn't open the local sign-in callback. Please try again",
+    "ja": "ローカルのコールバックを開けません。もう一度お試しください",
+    "zh-Hant": "本機回呼位址打不開，請重試"
+  },
+  "本机识别（{0}），录音不存文件、不上传。": {
+    "en": "Recognized on this PC ({0}); recordings are never saved or uploaded. ",
+    "ja": "この PC で認識（{0}）。録音は保存もアップロードもしません。",
+    "zh-Hant": "本機辨識（{0}），錄音不存檔、不上傳。"
+  },
+  "本机语音模型": {
+    "en": "On-device model",
+    "ja": "この PC の音声モデル",
+    "zh-Hant": "本機語音模型"
+  },
+  "正在下载 {0}%": {
+    "en": "Downloading {0}%",
+    "ja": "ダウンロード中 {0}%",
+    "zh-Hant": "正在下載 {0}%"
+  },
+  "正在设置…": {
+    "en": "Setting…",
+    "ja": "設定中…",
+    "zh-Hant": "正在設定…"
+  },
+  "没下载（约 {0} MB）": {
+    "en": "Not downloaded (about {0} MB)",
+    "ja": "未ダウンロード（約 {0} MB）",
+    "zh-Hant": "沒下載（約 {0} MB）"
+  },
+  "没有拿到模型列表，请手动填模型名": {
+    "en": "No models were returned. Type the model name yourself",
+    "ja": "モデル一覧を取得できませんでした。モデル名を手入力してください",
+    "zh-Hant": "沒有拿到模型列表，請手動填模型名稱"
+  },
+  "没有要做表情包的文字": {
+    "en": "No text to make stickers from",
+    "ja": "スタンプにする文がありません",
+    "zh-Hant": "沒有要做貼圖的文字"
+  },
+  "没有要润色的文字": {
+    "en": "No text to polish",
+    "ja": "整える文がありません",
+    "zh-Hant": "沒有要潤飾的文字"
+  },
+  "没有要翻译的文字": {
+    "en": "No text to translate",
+    "ja": "翻訳する文がありません",
+    "zh-Hant": "沒有要翻譯的文字"
+  },
+  "法文": {
+    "en": "French",
+    "ja": "フランス語",
+    "zh-Hant": "法文"
+  },
+  "泰文（Kedmanee）": {
+    "en": "Thai (Kedmanee)",
+    "ja": "タイ語（Kedmanee）",
+    "zh-Hant": "泰文（Kedmanee）"
+  },
+  "润色键": {
+    "en": "the polish key",
+    "ja": "推敲キー",
+    "zh-Hant": "潤色鍵"
+  },
+  "清空所有用量记录？": {
+    "en": "Clear all usage records?",
+    "ja": "使用量の記録をすべて消去しますか？",
+    "zh-Hant": "清空所有用量紀錄？"
+  },
+  "点一下打开这种语言：能用它打字（Shift 轮流时会轮到它），也能按它的键译成它": {
+    "en": "Click to turn this language on: you can type in it (Shift cycles to it) and press its key to translate into it",
+    "ja": "クリックでこの言語をオン：この言語で入力でき（Shift の切り替えにも入ります）、キーを押すとこの言語に翻訳できます",
+    "zh-Hant": "點一下打開這種語言：能用它打字（Shift 輪流時會輪到它），也能按它的鍵譯成它"
+  },
+  "点这里，再按一个键就改成它；Esc 不改，退格恢复右 Alt": {
+    "en": "Click here, then press a key to use it; Esc keeps the current key, Backspace restores Right Alt",
+    "ja": "ここをクリックしてキーを押すと変更。Esc で変更なし、Backspace で右 Alt に戻します",
+    "zh-Hant": "點這裡，再按一個鍵就改成它；Esc 不改，退格恢復右 Alt"
+  },
+  "点这里，再按新的组合键（要带 Ctrl 或 Alt）就改成它；按退格不用这个键": {
+    "en": "Click here, then press a new key combination (with Ctrl or Alt) to use it instead; Backspace means no key",
+    "ja": "ここをクリックして新しい組み合わせ（Ctrl か Alt と一緒に）を押すと変更されます。Backspace でキーなし",
+    "zh-Hant": "點這裡，再按新的組合鍵（要帶 Ctrl 或 Alt）就改成它；按退格不用這個鍵"
+  },
+  "现在截图": {
+    "en": "Take a screenshot now",
+    "ja": "今すぐスクリーンショット",
+    "zh-Hant": "現在截圖"
+  },
+  "用不了": {
+    "en": "Not available",
+    "ja": "使えません",
+    "zh-Hant": "用不了"
+  },
+  "用快捷键截图": {
+    "en": "Screenshot shortcut",
+    "ja": "ショートカットでスクリーンショット",
+    "zh-Hant": "用快捷鍵截圖"
+  },
+  "界面语言": {
+    "en": "Interface language",
+    "ja": "表示言語",
+    "zh-Hant": "介面語言"
+  },
+  "看例子挑一种口气。润色时如果刚选中、拷贝过对方的话，会一起看，按场合写：闲聊就轻松，客户催货就先客气安抚、再把问的每一点答到，没有的信息用【】留给你填": {
+    "en": "Pick a tone from the examples. When you polish right after selecting or copying the other person's message, it is read too and the reply fits the situation: light for a chat; for a customer chasing an order, a polite, reassuring opening and then an answer to every point. Missing facts are left as 【】 for you to fill in.",
+    "ja": "例を見て口調を選びます。相手のメッセージを選択・コピーした直後に推敲すると、それも読んで場面に合わせて書きます：雑談なら軽く、催促するお客様にはまず丁寧にお詫び・安心させてから質問すべてに答えます。わからない情報は【】で残します。",
+    "zh-Hant": "看例子挑一種口氣。潤色時如果剛選取、拷貝過對方的話，會一起看，按場合寫：閒聊就輕鬆，客戶催貨就先客氣安撫、再把問的每一點答到，沒有的資訊用【】留給你填"
+  },
+  "看看是不是没插麦克风、被别的程序占着，或在 设置 › 隐私和安全性 › 麦克风 里关了": {
+    "en": "Check that a microphone is connected, not used by another app, and not turned off in Settings › Privacy & security › Microphone",
+    "ja": "マイクがつながっているか、ほかのアプリが使っていないか、設定 › プライバシーとセキュリティ › マイク でオフになっていないか確認してください",
+    "zh-Hant": "看看是不是沒接麥克風、被別的程式佔著，或在 設定 › 隱私權與安全性 › 麥克風 裡關了"
+  },
+  "翻译快捷键": {
+    "en": "Translate shortcuts",
+    "ja": "翻訳ショートカット",
+    "zh-Hant": "翻譯快速鍵"
+  },
+  "翻译没成": {
+    "en": "Translation failed",
+    "ja": "翻訳できませんでした",
+    "zh-Hant": "翻譯沒成"
+  },
+  "翻译键的键盘钩子没装上：点「一键修复」重启后台程序；还不行就重启电脑": {
+    "en": "The keyboard hook for the translate keys isn't installed: click “One-click repair” to restart the background app; if that doesn't help, restart the computer",
+    "ja": "翻訳キー用のキーボードフックが入っていません：「ワンクリック修復」でバックグラウンドのアプリを再起動し、だめならパソコンを再起動してください",
+    "zh-Hant": "翻譯鍵的鍵盤掛鉤沒裝上：點「一鍵修復」重新啟動背景程式；還不行就重新開機"
+  },
+  "自检发现问题": {
+    "en": "Self-check found a problem",
+    "ja": "自己チェックで問題が見つかりました",
+    "zh-Hant": "自我檢查發現問題"
+  },
+  "自由输入法 Typefly": {
+    "en": "Typefly",
+    "ja": "Typefly",
+    "zh-Hant": "自由輸入法 Typefly"
+  },
+  "自由输入法 Typefly · Windows": {
+    "en": "Typefly · Windows",
+    "ja": "Typefly · Windows",
+    "zh-Hant": "自由輸入法 Typefly · Windows"
+  },
+  "自由输入法 Typefly · 设置": {
+    "en": "Typefly · Settings",
+    "ja": "Typefly · 設定",
+    "zh-Hant": "自由輸入法 Typefly · 設定"
+  },
+  "至少要留一种": {
+    "en": "Keep at least one",
+    "ja": "少なくとも一つは残してください",
+    "zh-Hant": "至少要留一種"
+  },
+  "英文单词联想和纠错": {
+    "en": "English word suggestions and autocorrect",
+    "ja": "英単語の候補と自動修正",
+    "zh-Hant": "英文單字聯想和糾錯"
+  },
+  "菜单键": {
+    "en": "Menu key",
+    "ja": "アプリケーションキー",
+    "zh-Hant": "選單鍵"
+  },
+  "葡萄牙文": {
+    "en": "Portuguese",
+    "ja": "ポルトガル語",
+    "zh-Hant": "葡萄牙文"
+  },
+  "西班牙文": {
+    "en": "Spanish",
+    "ja": "スペイン語",
+    "zh-Hant": "西班牙文"
+  },
+  "要和 Ctrl 或 Alt 一起按": {
+    "en": "Use it with Ctrl or Alt",
+    "ja": "Ctrl か Alt と一緒に押してください",
+    "zh-Hant": "要和 Ctrl 或 Alt 一起按"
+  },
+  "许可全文在安装文件夹里（*_LICENSE.txt）。": {
+    "en": "The full license texts are in the install folder (*_LICENSE.txt).",
+    "ja": "ライセンス全文はインストールフォルダーにあります（*_LICENSE.txt）。",
+    "zh-Hant": "授權全文在安裝資料夾裡（*_LICENSE.txt）。"
+  },
+  "设置 › 语音输入 › 下载语音模型": {
+    "en": "Settings › Voice input › Download speech model",
+    "ja": "設定 › 音声入力 › 音声モデルをダウンロード",
+    "zh-Hant": "設定 › 語音輸入 › 下載語音模型"
+  },
+  "设置…": {
+    "en": "Settings…",
+    "ja": "設定…",
+    "zh-Hant": "設定…"
+  },
+  "设置（AI 服务、说话风格、快捷键）…": {
+    "en": "Settings (AI service, writing style, shortcuts)…",
+    "ja": "設定（AI サービス、話し方、ショートカット）…",
+    "zh-Hant": "設定（AI 服務、說話風格、快速鍵）…"
+  },
+  "识别出错了": {
+    "en": "Recognition failed",
+    "ja": "認識でエラーが起きました",
+    "zh-Hant": "辨識出錯了"
+  },
+  "词库": {
+    "en": "Dictionaries",
+    "ja": "辞書",
+    "zh-Hant": "詞庫"
+  },
+  "译成{0}": {
+    "en": "To {0}",
+    "ja": "{0}に翻訳",
+    "zh-Hant": "譯成{0}"
+  },
+  "译成外文后，在旁边显示它的母语意思": {
+    "en": "After translating, show what it means in my language",
+    "ja": "外国語に訳したあと、母語での意味をそばに表示",
+    "zh-Hant": "譯成外文後，在旁邊顯示它的母語意思"
+  },
+  "译成常用语言": {
+    "en": "To the usual language",
+    "ja": "いつもの言語に翻訳",
+    "zh-Hant": "譯成常用語言"
+  },
+  "语言键": {
+    "en": "the language key",
+    "ja": "言語キー",
+    "zh-Hant": "語言鍵"
+  },
+  "语音模型": {
+    "en": "Speech model",
+    "ja": "音声モデル",
+    "zh-Hant": "語音模型"
+  },
+  "语音模型载入不了，请在设置里删掉再重新下载": {
+    "en": "The speech model can't be loaded. Delete it in Settings and download again",
+    "ja": "音声モデルを読み込めません。設定で削除してダウンロードし直してください",
+    "zh-Hant": "語音模型載入不了，請在設定裡刪掉再重新下載"
+  },
+  "语音输入": {
+    "en": "Voice input",
+    "ja": "音声入力",
+    "zh-Hant": "語音輸入"
+  },
+  "语音输入…": {
+    "en": "Voice input…",
+    "ja": "音声入力…",
+    "zh-Hant": "語音輸入…"
+  },
+  "语音输入还没准备好": {
+    "en": "Voice input isn't set up yet",
+    "ja": "音声入力の準備ができていません",
+    "zh-Hant": "語音輸入還沒準備好"
+  },
+  "说完按 {0} 译成外文、{1} 润色。Windows 自带的 Win + H 也照常能用。": {
+    "en": "After talking, press {0} to translate or {1} to polish. Windows' own Win + H still works.",
+    "ja": "話し終えたら {0} で翻訳、{1} で推敲。Windows 標準の Win + H も使えます。",
+    "zh-Hant": "說完按 {0} 譯成外文、{1} 潤色。Windows 內建的 Win + H 也照常能用。"
+  },
+  "说完让 AI 整理一遍": {
+    "en": "Let AI tidy it up",
+    "ja": "話し終えたら AI で整える",
+    "zh-Hant": "說完讓 AI 整理一遍"
+  },
+  "说话时换了窗口，没上屏": {
+    "en": "You switched windows while speaking, so it wasn't typed in",
+    "ja": "話している間にウインドウが変わったため、入力しませんでした",
+    "zh-Hant": "說話時換了視窗，沒輸入"
+  },
+  "请先在设置里同意把内容发给 AI 服务（右键任务栏的「中」› 设置）": {
+    "en": "First allow sending content to the AI service in Settings (right-click 中 on the taskbar › Settings)",
+    "ja": "先に設定で AI サービスへの送信に同意してください（タスクバーの「中」を右クリック › 設定）",
+    "zh-Hant": "請先在設定裡同意把內容傳給 AI 服務（在工作列的「中」按右鍵 › 設定）"
+  },
+  "请先在设置里同意把要翻译的文字发给 AI 服务（右键任务栏的「中」› 设置）": {
+    "en": "First allow sending text to the AI service in Settings (right-click 中 on the taskbar › Settings)",
+    "ja": "先に設定で、翻訳する文を AI サービスに送ることに同意してください（タスクバーの「中」を右クリック › 設定）",
+    "zh-Hant": "請先在設定裡同意把要翻譯的文字傳給 AI 服務（在工作列的「中」按右鍵 › 設定）"
+  },
+  "请在下面打开「同意发送」": {
+    "en": "Turn on “Consent” below",
+    "ja": "下の「送信への同意」をオンにしてください",
+    "zh-Hant": "請在下面打開「同意傳送」"
+  },
+  "请求格式不对": {
+    "en": "The request is malformed",
+    "ja": "リクエストの形式が正しくありません",
+    "zh-Hant": "請求格式不對"
+  },
+  "贴 3–5 段你自己写过的话（聊天、邮件都行），空一行隔开。只存在这台电脑上，润色、翻译时照着学口气，不学内容；输入法不会记你打过的字": {
+    "en": "Paste 3–5 things you have written yourself (chats or emails), separated by a blank line. They stay on this PC. Polishing and translation copy your tone, not the content; the input method never records what you type.",
+    "ja": "自分で書いた文を 3〜5 つ（チャットやメールなど）、空行で区切って貼り付けてください。この PC にだけ保存され、推敲・翻訳で口調だけを参考にします（内容は使いません）。入力した文字は記録しません。",
+    "zh-Hant": "貼 3–5 段你自己寫過的話（聊天、郵件都行），空一行隔開。只存在這台電腦上，潤色、翻譯時照著學口氣，不學內容；輸入法不會記你打過的字"
+  },
+  "贴几段你自己写的话": {
+    "en": "Paste a few things you wrote",
+    "ja": "自分で書いた文を貼り付け",
+    "zh-Hant": "貼幾段你自己寫的話"
+  },
+  "越南文（Telex）": {
+    "en": "Vietnamese (Telex)",
+    "ja": "ベトナム語（Telex）",
+    "zh-Hant": "越南文（Telex）"
+  },
+  "跟随系统": {
+    "en": "Same as Windows",
+    "ja": "Windows に合わせる",
+    "zh-Hant": "跟隨系統"
+  },
+  "还没把自由输入法 Typefly 加进键盘": {
+    "en": "Typefly isn't added as a keyboard yet",
+    "ja": "Typefly がまだキーボードに追加されていません",
+    "zh-Hant": "還沒把自由輸入法 Typefly 加進鍵盤"
+  },
+  "还没设置 AI 服务：右键任务栏的「中」› 设置": {
+    "en": "No AI service set up yet: right-click 中 on the taskbar › Settings",
+    "ja": "AI サービスが未設定です：タスクバーの「中」を右クリック › 設定",
+    "zh-Hant": "還沒設定 AI 服務：在工作列的「中」按右鍵 › 設定"
+  },
+  "还没连接 ChatGPT：右键任务栏的「中」› 设置 › ChatGPT 订阅": {
+    "en": "ChatGPT isn't connected: right-click 中 on the taskbar › Settings › ChatGPT subscription",
+    "ja": "ChatGPT に未接続です：タスクバーの「中」を右クリック › 設定 › ChatGPT サブスク",
+    "zh-Hant": "還沒連接 ChatGPT：在工作列的「中」按右鍵 › 設定 › ChatGPT 訂閱"
+  },
+  "还没选模型：右键任务栏的「中」› 设置 › ChatGPT 订阅": {
+    "en": "No model chosen: right-click 中 on the taskbar › Settings › ChatGPT subscription",
+    "ja": "モデルが未選択です：タスクバーの「中」を右クリック › 設定 › ChatGPT サブスク",
+    "zh-Hant": "還沒選模型：在工作列的「中」按右鍵 › 設定 › ChatGPT 訂閱"
+  },
+  "这个 AI 服务还没填好：翻译、润色、表情包要先填好": {
+    "en": "This AI service isn't set up yet; translation, polishing and stickers need it",
+    "ja": "この AI サービスはまだ設定が終わっていません。翻訳・整える・スタンプに必要です",
+    "zh-Hant": "這個 AI 服務還沒填好：翻譯、潤飾、貼圖要先填好"
+  },
+  "这个键打字要用，不能拿来按住说话：选右 Alt、右 Ctrl、菜单键或 F1～F5、F11、F12": {
+    "en": "This key is needed for typing: choose Right Alt, Right Ctrl, the Menu key, F1–F5, F11 or F12",
+    "ja": "このキーは入力に使います。右 Alt、右 Ctrl、アプリケーションキー、F1～F5、F11、F12 から選んでください",
+    "zh-Hant": "這個鍵打字要用，不能拿來按住說話：選右 Alt、右 Ctrl、選單鍵或 F1～F5、F11、F12"
+  },
+  "这句的意思": {
+    "en": "What it means",
+    "ja": "この文の意味",
+    "zh-Hant": "這句的意思"
+  },
+  "这台电脑的键盘布局里右 Alt 用来打特殊字母（AltGr），按住说话用不了它：在设置 › 语音输入 里把按住说话的键换成别的键（比如右 Ctrl）": {
+    "en": "On this PC's keyboard layout Right Alt types special letters (AltGr), so hold-to-talk can't use it: in Settings › Voice input, change the hold-to-talk key (for example to Right Ctrl)",
+    "ja": "この PC のキーボード配列では右 Alt が特殊文字（AltGr）用のため、押して話すに使えません。設定 › 音声入力 で押して話すキーを別のキー（例：右 Ctrl）に変えてください",
+    "zh-Hant": "這台電腦的鍵盤配置裡右 Alt 用來打特殊字母（AltGr），按住說話用不了它：在設定 › 語音輸入 裡把按住說話的鍵換成別的鍵（比如右 Ctrl）"
+  },
+  "连不上 AI 服务，请检查网络": {
+    "en": "Can't reach the AI service. Check your network",
+    "ja": "AI サービスにつながりません。ネットワークを確認してください",
+    "zh-Hant": "連不上 AI 服務，請檢查網路"
+  },
+  "连接超时，请检查网络": {
+    "en": "Connection timed out. Check your network",
+    "ja": "接続がタイムアウトしました。ネットワークを確認してください",
+    "zh-Hant": "連線逾時，請檢查網路"
+  },
+  "选中回复": {
+    "en": "Reply to selection",
+    "ja": "選択して返信",
+    "zh-Hant": "選取回覆"
+  },
+  "选中外文译成": {
+    "en": "Translate selected foreign text into",
+    "ja": "選択した外国語の翻訳先",
+    "zh-Hant": "選取外文譯成"
+  },
+  "选中外文连按两下 Ctrl+C，在鼠标旁显示中文意思": {
+    "en": "Select foreign text and press Ctrl+C twice to see its meaning next to the pointer",
+    "ja": "外国語を選んで Ctrl+C を2回押すと、ポインタのそばに意味を表示",
+    "zh-Hant": "選取外文連按兩下 Ctrl+C，在滑鼠旁顯示中文意思"
+  },
+  "通用": {
+    "en": "General",
+    "ja": "一般",
+    "zh-Hant": "通用"
+  },
+  "键盘钩子收不到按键，翻译键拦不到：点「一键修复」重启后台程序；还不行就重启电脑": {
+    "en": "The keyboard hook isn't receiving keys, so the translate keys can't be caught: click “One-click repair” to restart the background app; if that doesn't help, restart the computer",
+    "ja": "キーボードフックにキーが届かず、翻訳キーを受け取れません：「ワンクリック修復」でバックグラウンドのアプリを再起動し、だめならパソコンを再起動してください",
+    "zh-Hant": "鍵盤掛鉤收不到按鍵，翻譯鍵攔不到：點「一鍵修復」重新啟動背景程式；還不行就重新開機"
+  },
+  "韩文（两班式）": {
+    "en": "Korean (2-Set)",
+    "ja": "韓国語（2ボル式）",
+    "zh-Hant": "韓文（兩班式）"
+  },
+  "麦克风开不起来": {
+    "en": "Can't open the microphone",
+    "ja": "マイクを使えません",
+    "zh-Hant": "麥克風開不起來"
+  },
+  "默认输入法": {
+    "en": "Default input method",
+    "ja": "既定の入力方式",
+    "zh-Hant": "預設輸入法"
+  },
+  "截不了屏幕：屏幕太大、内存不够，关掉几个程序再试": {
+    "en": "Couldn't capture the screen: it's too large for the available memory. Close a few programs and try again",
+    "ja": "画面をキャプチャできません：画面が大きくメモリが足りません。いくつかのアプリを閉じてもう一度試してください",
+    "zh-Hant": "截不了螢幕：螢幕太大、記憶體不夠，關掉幾個程式再試"
+  },
+  "截不了屏幕：电脑锁着或在切换用户，解锁后再按一次": {
+    "en": "Couldn't capture the screen: the PC is locked or switching users. Unlock it and press the key again",
+    "ja": "画面をキャプチャできません：PC がロック中かユーザー切り替え中です。ロックを解除してもう一度押してください",
+    "zh-Hant": "截不了螢幕：電腦鎖著或在切換使用者，解鎖後再按一次"
+  },
+  "打拼音，空格或数字选词，单按 Shift 轮流换输入语言。\n看外文：在网页、聊天里选中外文，连按两下 Ctrl+C，鼠标旁就弹出中文意思。\n要发外文：打完中文按 {0} 马上译成那种语言上屏（设置 › 输入语言 里每种语言后面写着它的键），{1} 润色。刚上屏的一句紧接着按也能拿回来译。\n回复客人：先选中客人的话，再在回复框里用中文打你要回的要点，按 {0}（或点「回复」），会照客人的话写成回复，用你按的那种语言，直接上屏。\n选中输入框里的一段：按 {0} 直接换成外文，{1} 润色这段。\n润色：打完一句按 {1}，照设置里选的说话风格改好，回车上屏。\n语音：按住{2} 说话，松开就整理好上屏到光标处（第一次先在 设置 › 语音输入 里下载语音模型）；说完按 {0} 译成外文，或 {1} 润色。Windows 自带的 Win + H 也能用。\n截图：按 {3}（像微信截图），能画框、箭头、马赛克，提取文字、翻译、钉在屏幕上、保存。\n表情包：打一句心情按 ` 键，按数字拷贝，再 Ctrl + V 发出去。\nTab 和平常的输入法一样：有候选时选下一个，没在打字时照常给程序。\nAI 服务（Claude、ChatGPT 订阅等）、设置：右键任务栏上的「中」（或「英」）› 设置…": {
+    "en": "Type pinyin; Space or a number picks a word; Shift cycles through your input languages.\nRead foreign text: select it in a page or chat and press Ctrl+C twice; the meaning pops up by the mouse.\nSend foreign text: after typing Chinese press {0} to translate into that language and insert at once (each language in Settings › Input languages shows its key); {1} polishes. Press it right after inserting a sentence to take that sentence back and translate it.\nReply to a customer: select their message, type your points in Chinese in the reply box, press {0} (or click 回复); Typefly writes a reply from their message in the language of the key you pressed and inserts it.\nA selection in an input box: {0} replaces it with the translation; {1} polishes it.\nPolish: after a sentence press {1}; it is rewritten in the speaking style chosen in Settings. Enter inserts.\nVoice: hold {2} and speak; let go and the tidied text goes in at the cursor (the first time, download the voice model in Settings › Voice input). Then press {0} to translate or {1} to polish. Windows Win + H dictation still works too.\nScreenshot: press {3} (like WeChat screenshots) to draw boxes, arrows and mosaic, extract text, translate, pin on screen or save.\nStickers: type a mood and press `, press a number to copy, then Ctrl + V to send.\nTab works like any input method: with candidates it picks the next one; when you're not typing it goes to the app.\nAI service (Claude, ChatGPT subscription…) and settings: right-click 中 (or 英) on the taskbar › Settings…",
+    "ja": "ピンインを入力し、スペースか数字で候補を選択。Shift 単独で入力言語を順番に切り替え。\n外国語を読む：ページやチャットで外国語を選択して Ctrl+C を 2 回押すと、マウスの横に意味が出ます。\n外国語で送る：中国語を入力したら {0} でその言語にすぐ翻訳して確定（設定 › 入力言語 で各言語の横にキーが書いてあります）、{1} で整えます。確定した直後に押すと、その文を取り戻して翻訳します。\nお客様に返信：お客様のメッセージを選択し、返信欄に中国語で要点を入力して {0}（または「回复」）。メッセージをふまえて、押したキーの言語で返信を作り、そのまま確定します。\n入力欄で選択した文字：{0} で訳文に置き換え、{1} で整えます。\n整える：文を入力したら {1}。設定で選んだ話し方で整えます。Enter で確定。\n音声：{2} を押したまま話し、離すと整えた文がカーソル位置に入ります（最初に 設定 › 音声入力 で音声モデルをダウンロード）。話し終えたら {0} で翻訳、{1} で整える。Windows の Win + H も使えます。\nスクリーンショット：{3}（WeChat のスクショのように）で四角・矢印・モザイク、文字の抽出、翻訳、画面に固定、保存ができます。\nスタンプ：気分を入力して ` キー、数字でコピーし、Ctrl + V で送信。\nTab はふつうの入力システムと同じ：候補があれば次の候補、入力中でなければアプリへ。\nAI サービス（Claude、ChatGPT サブスクリプションなど）と設定：タスクバーの「中」（または「英」）を右クリック › 設定…",
+    "zh-Hant": "打拼音，空格或數字選詞，單按 Shift 輪流換輸入語言。\n看外文：在網頁、聊天裡選取外文，連按兩下 Ctrl+C，滑鼠旁就彈出中文意思。\n要發外文：打完中文按 {0} 馬上譯成那種語言上屏（設定 › 輸入語言 裡每種語言後面寫著它的鍵），{1} 潤色。剛上屏的一句緊接著按也能拿回來譯。\n回覆客人：先選取客人的話，再在回覆框裡用中文打你要回的要點，按 {0}（或點「回覆」），會照客人的話寫成回覆，用你按的那種語言，直接上屏。\n選取輸入框裡的一段：按 {0} 直接換成外文，{1} 潤色這段。\n潤色：打完一句按 {1}，照設定裡選的說話風格改好，Enter 上屏。\n語音：按住{2} 說話，放開就整理好輸入到游標處（第一次先在 設定 › 語音輸入 裡下載語音模型）；說完按 {0} 譯成外文，或 {1} 潤色。Windows 內建的 Win + H 也能用。\n截圖：按 {3}（像微信截圖），能畫框、箭頭、馬賽克，擷取文字、翻譯、釘在螢幕上、儲存。\n表情包：打一句心情按 ` 鍵，按數字拷貝，再 Ctrl + V 發出去。\nTab 和平常的輸入法一樣：有候選時選下一個，沒在打字時照常交給程式。\nAI 服務（Claude、ChatGPT 訂閱等）、設定：右鍵工作列上的「中」（或「英」）› 設定…"
+  },
+  "{0} 都连不上：检查网络（或代理）后再试": {
+    "en": "Couldn't reach {0}: check your network (or proxy) and try again",
+    "ja": "{0} のどれにも接続できません。ネットワーク（またはプロキシ）を確認してもう一度試してください",
+    "zh-Hant": "{0} 都連不上：檢查網路（或代理）後再試"
+  },
+  "先下载语音模型（约 {0} MB，只下一次）：点任务栏的「中」› 设置 › 语音输入 › 下载": {
+    "en": "Download the voice model first (about {0} MB, once): click the input icon in the taskbar › Settings › Voice input › Download",
+    "ja": "先に音声モデルをダウンロードしてください（約 {0} MB、1 回だけ）：タスクバーの入力アイコン › 設定 › 音声入力 › ダウンロード",
+    "zh-Hant": "先下載語音模型（約 {0} MB，只下一次）：點工作列的「中」› 設定 › 語音輸入 › 下載"
+  },
+  "在这台电脑上认、不联网。先下载一次（约 {0} MB），下载后也能删掉": {
+    "en": "Recognized on this PC, offline. Download once first (about {0} MB); you can delete it later",
+    "ja": "この PC 上でオフライン認識。最初に 1 回ダウンロード（約 {0} MB）。あとで削除もできます",
+    "zh-Hant": "在這台電腦上認、不連網。先下載一次（約 {0} MB），下載後也能刪掉"
+  },
+  "Windows 不让这个程序用语音识别（拒绝访问）：看看 Windows 设置 › 隐私和安全性 › 麦克风 里是否允许桌面应用": {
+    "en": "Windows won't let this app use speech recognition (access denied): check Windows Settings › Privacy & security › Microphone and allow desktop apps",
+    "ja": "Windows がこのアプリの音声認識を許可していません（アクセス拒否）：Windows の設定 › プライバシーとセキュリティ › マイク でデスクトップ アプリを許可してください",
+    "zh-Hant": "Windows 不讓這個程式用語音辨識（拒絕存取）：看看 Windows 設定 › 隱私權與安全性 › 麥克風 裡是否允許桌面應用程式"
+  },
+  "Windows 的「联机语音识别」没打开：在 Windows 设置 › 隐私和安全性 › 语音 里打开": {
+    "en": "Windows \"Online speech recognition\" is off: turn it on in Windows Settings › Privacy & security › Speech",
+    "ja": "Windows の「オンライン音声認識」がオフです：Windows の設定 › プライバシーとセキュリティ › 音声認識 でオンにしてください",
+    "zh-Hant": "Windows 的「線上語音辨識」沒打開：在 Windows 設定 › 隱私權與安全性 › 語音 裡打開"
+  },
+  "Windows 联网识别": {
+    "en": "Windows online recognition",
+    "ja": "Windows オンライン認識",
+    "zh-Hant": "Windows 連網辨識"
+  },
+  "Windows 联网识别不支持这种语言，请用本机语音模型": {
+    "en": "Windows online recognition doesn't support this language; use the on-device voice model",
+    "ja": "Windows オンライン認識はこの言語に対応していません。この PC の音声モデルを使ってください",
+    "zh-Hant": "Windows 連網辨識不支援這種語言，請用本機語音模型"
+  },
+  "Windows 联网识别出错（{0}）": {
+    "en": "Windows online recognition error ({0})",
+    "ja": "Windows オンライン認識のエラー（{0}）",
+    "zh-Hant": "Windows 連網辨識出錯（{0}）"
+  },
+  "Windows 联网识别连不上微软的服务（网络不通），请用本机语音模型": {
+    "en": "Windows online recognition can't reach Microsoft's service (no network); use the on-device voice model",
+    "ja": "Windows オンライン認識が Microsoft のサービスに接続できません（ネットワーク）。この PC の音声モデルを使ってください",
+    "zh-Hant": "Windows 連網辨識連不上微軟的服務（網路不通），請用本機語音模型"
+  },
+  "Windows 联网识别（试用）": {
+    "en": "Windows online recognition (trial)",
+    "ja": "Windows オンライン認識（試用）",
+    "zh-Hant": "Windows 連網辨識（試用）"
+  },
+  "可以用": {
+    "en": "Ready",
+    "ja": "使えます",
+    "zh-Hant": "可以用"
+  },
+  "和 Win+H 同一类：声音由 Windows 发给微软识别，要联网，要打开 Windows 设置 › 隐私和安全性 › 语音 › 联机语音识别": {
+    "en": "Same kind as Win+H: Windows sends your voice to Microsoft to recognize. Needs internet and Windows Settings › Privacy & security › Speech › Online speech recognition turned on",
+    "ja": "Win+H と同じ種類：音声は Windows から Microsoft に送られて認識されます。ネットワークと、Windows の設定 › プライバシーとセキュリティ › 音声認識 › オンライン音声認識 が必要です",
+    "zh-Hant": "和 Win+H 同一類：聲音由 Windows 傳給微軟辨識，要連網，要打開 Windows 設定 › 隱私權與安全性 › 語音 › 線上語音辨識"
+  },
+  "声音太小或太吵，没认出来": {
+    "en": "Too quiet or too noisy to recognize",
+    "ja": "声が小さすぎるか、うるさすぎて認識できませんでした",
+    "zh-Hant": "聲音太小或太吵，沒認出來"
+  },
+  "正在检查…": {
+    "en": "Checking…",
+    "ja": "確認中…",
+    "zh-Hant": "正在檢查…"
+  },
+  "联网识别的声音由 Windows 交给微软，Typefly 自己不存、不上传。": {
+    "en": "With online recognition, Windows passes your voice to Microsoft; Typefly itself doesn't save or upload it. ",
+    "ja": "オンライン認識では音声は Windows から Microsoft に渡されます。Typefly 自身は保存もアップロードもしません。",
+    "zh-Hant": "連網辨識的聲音由 Windows 交給微軟，Typefly 自己不存、不上傳。"
+  },
+  "麦克风用不了：看看是不是没插麦克风、被别的程序占着": {
+    "en": "Microphone unavailable: check that it's plugged in and not used by another app",
+    "ja": "マイクが使えません：接続されているか、ほかのアプリが使っていないか確認してください",
+    "zh-Hant": "麥克風用不了：看看是不是沒插麥克風、被別的程式占著"
+  }
+}

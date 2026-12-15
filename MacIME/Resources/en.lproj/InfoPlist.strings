@@ -1,0 +1,6 @@
+"CFBundleName" = "Typefly";
+"CFBundleDisplayName" = "Typefly";
+"com.tank.inputmethod.Typefly" = "Typefly";
+"com.tank.inputmethod.Typefly.pinyin" = "Typefly Pinyin";
+"NSMicrophoneUsageDescription" = "Listens while you hold the talk key (right ⌥ by default). Your voice is recognized on this Mac only; nothing is saved or uploaded.";
+"NSSpeechRecognitionUsageDescription" = "Turns what you say while holding the talk key into text on this Mac (on-device; your voice never leaves this Mac).";

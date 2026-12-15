@@ -1,0 +1,6 @@
+"CFBundleName" = "自由输入法 Typefly";
+"CFBundleDisplayName" = "自由输入法 Typefly";
+"com.tank.inputmethod.Typefly" = "自由输入法 Typefly";
+"com.tank.inputmethod.Typefly.pinyin" = "自由输入法 Typefly";
+"NSMicrophoneUsageDescription" = "按住说话键（默认右 ⌥）时听你说的话。声音只在这台 Mac 上识别，不存、不上传。";
+"NSSpeechRecognitionUsageDescription" = "把你按住说话键说的话在这台 Mac 上转成文字（本机识别，声音不出这台 Mac）。";

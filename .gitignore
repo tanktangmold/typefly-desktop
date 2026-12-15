@@ -1,0 +1,11 @@
+.DS_Store
+# 编译出来的文件（安装包在 Releases 里）
+MacIME/build/
+MacIME/release/
+WindowsIME/build/
+WindowsIME/helper/bin/
+WindowsIME/helper/obj/
+WindowsIME/asr/bin/
+*.zip
+*.dmg
+*.exe

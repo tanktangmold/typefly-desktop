@@ -1,0 +1,7453 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "%@。按 Esc 发中文原文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@. Press Esc to send the Chinese text."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@。Esc で中国語の原文を送れます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@。按 Esc 发中文原文"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@。按 Esc 發中文原文"
+          }
+        }
+      }
+    },
+    "%@的意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meaning (%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@の意味"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@的意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@的意思"
+          }
+        }
+      }
+    },
+    "%@（%@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（%@）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（%@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（%@）"
+          }
+        }
+      }
+    },
+    "%@：要先在 系统设置 › 键盘 › 听写 › 语言 里加上，加好就能说（Mac 会下载这种语言，之后在本机识别）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: add these first in System Settings › Keyboard › Dictation › Languages. Your Mac downloads them once, then recognizes them on this Mac."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：先に システム設定 › キーボード › 音声入力 › 言語 で追加してください。Mac が一度ダウンロードし、その後はこの Mac で認識します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：要先在 系统设置 › 键盘 › 听写 › 语言 里加上，加好就能说（Mac 会下载这种语言，之后在本机识别）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：要先在 系統設定 › 鍵盤 › 聽寫 › 語言 裡加上，加好就能說（Mac 會下載這種語言，之後在本機辨識）。"
+          }
+        }
+      }
+    },
+    "1–9、0 或点一下拷贝 · ←→ 选 · Tab 换一批 · ⇧Tab AI 画一张 · Esc 关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–9, 0 or click to copy · ←→ select · Tab more · ⇧Tab AI draws one · Esc closes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–9・0 かクリックでコピー · ←→ 選択 · Tab 別の候補 · ⇧Tab AI が描く · Esc 閉じる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–9、0 或点一下拷贝 · ←→ 选 · Tab 换一批 · ⇧Tab AI 画一张 · Esc 关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1–9、0 或點一下拷貝 · ←→ 選 · Tab 換一批 · ⇧Tab AI 畫一張 · Esc 關閉"
+          }
+        }
+      }
+    },
+    "AI 服务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI service"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI サービス"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 服务"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 服務"
+          }
+        }
+      }
+    },
+    "AI 用量和成本估算": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI Usage & Cost"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI の使用量と料金の目安"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 用量和成本估算"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 用量和成本估算"
+          }
+        }
+      }
+    },
+    "AI 画图要先接上 AI 服务：菜单栏输入法图标 › 设置…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI drawing needs an AI service: menu bar input icon › Settings…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI で描くには AI サービスが必要です：メニューバーの入力アイコン › 設定…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 画图要先接上 AI 服务：菜单栏输入法图标 › 设置…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 畫圖要先接上 AI 服務：選單列輸入法圖示 › 設定…"
+          }
+        }
+      }
+    },
+    "Base URL（…/v1）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base URL (…/v1)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base URL（…/v1）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base URL（…/v1）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base URL（…/v1）"
+          }
+        }
+      }
+    },
+    "ChatGPT 账号": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT account"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT アカウント"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT 账号"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT 帳號"
+          }
+        }
+      }
+    },
+    "ChatGPT 连接已失效，请重新连接：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The ChatGPT connection expired. Connect again: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT の接続が切れました。接続し直してください：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT 连接已失效，请重新连接：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT 連線已失效，請重新連接：%@"
+          }
+        }
+      }
+    },
+    "Esc 关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc closes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc で閉じる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 關閉"
+          }
+        }
+      }
+    },
+    "Esc 取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc to cancel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc で取消"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 取消"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 取消"
+          }
+        }
+      }
+    },
+    "Mac 自带": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 標準"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 自带"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 內建"
+          }
+        }
+      }
+    },
+    "Mac 自带的语音识别（在本机识别，不用下载）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built-in Mac speech recognition (on this Mac, no download)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 内蔵の音声認識（この Mac で認識、ダウンロード不要）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 自带的语音识别（在本机识别，不用下载）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 內建的語音識別（在本機識別，不用下載）"
+          }
+        }
+      }
+    },
+    "Mac 自带翻译": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac Translation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 標準の翻訳"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 自带翻译"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 內建翻譯"
+          }
+        }
+      }
+    },
+    "barsize.medium": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        }
+      }
+    },
+    "iPhone 版（App Store）…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typefly for iPhone (App Store)…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版（App Store）…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版（App Store）…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版（App Store）…"
+          }
+        }
+      }
+    },
+    "iPhone 版：在微信、WhatsApp、LINE 里用母语打字，直接发外文。相机扫码下载。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On iPhone: type in your language in WhatsApp, LINE or WeChat and send it in theirs. Scan to download."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版：LINE や WhatsApp、WeChat で母語のまま打って外国語で送れます。カメラで読み取ってダウンロード。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版：在微信、WhatsApp、LINE 里用母语打字，直接发外文。相机扫码下载。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iPhone 版：在微信、WhatsApp、LINE 裡用母語打字，直接發外文。相機掃碼下載。"
+          }
+        }
+      }
+    },
+    "⚠︎ 有地方要修一下：打开设置…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠︎ Something needs a fix: open Settings…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠︎ 修正が必要です：設定を開く…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠︎ 有地方要修一下：打开设置…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⚠︎ 有地方要修一下：打開設定…"
+          }
+        }
+      }
+    },
+    "「%@」→ %@表情包": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” → %@ stickers"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」→ %@のスタンプ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」→ %@表情包"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」→ %@貼圖"
+          }
+        }
+      }
+    },
+    "「润」按钮（润色）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Po” button (polish)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「整」ボタン（推敲）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「润」按钮（润色）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「潤」按鈕（潤色）"
+          }
+        }
+      }
+    },
+    "「译」按钮（翻译）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Tr” button (translate)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「訳」ボタン（翻訳）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「译」按钮（翻译）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「譯」按鈕（翻譯）"
+          }
+        }
+      }
+    },
+    "一键修复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix it"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワンクリック修復"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一键修复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一鍵修復"
+          }
+        }
+      }
+    },
+    "上一页  -": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous page  -"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前のページ  -"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一页  -"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一頁  -"
+          }
+        }
+      }
+    },
+    "上屏": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insert"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上屏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上屏"
+          }
+        }
+      }
+    },
+    "下一页  =": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next page  ="
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次のページ  ="
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一页  ="
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一頁  ="
+          }
+        }
+      }
+    },
+    "中": {
+      "comment": "输入语言按钮：简体中文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "簡"
+          }
+        }
+      }
+    },
+    "中文标点": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinese Punctuation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国語の句読点"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文标点"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文標點"
+          }
+        }
+      }
+    },
+    "中文标点 。，": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinese punctuation 。，"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国語の句読点 。，"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文标点 。，"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文標點 。，"
+          }
+        }
+      }
+    },
+    "中文简体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simplified Chinese"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "簡体字中国語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文简体"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文簡體"
+          }
+        }
+      }
+    },
+    "中文简体（拼音）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simplified Chinese (Pinyin)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "簡体字中国語（ピンイン）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文简体（拼音）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文簡體（拼音）"
+          }
+        }
+      }
+    },
+    "中文繁体": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traditional Chinese"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁体字中国語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文繁体"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文繁體"
+          }
+        }
+      }
+    },
+    "中文繁体（拼音）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Traditional Chinese (Pinyin)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁体字中国語（ピンイン）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文繁体（拼音）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文繁體（拼音）"
+          }
+        }
+      }
+    },
+    "中文（简体）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinese (Simplified)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国語（簡体字）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文（简体）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文（簡體）"
+          }
+        }
+      }
+    },
+    "中文（繁体）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chinese (Traditional)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国語（繁体字）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文（繁体）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中文（繁體）"
+          }
+        }
+      }
+    },
+    "人名、行话、同音字可能没那么准，打开下面的「AI 整理」能补上。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Names, jargon and words that sound alike may come out wrong; turn on “AI cleanup” below to fix them."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人名、専門用語、同音語は間違えることがあります。下の「AI で整える」をオンにすると直せます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人名、行话、同音字可能没那么准，打开下面的「AI 整理」能补上。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人名、行話、同音字可能沒那麼準，打開下面的「AI 整理」能補上。"
+          }
+        }
+      }
+    },
+    "会：翻译、润色快捷键恢复默认（你改过的键会改回去）；删掉旧版留下、已经不用的设置；译文框回到默认位置；重开按键监听；还在用旧版时重启输入法。\n不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量记录。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Will: reset the translate and polish shortcuts to the defaults (keys you changed go back); remove unused settings left by old versions; move the translation card back to its default place; restart the key listener; restart the input method if an old version is still running.\nWon't touch: your words, AI service and key, input languages, writing style, usage records."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行すること：翻訳・推敲のショートカットを初期設定に戻す（変更したキーも戻ります）、古いバージョンが残した不要な設定を削除、訳文カードを元の位置に戻す、キー監視を再起動、古いバージョンが動いていれば入力方法を再起動。\nそのまま：登録した単語、AI サービスとキー、入力言語、話し方、使用量の記録。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "会：翻译、润色快捷键恢复默认（你改过的键会改回去）；删掉旧版留下、已经不用的设置；译文框回到默认位置；重开按键监听；还在用旧版时重启输入法。\n不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量记录。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "會：翻譯、潤色快捷鍵恢復預設（你改過的鍵會改回去）；刪掉舊版留下、已經不用的設定；譯文框回到預設位置；重開按鍵監聽；還在用舊版時重啟輸入法。\n不動：常用詞、AI 服務和 Key、打開的輸入語言、說話風格、用量記錄。"
+          }
+        }
+      }
+    },
+    "俄": {
+      "comment": "输入语言按钮：俄文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ру"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "露"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "俄"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "俄"
+          }
+        }
+      }
+    },
+    "俄文（ЙЦУКЕН）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Russian (ЙЦУКЕН)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ロシア語（ЙЦУКЕН）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "俄文（ЙЦУКЕН）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "俄文（ЙЦУКЕН）"
+          }
+        }
+      }
+    },
+    "保存 ⌘S": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save ⌘S"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存 ⌘S"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存 ⌘S"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存 ⌘S"
+          }
+        }
+      }
+    },
+    "保存不了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't save"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存できません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存不了"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存不了"
+          }
+        }
+      }
+    },
+    "保存到": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save to"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存先"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存到"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存到"
+          }
+        }
+      }
+    },
+    "修复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修復"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修復"
+          }
+        }
+      }
+    },
+    "候选条": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Candidate bar"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候補バー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候选条"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候選條"
+          }
+        }
+      }
+    },
+    "候选里出表情（打「哈哈」有 😄）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emoji in candidates (“haha” shows 😄)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候補に絵文字（「わらい」で 😄）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候选里出表情（打「哈哈」有 😄）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "候選裡出表情（打「哈哈」有 😄）"
+          }
+        }
+      }
+    },
+    "先下载「%@」语言包：系统设置 › 通用 › 语言与地区 › 翻译语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download %@ first: System Settings › General › Language & Region › Translation Languages"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先に「%@」をダウンロードしてください：システム設定 › 一般 › 言語と地域 › 翻訳言語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先下载「%@」语言包：系统设置 › 通用 › 语言与地区 › 翻译语言"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先下載「%@」語言包：系統設定 › 一般 › 語言與地區 › 翻譯語言"
+          }
+        }
+      }
+    },
+    "免费，在这台 Mac 上翻译，文字不发给任何服务商。润色、AI 画表情包要接上 AI 服务。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free and runs on this Mac: your text isn't sent to any provider. Polishing and AI-drawn stickers need an AI service."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無料で、この Mac の中で翻訳します。文はどのサービスにも送られません。整える機能と AI で描くスタンプには AI サービスが必要です。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "免费，在这台 Mac 上翻译，文字不发给任何服务商。润色、AI 画表情包要接上 AI 服务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "免費，在這台 Mac 上翻譯，文字不發給任何服務商。潤色、AI 畫貼圖要接上 AI 服務。"
+          }
+        }
+      }
+    },
+    "关掉的按钮，快捷键照样能用；鼠标停在按钮上会显示它是做什么的、快捷键是哪个": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden buttons still work by shortcut. Hover over a button to see what it does and its shortcut."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非表示にしたボタンもショートカットで使えます。ボタンにマウスを置くと説明とショートカットが出ます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关掉的按钮，快捷键照样能用；鼠标停在按钮上会显示它是做什么的、快捷键是哪个"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關掉的按鈕，快捷鍵照樣能用；滑鼠停在按鈕上會顯示它是做什麼的、快捷鍵是哪個"
+          }
+        }
+      }
+    },
+    "关掉联想：英文字母直接上屏，和系统英文键盘一样。开着也不会改账号、邮箱、网址：打到数字或 @ . / 这些符号时，前面的词照打的上屏，后面的字母也直接上屏到空格": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off: letters go straight in, like the system English keyboard. When on, accounts, emails and URLs are still left alone: at a digit or a symbol like @ . /, the word goes in exactly as typed, and the letters after it go straight in until the next space."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ：文字がそのまま入力されます（システムの英語キーボードと同じ）。オンでもアカウント・メール・URL は変えません：数字や @ . / などを打つと、その前の単語は打ったとおりに入力され、次のスペースまで文字はそのまま入ります。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關掉聯想：英文字母直接上屏，和系統英文鍵盤一樣。開著也不會改帳號、信箱、網址：打到數字或 @ . / 這些符號時，前面的字照打的上屏，後面的字母也直接上屏到空格"
+          }
+        }
+      }
+    },
+    "关闭": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉"
+          }
+        }
+      }
+    },
+    "内置 %lld 种语言的输入法。打开右边的开关就添加这种输入法，打字时单按 Shift 轮流切换（只开一种时在它和英文字母之间换，也可以点候选条上的语言按钮）。中间的按键是「译成这种语言」的翻译快捷键，点一下再按新的键就能改。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld input languages are built in. Turn on a switch to add that input language; while typing, tap Shift to cycle through them (with only one on, Shift switches between it and English letters; you can also click the language button on the candidate bar). The key in the middle is the shortcut that translates into that language: click it, then press a new key to change it."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 言語の入力方式を内蔵しています。右のスイッチをオンにするとその入力方式を追加、入力中は Shift だけ押すと順番に切り替わります（1 つだけオンのときはその言語と英字を切り替え。候補バーの言語ボタンでも可）。真ん中のキーは「この言語に訳す」ショートカットで、クリックして新しいキーを押すと変更できます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内置 %lld 种语言的输入法。打开右边的开关就添加这种输入法，打字时单按 Shift 轮流切换（只开一种时在它和英文字母之间换，也可以点候选条上的语言按钮）。中间的按键是「译成这种语言」的翻译快捷键，点一下再按新的键就能改。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建 %lld 種語言的輸入法。打開右邊的開關就加入這種輸入法，打字時單按 Shift 輪流切換（只開一種時在它和英文字母之間換，也可以點候選條上的語言按鈕）。中間的按鍵是「譯成這種語言」的翻譯快速鍵，點一下再按新的鍵就能改。"
+          }
+        }
+      }
+    },
+    "写成回复上屏": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write reply and insert"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信にして確定"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写成回复上屏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寫成回覆上屏"
+          }
+        }
+      }
+    },
+    "删掉旧版留下的设置 %lld 个": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed %lld settings left by old versions"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "古いバージョンの設定を %lld 件削除しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删掉旧版留下的设置 %lld 个"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪掉舊版留下的設定 %lld 個"
+          }
+        }
+      }
+    },
+    "原文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orig"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原文"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原文"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原文"
+          }
+        }
+      }
+    },
+    "原话：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Original: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元の文：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原话：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原話：%@"
+          }
+        }
+      }
+    },
+    "去打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "去打开"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "去打開"
+          }
+        }
+      }
+    },
+    "发中文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Chinese"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中国語で送る"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "发中文"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "發中文"
+          }
+        }
+      }
+    },
+    "取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "取消 Esc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel Esc"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル Esc"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消 Esc"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消 Esc"
+          }
+        }
+      }
+    },
+    "只在你按回车翻译、选润色风格、做表情包时发送。Key 存在这台 Mac 的钥匙串里。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text is sent only when you press Return to translate, pick a polish style or make stickers. Keys are stored in this Mac's keychain."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "送信するのは、リターンで翻訳するとき、整えるスタイルを選んだとき、スタンプを作るときだけです。キーはこの Mac のキーチェーンに保存されます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只在你按回车翻译、选润色风格、做表情包时发送。Key 存在这台 Mac 的钥匙串里。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只在你按 Return 翻譯、選潤色風格、做貼圖時發送。Key 存在這台 Mac 的鑰匙圈裡。"
+          }
+        }
+      }
+    },
+    "右 ⌘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right ⌘"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌘"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌘"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌘"
+          }
+        }
+      }
+    },
+    "右 ⌥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right ⌥"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌥"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌥"
+          }
+        }
+      }
+    },
+    "同意把要翻译、润色的文字发给所选的 AI 服务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow sending text to translate or polish to the chosen AI service"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳・整える文を選んだ AI サービスに送ることを許可"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同意把要翻译、润色的文字发给所选的 AI 服务"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同意把要翻譯、潤色的文字發給所選的 AI 服務"
+          }
+        }
+      }
+    },
+    "和「%@」重复了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already used for “%@”"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」と重複"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "和「%@」重复了"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "和「%@」重複了"
+          }
+        }
+      }
+    },
+    "回复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回覆"
+          }
+        }
+      }
+    },
+    "回复 · 译成%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply · %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信 · %@に翻訳"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复 · 译成%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回覆 · 譯成%@"
+          }
+        }
+      }
+    },
+    "回复对方 · %@ · 商务敬语": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply · %@ · business"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信 · %@ · ビジネス敬語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复对方 · %@ · 商务敬语"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回覆對方 · %@ · 商務敬語"
+          }
+        }
+      }
+    },
+    "回复对方（%@）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply (%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信（%@）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回复对方（%@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回覆對方（%@）"
+          }
+        }
+      }
+    },
+    "回车": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リターン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回车"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Return"
+          }
+        }
+      }
+    },
+    "在 App Store 打开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in App Store"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App Store で開く"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 App Store 打开"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 App Store 打開"
+          }
+        }
+      }
+    },
+    "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「自由输入法 Typefly」，系统让退出重开时点「退出并重新打开」（输入法会自己重新启动）。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In System Settings › Privacy & Security › Screen & System Audio Recording, turn on “Typefly”. If macOS asks to quit and reopen, click “Quit & Reopen” (the input method restarts by itself).\nThe screen is captured only when you press the screenshot key; shots are not stored or uploaded unless you click Save."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「システム設定 › プライバシーとセキュリティ › 画面とシステムオーディオ録音」で「Typefly」をオンにしてください。終了して再度開くよう求められたら「終了して再度開く」をクリック（入力方式は自動で再起動します）。\n画面を撮るのはスクリーンショットのキーを押したときだけです。撮った画像は保存も送信もしません（「保存」を押したときだけ選んだフォルダに書き込みます）。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「自由输入法 Typefly」，系统让退出重开时点「退出并重新打开」（输入法会自己重新启动）。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「系統設定 › 隱私權與安全性 › 螢幕與系統錄音」裡打開「自由輸入法 Typefly」，系統要求結束並重新開啟時點「結束並重新開啟」（輸入法會自己重新啟動）。\n只在按截圖鍵時拍一次螢幕，截下來的圖不存、不上傳；點「儲存」才寫進你選的資料夾。"
+          }
+        }
+      }
+    },
+    "在任何 App 里选中文字按 ⌃数字 翻译、选中回复，要先在系统设置里允许「自由输入法 Typefly」（辅助功能）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To translate selected text with ⌃ + number in any app, and for Reply to selection, allow Typefly under Accessibility in System Settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "どのアプリでも文字を選んで ⌃数字 で翻訳・選んで返信するには、システム設定のアクセシビリティで Typefly を許可してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在任何 App 里选中文字按 ⌃数字 翻译、选中回复，要先在系统设置里允许「自由输入法 Typefly」（辅助功能）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在任何 App 裡選取文字按 ⌃數字 翻譯、選取回覆，要先在系統設定裡允許「自由輸入法 Typefly」（輔助使用）"
+          }
+        }
+      }
+    },
+    "在弹出的窗口里点「打开系统设置」，把「自由输入法 Typefly」打开，再选一次字就行。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the window that appears, click “Open System Settings”, turn on Typefly, then select the text again."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示されたウインドウで「システム設定を開く」をクリックし、Typefly をオンにしてから、もう一度文字を選んでください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在弹出的窗口里点「打开系统设置」，把「自由输入法 Typefly」打开，再选一次字就行。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在彈出的視窗裡點「打開系統設定」，把「自由輸入法 Typefly」打開，再選一次字就行。"
+          }
+        }
+      }
+    },
+    "在访达里显示": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder で表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在访达里显示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Finder 裡顯示"
+          }
+        }
+      }
+    },
+    "在输入框里用鼠标选中文字后，旁边显示翻译、润色按钮": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Translate and Polish buttons after you select text in a text field with the mouse"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力欄でマウスで文字を選ぶと、横に翻訳・推敲ボタンを表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在输入框里用鼠标选中文字后，旁边显示翻译、润色按钮"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在輸入框裡用滑鼠選取文字後，旁邊顯示翻譯、潤色按鈕"
+          }
+        }
+      }
+    },
+    "复制": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製"
+          }
+        }
+      }
+    },
+    "大": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大"
+          }
+        }
+      }
+    },
+    "大小": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サイズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大小"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大小"
+          }
+        }
+      }
+    },
+    "字母原样上屏  回车": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type the letters as typed  Return"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力した英字のまま確定  Enter"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字母原样上屏  回车"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "字母原樣上屏  回車"
+          }
+        }
+      }
+    },
+    "存到这里": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Here"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここに保存"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存到这里"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存到這裡"
+          }
+        }
+      }
+    },
+    "完成：拷贝到剪贴板 ↩": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done: copy to clipboard ↩"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完了：クリップボードにコピー ↩"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成：拷贝到剪贴板 ↩"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成：拷貝到剪貼簿 ↩"
+          }
+        }
+      }
+    },
+    "小": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Small"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小"
+          }
+        }
+      }
+    },
+    "已保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存"
+          }
+        }
+      }
+    },
+    "已在浏览器打开 ChatGPT 登录页，登录并允许后回到这里…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The ChatGPT sign-in page is open in your browser. Sign in, allow access, then come back here…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ブラウザで ChatGPT のログインページを開きました。ログインして許可したら、ここに戻ってください…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在浏览器打开 ChatGPT 登录页，登录并允许后回到这里…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在瀏覽器打開 ChatGPT 登入頁，登入並允許後回到這裡…"
+          }
+        }
+      }
+    },
+    "已复制": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピーしました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已复制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已複製"
+          }
+        }
+      }
+    },
+    "已润色 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polished · %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整えました · %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已润色 · %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已潤色 · %@"
+          }
+        }
+      }
+    },
+    "已经是%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already in %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すでに%@です"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已经是%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已經是%@"
+          }
+        }
+      }
+    },
+    "已经装了新版 %@，现在还在用旧版 %@。点「一键修复」换成新版。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New version %@ is installed, but the old version %@ is still running. Click “Fix it” to switch."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいバージョン %@ をインストール済みですが、まだ古いバージョン %@ が動いています。「ワンクリック修復」で切り替えます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已经装了新版 %@，现在还在用旧版 %@。点「一键修复」换成新版。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已經裝了新版 %@，現在還在用舊版 %@。點「一鍵修復」換成新版。"
+          }
+        }
+      }
+    },
+    "已连接": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続済み"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已連接"
+          }
+        }
+      }
+    },
+    "已连接 ChatGPT，可以关掉这个页面，回到 Typefly 设置窗口。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT is connected. You can close this page and go back to the Typefly settings window."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT に接続しました。このページを閉じて Typefly の設定ウインドウに戻ってください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已连接 ChatGPT，可以关掉这个页面，回到 Typefly 设置窗口。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已連接 ChatGPT，可以關掉這個頁面，回到 Typefly 設定視窗。"
+          }
+        }
+      }
+    },
+    "帮助与修复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help & repair"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプと修復"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "帮助与修复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "幫助與修復"
+          }
+        }
+      }
+    },
+    "常用": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorite"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "よく使う"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "常用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "常用"
+          }
+        }
+      }
+    },
+    "德": {
+      "comment": "输入语言按钮：德文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "独"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "德"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "德"
+          }
+        }
+      }
+    },
+    "快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcuts"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートカット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷鍵"
+          }
+        }
+      }
+    },
+    "恢复默认": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore Defaults"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトに戻す"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复默认"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢復預設"
+          }
+        }
+      }
+    },
+    "截不了屏幕：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't capture the screen: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面を撮れません：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截不了屏幕：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截不了螢幕：%@"
+          }
+        }
+      }
+    },
+    "截图": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截图"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截圖"
+          }
+        }
+      }
+    },
+    "截图快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshot shortcut"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットのショートカット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截图快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截圖快捷鍵"
+          }
+        }
+      }
+    },
+    "截图要先打开屏幕录制权限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshots need Screen Recording permission first"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリーンショットには画面収録の許可が必要です"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截图要先打开屏幕录制权限"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截圖要先打開螢幕錄製權限"
+          }
+        }
+      }
+    },
+    "手机上也能这样聊": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chat like this on your phone too"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スマホでも同じように話せます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手机上也能这样聊"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手機上也能這樣聊"
+          }
+        }
+      }
+    },
+    "打%@时，常用译成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When typing %@, favorite"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@入力時のよく使う翻訳先"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打%@时，常用译成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打%@時，常用譯成"
+          }
+        }
+      }
+    },
+    "打字、选中自己的字时译成（可多选）。跟这段字同一种语言的不会出现：打日文时没有「译成日文」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate what you type or select into (pick several). The text's own language is skipped: no “To Japanese” while typing Japanese."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力した文・選んだ自分の文の翻訳先（複数可）。同じ言語には訳しません：日本語入力中は「日本語に翻訳」は出ません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打字、选中自己的字时译成（可多选）。跟这段字同一种语言的不会出现：打日文时没有「译成日文」"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打字、選取自己的字時譯成（可多選）。跟這段字同一種語言的不會出現：打日文時沒有「譯成日文」"
+          }
+        }
+      }
+    },
+    "打开了辅助功能设置，请打开「自由输入法 Typefly」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opened Accessibility settings; please turn on “Typefly”"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アクセシビリティ設定を開きました。「Typefly」をオンにしてください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开了辅助功能设置，请打开「自由输入法 Typefly」"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開了輔助使用設定，請打開「自由輸入法 Typefly」"
+          }
+        }
+      }
+    },
+    "打开后自动分键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key when on"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オンでキー割当"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开后自动分键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開後自動分鍵"
+          }
+        }
+      }
+    },
+    "打开听写设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Dictation Settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声入力の設定を開く"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开听写设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開聽寫設定"
+          }
+        }
+      }
+    },
+    "打拼音，空格或数字选词，单按 Shift 轮流换设置里打开的输入语言。\n看外文：在网页、聊天、PDF 里选中外文，按中文那一行的键（比如 ⌃1），旁边弹出中文意思（也可以连按两下 ⌘C）。\n要发外文：打完一句按那种语言旁边的键（设置里每种语言后面写着，比如 ⌃2 日文），马上译好上屏；选中一段字连按两下 Control，译成键号最小的另一种语言。\n回复客人：先选中客人的话，再用中文打要点，按要回的那种语言的键（比如 ⌃2），会照客人的上下文写成商务敬语回复上屏。\n说话：按住右 ⌥ 说，光标旁有波浪在跳；松开后自动去掉「嗯、呃」、停顿和重复，整理好上屏，接着按 ⌃数字 就译成那种语言。用 Mac 听写（连按两下 Fn）说完，也能按 ⌃数字 译、按 ⌃` 整理。\n选字就翻译：在输入框里选中一段中文，旁边会出「译」按钮，点一下就换成外文。\n润色：打完一句按 ⌃`，按设置里选的说话风格（通顺、礼貌、高情商…）改好，回车上屏。\n快捷键能在设置里改；想要「译」「润」按钮，在设置 › 候选条里打开。\n表情包：打一句心情按 ` 键，按数字拷贝，再 ⌘V 发出去。\n截图：按 ⌃⌥A 拖一块，能画框、箭头、马赛克、写字，提取文字、翻译，钉在屏幕上、保存；回车拷贝，Esc 取消。\nAI 服务（Claude、ChatGPT 订阅等）：菜单栏输入法图标 › 设置。\n找不到某个设置在哪：装上扩展「屏幕向导」，双击 Control 问一句。\n手机上也能用：App Store 搜「自由输入法」，或者点菜单里的「iPhone 版」。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type pinyin; Space or a number picks a word; tap Shift to cycle through the input languages turned on in Settings.\nRead foreign text: select it in a web page, chat or PDF and press the key next to your language in Settings (e.g. ⌃1); the meaning pops up next to it (or press ⌘C twice).\nSend in a foreign language: after a sentence, press the key shown next to that language in Settings (e.g. ⌃2 Japanese); the translation is inserted right away. Select text and press Control twice to translate it into the other language with the lowest key number.\nReply to a customer: select their message, type your points, then press the key of the language to reply in (e.g. ⌃2); you get a polite business reply that follows their message, inserted right away.\nSpeak: hold the right ⌥ key and talk; a waveform moves next to the cursor. Let go and fillers, pauses and repeats are cleaned up before the text goes in; then press ⌃number to translate it. After Mac dictation (press Fn twice) you can also press ⌃number to translate or ⌃` to clean up.\nTranslate a selection: select your text in the input box and click the “Tr” button next to it to replace it with the translation.\nPolish: after a sentence press ⌃` to rewrite it in the speaking style chosen in Settings (smooth, polite, tactful…), then Return.\nChange the shortcuts in Settings; turn on the “Tr” and “Po” buttons in Settings › Candidate Bar.\nStickers: type a mood and press `, press a number to copy, then ⌘V to send.\nScreenshot: press ⌃⌥A and drag an area to draw boxes, arrows, mosaic and text, extract or translate text, pin it to the screen or save it; Return copies, Esc cancels.\nAI service (Claude, ChatGPT plan…): menu bar input icon › Settings.\nCan't find a setting: install the Screen Guide extension and press Control twice to ask.\nOn your phone: search “Typefly” in the App Store, or choose “Typefly for iPhone” in the menu."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピンインを入力し、スペースか数字で選択。Shift だけ押すと、設定でオンにした入力言語を順番に切り替え。\n外国語を読む：ページ・チャット・PDF で外国語を選び、設定で自分の言語の横にあるキー（例：⌃1）を押すと横に意味を表示（⌘C を2回でも）。\n外国語で送る：文を打ったら、設定でその言語の横に表示されているキー（例：⌃2 日本語）を押すと、すぐ訳して確定します。文字を選んで Control を2回押すと、キー番号がいちばん小さいほかの言語に訳します。\nお客様に返信：お客様の文を選んでから要点を入力し、返信する言語のキー（例：⌃2）を押すと、文脈に沿った丁寧なビジネス返信を作成してすぐ確定します。\n話す：右 ⌥ を押したまま話すと、カーソルの横で波形が動きます。離すと「えー、あの」や言い直しを整えて確定。続けて ⌃数字 でその言語に訳せます。Mac の音声入力（Fn を2回）で話した後も ⌃数字 で訳し、⌃` で整えられます。\n選んで翻訳：入力欄で自分の文を選ぶと横に「訳」ボタン。クリックすると訳文に置き換えます。\n推敲：文を打ったら ⌃`。設定で選んだ話し方（自然・丁寧・気配り…）に直し、Enter で確定。\nショートカットは設定で変更できます。「訳」「整」ボタンは設定 › 候補バーでオン。\nスタンプ：気持ちを入力して `、数字でコピー、⌘V で送信。\nスクリーンショット：⌃⌥A を押して範囲をドラッグ。四角・矢印・モザイク・文字の書き込み、文字の抽出・翻訳、画面へのピン留め、保存ができます。Return でコピー、Esc でキャンセル。\nAI サービス（Claude、ChatGPT プランなど）：メニューバーの入力アイコン › 設定。\n設定が見つからない：拡張「画面ガイド」を入れて Control を2回押して質問。\nスマホでも：App Store で「Typefly」を検索するか、メニューの「iPhone 版」から。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打拼音，空格或数字选词，单按 Shift 轮流换设置里打开的输入语言。\n看外文：在网页、聊天、PDF 里选中外文，按中文那一行的键（比如 ⌃1），旁边弹出中文意思（也可以连按两下 ⌘C）。\n要发外文：打完一句按那种语言旁边的键（设置里每种语言后面写着，比如 ⌃2 日文），马上译好上屏；选中一段字连按两下 Control，译成键号最小的另一种语言。\n回复客人：先选中客人的话，再用中文打要点，按要回的那种语言的键（比如 ⌃2），会照客人的上下文写成商务敬语回复上屏。\n说话：按住右 ⌥ 说，光标旁有波浪在跳；松开后自动去掉「嗯、呃」、停顿和重复，整理好上屏，接着按 ⌃数字 就译成那种语言。用 Mac 听写（连按两下 Fn）说完，也能按 ⌃数字 译、按 ⌃` 整理。\n选字就翻译：在输入框里选中一段中文，旁边会出「译」按钮，点一下就换成外文。\n润色：打完一句按 ⌃`，按设置里选的说话风格（通顺、礼貌、高情商…）改好，回车上屏。\n快捷键能在设置里改；想要「译」「润」按钮，在设置 › 候选条里打开。\n表情包：打一句心情按 ` 键，按数字拷贝，再 ⌘V 发出去。\n截图：按 ⌃⌥A 拖一块，能画框、箭头、马赛克、写字，提取文字、翻译，钉在屏幕上、保存；回车拷贝，Esc 取消。\nAI 服务（Claude、ChatGPT 订阅等）：菜单栏输入法图标 › 设置。\n找不到某个设置在哪：装上扩展「屏幕向导」，双击 Control 问一句。\n手机上也能用：App Store 搜「自由输入法」，或者点菜单里的「iPhone 版」。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打拼音，空格或數字選詞，單按 Shift 輪流換設定裡打開的輸入語言。\n看外文：在網頁、聊天、PDF 裡選取外文，按中文那一行的鍵（比如 ⌃1），旁邊彈出中文意思（也可以連按兩下 ⌘C）。\n要發外文：打完一句按那種語言旁邊的鍵（設定裡每種語言後面寫著，比如 ⌃2 日文），馬上譯好上屏；選取一段字連按兩下 Control，譯成鍵號最小的另一種語言。\n回覆客人：先選中客人的話，再用中文打要點，按要回的那種語言的鍵（比如 ⌃2），會照客人的上下文寫成商務敬語回覆上屏。\n說話：按住右 ⌥ 說，游標旁有波浪在跳；放開後自動去掉「嗯、呃」、停頓和重複，整理好上屏，接著按 ⌃數字 就譯成那種語言。用 Mac 聽寫（連按兩下 Fn）說完，也能按 ⌃數字 譯、按 ⌃` 整理。\n選字就翻譯：在輸入框裡選中一段中文，旁邊會出「譯」按鈕，點一下就換成外文。\n潤色：打完一句按 ⌃`，按設定裡選的說話風格（通順、禮貌、高情商…）改好，回車上屏。\n快捷鍵能在設定裡改；想要「譯」「潤」按鈕，在設定 › 候選條裡打開。\n表情包：打一句心情按 ` 鍵，按數字拷貝，再 ⌘V 發出去。\n截圖：按 ⌃⌥A 拖一塊，能畫框、箭頭、馬賽克、寫字，擷取文字、翻譯，釘在螢幕上、儲存；Return 拷貝，Esc 取消。\nAI 服務（Claude、ChatGPT 訂閱等）：選單列輸入法圖示 › 設定。\n找不到某個設定在哪：裝上擴充「螢幕嚮導」，雙擊 Control 問一句。\n手機上也能用：App Store 搜「自由輸入法」，或者點選單裡的「iPhone 版」。"
+          }
+        }
+      }
+    },
+    "扩展 · 屏幕向导": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extension · Screen Guide"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拡張機能 · 画面ガイド"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扩展 · 屏幕向导"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擴充功能 · 螢幕嚮導"
+          }
+        }
+      }
+    },
+    "找不到在哪？问屏幕…（双击 Control）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't Find Something? Ask the Screen… (Press Control Twice)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所がわからない？画面に聞く…（Control を2回）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到在哪？问屏幕…（双击 Control）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到在哪？問螢幕…（雙擊 Control）"
+          }
+        }
+      }
+    },
+    "找不到在哪？问屏幕…（扩展，没装）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't Find Something? Ask the Screen… (extension not installed)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所がわからない？画面に聞く…（拡張機能、未インストール）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到在哪？问屏幕…（扩展，没装）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到在哪？問螢幕…（擴充功能，沒裝）"
+          }
+        }
+      }
+    },
+    "找不到某个设置在哪时：双击 Control，用中文问一句（比如「怎么关掉通知预览」），屏幕上就圈出要点的地方，一步步带你找到。\n这是 Typefly 的扩展，要单独安装：把「Typefly 屏幕向导」放进「应用程序」文件夹，输入法会自动加载它。\n录屏权限只给扩展，输入法本身看不到屏幕。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't find a setting? Press Control twice and ask in your own words (for example \"how do I turn off notification previews\"). The place to click is circled on screen, step by step.\nThis is a Typefly extension that you install separately: put \"Typefly Guide\" in the Applications folder and the input method loads it automatically.\nOnly the extension gets screen recording permission; the input method itself can't see your screen."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定の場所がわからないときは Control を2回押して、ふだんの言葉で質問します（例：「通知のプレビューを消すには」）。クリックする場所が画面上で囲まれ、一歩ずつ案内します。\nこれは Typefly の拡張機能で、別にインストールします。「Typefly Guide」を「アプリケーション」フォルダに入れると、入力メソッドが自動で読み込みます。\n画面収録の許可は拡張機能だけに与えます。入力メソッド自体は画面を見られません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到某个设置在哪时：双击 Control，用中文问一句（比如「怎么关掉通知预览」），屏幕上就圈出要点的地方，一步步带你找到。\n这是 Typefly 的扩展，要单独安装：把「Typefly 屏幕向导」放进「应用程序」文件夹，输入法会自动加载它。\n录屏权限只给扩展，输入法本身看不到屏幕。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到某個設定在哪時：雙擊 Control，用中文問一句（比如「怎麼關掉通知預覽」），螢幕上就圈出要點的地方，一步步帶你找到。\n這是 Typefly 的擴充功能，要單獨安裝：把「Typefly 螢幕嚮導」放進「應用程式」檔案夾，輸入法會自動載入它。\n錄螢幕權限只給擴充功能，輸入法本身看不到螢幕。"
+          }
+        }
+      }
+    },
+    "把 AI 写好的外文再翻回母语给你看（不上屏），发之前一眼看出它说了什么、语气对不对。每次多用一次 AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI translates its own result back into your language (not typed), so you can see what it says and how polite it sounds before sending. Uses AI once more each time."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI が書いた外国語を母語に訳し戻して表示します（入力はされません）。送る前に内容と言葉づかいをすぐ確認できます。毎回 AI を 1 回多く使います"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把 AI 写好的外文再翻回母语给你看（不上屏），发之前一眼看出它说了什么、语气对不对。每次多用一次 AI"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把 AI 寫好的外文再翻回母語給你看（不上屏），發之前一眼看出它說了什麼、語氣對不對。每次多用一次 AI"
+          }
+        }
+      }
+    },
+    "拖动移动 · 滚轮缩放 · 双击或 Esc 关闭 · 右键拷贝、保存": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to move · Scroll to zoom · Double-click or Esc to close · Right-click to copy or save"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ドラッグで移動 · スクロールで拡大縮小 · ダブルクリックか Esc で閉じる · 右クリックでコピー・保存"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖动移动 · 滚轮缩放 · 双击或 Esc 关闭 · 右键拷贝、保存"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖動移動 · 滾輪縮放 · 按兩下或 Esc 關閉 · 右鍵拷貝、儲存"
+          }
+        }
+      }
+    },
+    "按 ⌘V 粘贴，再按回车发出去": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press ⌘V to paste, then Return to send"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌘V で貼り付けて、リターンで送信"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按 ⌘V 粘贴，再按回车发出去"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按 ⌘V 貼上，再按 Return 發出去"
+          }
+        }
+      }
+    },
+    "按住哪个键说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold this key to talk"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話すときに押し続けるキー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住哪个键说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住哪個鍵說話"
+          }
+        }
+      }
+    },
+    "按住键说话，光标旁有波浪在跳，松开上屏；说完接着按 ⌃数字 就译成那种语言。声音不出这台 Mac、不存；识别的语言跟着现在打的语言（单按 Shift 换）。没有 AI 时原样上屏。第一次用会问麦克风和语音识别权限。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold the key and talk; a wave moves next to the cursor. Release to insert the text, then press ⌃number to translate it. Your voice stays on this Mac and isn't saved. It listens in the language you're typing (single Shift switches). Without an AI service the text is inserted as is. The first time, macOS asks for microphone and speech recognition permission."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを押しながら話すと、カーソルの横で波が動きます。離すと入力され、続けて ⌃数字 でその言語に訳せます。音声はこの Mac から出ず、保存もしません。認識する言語は今入力している言語です（Shift 1 回で切り替え）。AI がないときはそのまま入力します。初回はマイクと音声認識の許可を求められます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住键说话，光标旁有波浪在跳，松开上屏；说完接着按 ⌃数字 就译成那种语言。声音不出这台 Mac、不存；识别的语言跟着现在打的语言（单按 Shift 换）。没有 AI 时原样上屏。第一次用会问麦克风和语音识别权限。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住鍵說話，游標旁有波浪在跳，鬆開上屏；說完接著按 ⌃數字 就譯成那種語言。聲音不出這台 Mac、不存；識別的語言跟著現在打的語言（單按 Shift 換）。沒有 AI 時原樣上屏。第一次用會問麥克風和語音識別權限。"
+          }
+        }
+      }
+    },
+    "按快捷键后拖一块（或点一下窗口），旁边的工具条能画框、箭头、画笔、写字、打马赛克、撤销，提取文字（本机识别）、翻译成「选中外文时译成」的语言，钉在屏幕上、保存或拷贝（回车 = 拷贝，Esc = 取消）。关掉快捷键后，输入法菜单里的「截图」照样能用。第一次用要在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开自由输入法 Typefly；只在按快捷键时拍一次屏幕，截图不存、不上传。全部免费。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press the shortcut, then drag an area (or click a window). The toolbar next to it can draw boxes, arrows, pen strokes, text and mosaic, undo, extract text (on this Mac), translate into your reading language, pin to the screen, save or copy (Return = copy, Esc = cancel). Turned off, the shortcut is free and “Screenshot” in the input menu still works. The first time, turn on Typefly in System Settings › Privacy & Security › Screen & System Audio Recording. The screen is captured only when you press the shortcut; shots are not stored or uploaded. All free."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートカットを押して範囲をドラッグ（またはウインドウをクリック）。横のツールバーで四角・矢印・ペン・文字・モザイク・取り消し、文字の抽出（この Mac 上で認識）、読む言語への翻訳、画面へのピン留め、保存、コピー（Return = コピー、Esc = キャンセル）ができます。ショートカットをオフにしても、入力メニューの「スクリーンショット」は使えます。初回は「システム設定 › プライバシーとセキュリティ › 画面とシステムオーディオ録音」で Typefly をオンにしてください。画面を撮るのはショートカットを押したときだけで、画像は保存も送信もしません。すべて無料です。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按快捷键后拖一块（或点一下窗口），旁边的工具条能画框、箭头、画笔、写字、打马赛克、撤销，提取文字（本机识别）、翻译成「选中外文时译成」的语言，钉在屏幕上、保存或拷贝（回车 = 拷贝，Esc = 取消）。关掉快捷键后，输入法菜单里的「截图」照样能用。第一次用要在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开自由输入法 Typefly；只在按快捷键时拍一次屏幕，截图不存、不上传。全部免费。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按快捷鍵後拖一塊（或點一下視窗），旁邊的工具列能畫框、箭頭、畫筆、寫字、打馬賽克、撤銷，擷取文字（本機辨識）、翻譯成「選取外文時譯成」的語言，釘在螢幕上、儲存或拷貝（Return = 拷貝，Esc = 取消）。關掉快捷鍵後，輸入法選單裡的「截圖」照樣能用。第一次用要在「系統設定 › 隱私權與安全性 › 螢幕與系統錄音」裡打開自由輸入法 Typefly；只在按快捷鍵時拍一次螢幕，截圖不存、不上傳。全部免費。"
+          }
+        }
+      }
+    },
+    "按新的键…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press keys…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーを押す…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按新的键…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按新的鍵…"
+          }
+        }
+      }
+    },
+    "按每次调用返回的 tokens 记账，Claude 按官方价估算，其他服务商按你填的单价。ChatGPT 订阅走套餐额度，不另外收费；Mac 自带翻译免费。实际以服务商账单为准。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Counted from the tokens each request reports. Claude uses its official prices; other providers use the prices you enter. Your ChatGPT plan covers its own usage at no extra charge, and Mac Translation is free. Your provider's bill is what you actually pay."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "リクエストごとに返されるトークン数で集計します。Claude は公式価格、その他のサービスは入力した単価で計算します。ChatGPT のプランは利用枠の範囲内で追加料金はかからず、Mac 標準の翻訳は無料です。実際の金額は各サービスの請求をご確認ください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按每次调用返回的 tokens 记账，Claude 按官方价估算，其他服务商按你填的单价。ChatGPT 订阅走套餐额度，不另外收费；Mac 自带翻译免费。实际以服务商账单为准。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按每次呼叫回傳的 tokens 記帳，Claude 按官方價估算，其他服務商按你填的單價。ChatGPT 訂閱走方案額度，不另外收費；Mac 內建翻譯免費。實際以服務商帳單為準。"
+          }
+        }
+      }
+    },
+    "按钮不显示时用快捷键翻译、润色（上面每种语言旁边写着键）；鼠标停在按钮上会显示它的快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without buttons, translate and polish with shortcuts (each language above shows its key). Hover over a button to see its shortcut."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ボタンを出さないときはショートカットで翻訳・推敲します（上の各言語の横にキーが出ます）。ボタンにポインタを置くとショートカットが出ます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按钮不显示时用快捷键翻译、润色（上面每种语言旁边写着键）；鼠标停在按钮上会显示它的快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按鈕不顯示時用快捷鍵翻譯、潤色（上面每種語言旁邊寫著鍵）；滑鼠停在按鈕上會顯示它的快捷鍵"
+          }
+        }
+      }
+    },
+    "按键监听已重开": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key listener restarted"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キー監視を再起動しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按键监听已重开"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按鍵監聽已重開"
+          }
+        }
+      }
+    },
+    "按键监听还是开不起来，请重启电脑": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The key listener still won't start; please restart your Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キー監視が起動しません。Mac を再起動してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按键监听还是开不起来，请重启电脑"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按鍵監聽還是開不起來，請重新開機"
+          }
+        }
+      }
+    },
+    "换成%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Switch to %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@に切り替え"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "换成%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "換成%@"
+          }
+        }
+      }
+    },
+    "换输入语言  单按 Shift 轮流换": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change input language  Tap Shift to cycle"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力言語を切り替え  Shift だけ押すと順番に切り替え"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "换输入语言  单按 Shift 轮流换"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "換輸入語言  單按 Shift 輪流換"
+          }
+        }
+      }
+    },
+    "换风格": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change style"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スタイル変更"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "换风格"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "換風格"
+          }
+        }
+      }
+    },
+    "提取文字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Extract text"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字を抽出"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提取文字"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "擷取文字"
+          }
+        }
+      }
+    },
+    "撤销 ⌘Z": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo ⌘Z"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り消す ⌘Z"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销 ⌘Z"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤銷 ⌘Z"
+          }
+        }
+      }
+    },
+    "收起": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收起"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收起"
+          }
+        }
+      }
+    },
+    "改了马上生效 · 点别处或按 Esc 收起": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes apply right away · Click elsewhere or press Esc to close"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更はすぐに反映 · ほかをクリックするか Esc で閉じる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改了马上生效 · 点别处或按 Esc 收起"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改了馬上生效 · 點別處或按 Esc 收起"
+          }
+        }
+      }
+    },
+    "改回原文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元に戻す"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改回原文"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "改回原文"
+          }
+        }
+      }
+    },
+    "文字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テキスト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字"
+          }
+        }
+      }
+    },
+    "断开 ChatGPT": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnect ChatGPT"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT との接続を解除"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "断开 ChatGPT"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中斷 ChatGPT 連線"
+          }
+        }
+      }
+    },
+    "新版用不了、快捷键不灵时点这里：快捷键恢复默认，删掉旧版留下的设置，重开按键监听。常用词、AI 服务和 Key、输入语言、说话风格都不动。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the new version doesn't work or shortcuts stop responding, click here: shortcuts go back to the defaults, settings left by old versions are removed and the key listener restarts. Your words, AI service and key, input languages and writing style stay as they are."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいバージョンが動かない・ショートカットが効かないときはここをクリック：ショートカットを初期設定に戻し、古いバージョンの設定を削除し、キー監視を再起動します。登録した単語、AI サービスとキー、入力言語、話し方はそのままです。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新版用不了、快捷键不灵时点这里：快捷键恢复默认，删掉旧版留下的设置，重开按键监听。常用词、AI 服务和 Key、输入语言、说话风格都不动。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新版用不了、快捷鍵不靈時點這裡：快捷鍵恢復預設，刪掉舊版留下的設定，重開按鍵監聽。常用詞、AI 服務和 Key、輸入語言、說話風格都不動。"
+          }
+        }
+      }
+    },
+    "新的键要带 ⌃ ⌥ ⌘ 之一，改的时候按 ⌫ 就不用这个键；没有字可译时这些键照常给 App": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A new key needs ⌃, ⌥ or ⌘; press ⌫ while changing to turn it off. With nothing to translate, the keys go to the app as usual."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいキーには ⌃ ⌥ ⌘ のどれかが必要。変更中に ⌫ でオフ。翻訳する文字がないときはアプリにそのまま渡します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新的键要带 ⌃ ⌥ ⌘ 之一，改的时候按 ⌫ 就不用这个键；没有字可译时这些键照常给 App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新的鍵要帶 ⌃ ⌥ ⌘ 之一，改的時候按 ⌫ 就不用這個鍵；沒有字可譯時這些鍵照常給 App"
+          }
+        }
+      }
+    },
+    "日": {
+      "comment": "输入语言按钮：日文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あ"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "あ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "日"
+          }
+        }
+      }
+    },
+    "明天下午三点见，不见不散": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See you tomorrow at 3 pm. I'll be there!"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明日の午後3時に会いましょう。待ってます！"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明天下午三点见，不见不散"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明天下午三點見，不見不散"
+          }
+        }
+      }
+    },
+    "显示翻译按钮（「译」「润」）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Translate Buttons (“Tr”, “Po”)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳ボタンを表示（「訳」「整」）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示翻译按钮（「译」「润」）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示翻譯按鈕（「譯」「潤」）"
+          }
+        }
+      }
+    },
+    "松开结束 · Esc 取消": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let go to finish · Esc to cancel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "離すと終了 · Esc で取消"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "松开结束 · Esc 取消"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放開結束 · Esc 取消"
+          }
+        }
+      }
+    },
+    "椭圆": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ellipse"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "楕円"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "椭圆"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "橢圓"
+          }
+        }
+      }
+    },
+    "正在做%@表情包：「%@」…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Making %@ stickers: “%@”…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@のスタンプを作成中：「%@」…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在做%@表情包：「%@」…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在做%@貼圖：「%@」…"
+          }
+        }
+      }
+    },
+    "正在写回复…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing the reply…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "返信を作成中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写回复…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在寫回覆…"
+          }
+        }
+      }
+    },
+    "正在听 · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listening · %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "聞いています · %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在听 · %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在聽 · %@"
+          }
+        }
+      }
+    },
+    "正在整理…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleaning up…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整えています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在整理…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在整理…"
+          }
+        }
+      }
+    },
+    "正在核对意思…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking the meaning…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "意味を確認中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在核对意思…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在核對意思…"
+          }
+        }
+      }
+    },
+    "正在润色成「%@」…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polishing: %@…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」に整えています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在润色成「%@」…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在潤色成「%@」…"
+          }
+        }
+      }
+    },
+    "正在翻译…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在翻译…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在翻譯…"
+          }
+        }
+      }
+    },
+    "正在翻译「%@」…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating “%@”…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を翻訳しています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在翻译「%@」…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在翻譯「%@」…"
+          }
+        }
+      }
+    },
+    "正在识别…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recognizing…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認識中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在识别…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在辨識…"
+          }
+        }
+      }
+    },
+    "正在译成%@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating into %@…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@に翻訳しています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在译成%@…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在譯成%@…"
+          }
+        }
+      }
+    },
+    "正在读取…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込み中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在讀取…"
+          }
+        }
+      }
+    },
+    "没听到说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Didn't hear anything"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "声が聞こえませんでした"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没听到说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒聽到說話"
+          }
+        }
+      }
+    },
+    "没有完成连接，请回到 Typefly 设置窗口重试。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The connection didn't finish. Go back to the Typefly settings window and try again."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続が完了しませんでした。Typefly の設定ウインドウに戻って、もう一度お試しください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有完成连接，请回到 Typefly 设置窗口重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有完成連接，請回到 Typefly 設定視窗重試。"
+          }
+        }
+      }
+    },
+    "没能核对意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't check the meaning"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "意味を確認できませんでした"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没能核对意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒能核對意思"
+          }
+        }
+      }
+    },
+    "没认出文字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No text found"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文字が見つかりません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没认出文字"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒認出文字"
+          }
+        }
+      }
+    },
+    "法": {
+      "comment": "输入语言按钮：法文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fr"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仏"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "法"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "法"
+          }
+        }
+      }
+    },
+    "泰": {
+      "comment": "输入语言按钮：泰文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไท"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "泰"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "泰"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "泰"
+          }
+        }
+      }
+    },
+    "泰文（Kedmanee）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thai (Kedmanee)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイ語（Kedmanee）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "泰文（Kedmanee）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "泰文（Kedmanee）"
+          }
+        }
+      }
+    },
+    "润": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "整"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "润"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "潤"
+          }
+        }
+      }
+    },
+    "润色（上次的风格）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polish (last style)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推敲（前回のスタイル）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "润色（上次的风格）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "潤色（上次的風格）"
+          }
+        }
+      }
+    },
+    "润色（按上面的说话风格）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polish (in the writing style above)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "推敲（上の話し方で）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "润色（按上面的说话风格）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "潤色（按上面的說話風格）"
+          }
+        }
+      }
+    },
+    "激活": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activate"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有効にする"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "激活"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啟用"
+          }
+        }
+      }
+    },
+    "点一下再按新的键（要带 ⌃ ⌥ ⌘ 之一）；Esc 不改，⌫ 不用快捷键。只在有字可译时才接这些键，别的时候照常交给 App": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click, then press the new keys (include ⌃, ⌥ or ⌘). Esc keeps the old one, ⌫ removes it. These keys are only taken when there is text to translate; otherwise they go to the app as usual."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "クリックして新しいキーを押します（⌃ ⌥ ⌘ のどれかを含める）。Esc で変更なし、⌫ でショートカットなし。訳せる文があるときだけ使い、それ以外はアプリにそのまま渡します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点一下再按新的键（要带 ⌃ ⌥ ⌘ 之一）；Esc 不改，⌫ 不用快捷键。只在有字可译时才接这些键，别的时候照常交给 App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點一下再按新的鍵（要帶 ⌃ ⌥ ⌘ 之一）；Esc 不改，⌫ 不用快捷鍵。只在有字可譯時才接這些鍵，別的時候照常交給 App"
+          }
+        }
+      }
+    },
+    "版本 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バージョン %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 %@"
+          }
+        }
+      }
+    },
+    "现在用 %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Using %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ を使用中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在用 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在用 %@"
+          }
+        }
+      }
+    },
+    "现在用 Mac 自带翻译": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Using Mac Translation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 標準の翻訳を使用中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在用 Mac 自带翻译"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在用 Mac 內建翻譯"
+          }
+        }
+      }
+    },
+    "用 ChatGPT 账号登录": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sign in with ChatGPT"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT アカウントでログイン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 ChatGPT 账号登录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 ChatGPT 帳號登入"
+          }
+        }
+      }
+    },
+    "用你的 ChatGPT Plus / Pro 订阅额度翻译，不用另外买 API。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate with your ChatGPT Plus / Pro plan. No separate API purchase needed."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT Plus / Pro のプランの利用枠で翻訳します。API を別に買う必要はありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用你的 ChatGPT Plus / Pro 订阅额度翻译，不用另外买 API。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用你的 ChatGPT Plus / Pro 訂閱額度翻譯，不用另外買 API。"
+          }
+        }
+      }
+    },
+    "用我的风格": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use My Style"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分のスタイルを使う"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用我的风格"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用我的風格"
+          }
+        }
+      }
+    },
+    "画笔": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pen"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ペン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画笔"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "畫筆"
+          }
+        }
+      }
+    },
+    "看不懂这段%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't read this %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この%@を読み取れませんでした"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "看不懂这段%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "看不懂這段%@"
+          }
+        }
+      }
+    },
+    "看例子挑一种口气。⌃` 润色时如果刚选中、拷贝过对方的话，会一起看，按场合写：闲聊就轻松，客户催货就先客气安抚、再把问的每一点答到，没有的信息用【】留给你填": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick a tone from the examples. When you polish with ⌃` right after selecting or copying the other person's message, it is read too and the reply fits the situation: light for a chat; for a customer chasing an order, a polite, reassuring opening and then an answer to every point. Missing facts are left as 【】 for you to fill in."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "例を見て口調を選びます。相手のメッセージを選択・コピーした直後に ⌃` で推敲すると、それも読んで場面に合わせて書きます：雑談なら軽く、催促するお客様にはまず丁寧にお詫び・安心させてから質問すべてに答えます。わからない情報は【】で残します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "看例子挑一种口气。⌃` 润色时如果刚选中、拷贝过对方的话，会一起看，按场合写：闲聊就轻松，客户催货就先客气安抚、再把问的每一点答到，没有的信息用【】留给你填"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "看例子挑一種口氣。⌃` 潤色時如果剛選取、拷貝過對方的話，會一起看，按場合寫：閒聊就輕鬆，客戶催貨就先客氣安撫、再把問的每一點答到，沒有的資訊用【】留給你填"
+          }
+        }
+      }
+    },
+    "矩形": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rectangle"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "四角形"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "矩形"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "矩形"
+          }
+        }
+      }
+    },
+    "第 %@ 个": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No. %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 番目"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 个"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %@ 個"
+          }
+        }
+      }
+    },
+    "等待登录…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for sign-in…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログインを待っています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待登录…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待登入…"
+          }
+        }
+      }
+    },
+    "箭头": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrow"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "矢印"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "箭头"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "箭頭"
+          }
+        }
+      }
+    },
+    "系统自带翻译不支持「%@」：可以在%@里接上 AI 服务": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac Translation doesn't support %@. You can connect an AI service in %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 標準の翻訳は「%@」に対応していません。%@ で AI サービスをつなげます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统自带翻译不支持「%@」：可以在%@里接上 AI 服务"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統內建翻譯不支援「%@」：可以在%@裡接上 AI 服務"
+          }
+        }
+      }
+    },
+    "繁": {
+      "comment": "输入语言按钮：繁体中文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "繁"
+          }
+        }
+      }
+    },
+    "翻译、润色、表情包用哪个 AI": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Which AI to use for translation, polishing and stickers"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳・整える・スタンプに使う AI"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译、润色、表情包用哪个 AI"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯、潤色、貼圖用哪個 AI"
+          }
+        }
+      }
+    },
+    "翻译、润色快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate & Polish Shortcuts"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳・推敲のショートカット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译、润色快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯、潤色快捷鍵"
+          }
+        }
+      }
+    },
+    "翻译、润色快捷键恢复默认": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate and polish shortcuts reset to defaults"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳・推敲のショートカットを初期設定に戻しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译、润色快捷键恢复默认"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯、潤色快捷鍵恢復預設"
+          }
+        }
+      }
+    },
+    "翻译不了": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't translate"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳できません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译不了"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯不了"
+          }
+        }
+      }
+    },
+    "翻译与润色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate & polish"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳と推敲"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译与润色"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯與潤色"
+          }
+        }
+      }
+    },
+    "翻译没成功": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translation failed"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳できませんでした"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译没成功"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯沒成功"
+          }
+        }
+      }
+    },
+    "翻译还没开通：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translation isn't turned on yet: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳がまだ有効になっていません：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻译还没开通：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻譯還沒開通：%@"
+          }
+        }
+      }
+    },
+    "能说的语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Languages you can speak"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話せる言語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "能说的语言"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "能說的語言"
+          }
+        }
+      }
+    },
+    "自定义：我的风格": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom: My Style"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタム：自分のスタイル"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自定义：我的风格"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂：我的風格"
+          }
+        }
+      }
+    },
+    "自由输入法 Typefly · Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typefly · Mac"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typefly · Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由输入法 Typefly · Mac"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由輸入法 Typefly · Mac"
+          }
+        }
+      }
+    },
+    "自由输入法 Typefly · 设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typefly · Settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Typefly · 設定"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由输入法 Typefly · 设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自由輸入法 Typefly · 設定"
+          }
+        }
+      }
+    },
+    "英": {
+      "comment": "输入语言按钮：英文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英"
+          }
+        }
+      }
+    },
+    "英文单词联想和纠错": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English word suggestions and autocorrect"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英単語の予測と自動修正"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英文單字聯想和糾錯"
+          }
+        }
+      }
+    },
+    "英文标点 .,": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English punctuation .,"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "半角の句読点 .,"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英文标点 .,"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "英文標點 .,"
+          }
+        }
+      }
+    },
+    "获取 %@ 的 Key ›": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get a %@ key ›"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ のキーを取得 ›"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取 %@ 的 Key ›"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取得 %@ 的 Key ›"
+          }
+        }
+      }
+    },
+    "菜单栏输入法图标 › 设置…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "menu bar input icon › Settings…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーの入力アイコン › 設定…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "菜单栏输入法图标 › 设置…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單列輸入法圖示 › 設定…"
+          }
+        }
+      }
+    },
+    "葡萄牙文": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portuguese"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ポルトガル語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "葡萄牙文"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "葡萄牙文"
+          }
+        }
+      }
+    },
+    "表情已拷贝": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sticker copied"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スタンプをコピーしました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表情已拷贝"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "貼圖已拷貝"
+          }
+        }
+      }
+    },
+    "西": {
+      "comment": "输入语言按钮：西班牙文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "西"
+          }
+        }
+      }
+    },
+    "要修一下": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs a fix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修正が必要です"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要修一下"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要修一下"
+          }
+        }
+      }
+    },
+    "要先同意把文字发给 AI 服务：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First allow sending text to the AI service: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先に AI サービスへ文を送ることを許可してください：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要先同意把文字发给 AI 服务：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要先同意把文字發給 AI 服務：%@"
+          }
+        }
+      }
+    },
+    "要带 ⌃ ⌥ ⌘ 之一": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include ⌃, ⌥ or ⌘"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌃ ⌥ ⌘ のどれかが必要"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要带 ⌃ ⌥ ⌘ 之一"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要帶 ⌃ ⌥ ⌘ 之一"
+          }
+        }
+      }
+    },
+    "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「自由输入法 Typefly」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs speech recognition access: System Settings › Privacy & Security › Speech Recognition, turn on “Typefly”"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声認識の許可が必要です：システム設定 › プライバシーとセキュリティ › 音声認識 で「Typefly」をオン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「自由输入法 Typefly」"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要語音辨識權限：系統設定 › 隱私權與安全性 › 語音辨識，打開「自由輸入法 Typefly」"
+          }
+        }
+      }
+    },
+    "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「自由输入法 Typefly」": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Needs microphone access: System Settings › Privacy & Security › Microphone, turn on “Typefly”"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクの許可が必要です：システム設定 › プライバシーとセキュリティ › マイク で「Typefly」をオン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「自由输入法 Typefly」"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要麥克風權限：系統設定 › 隱私權與安全性 › 麥克風，打開「自由輸入法 Typefly」"
+          }
+        }
+      }
+    },
+    "设置（AI 服务、语气）…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings (AI Service, Tone)…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定（AI サービス、口調）…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置（AI 服务、语气）…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定（AI 服務、語氣）…"
+          }
+        }
+      }
+    },
+    "设置（AI 服务、说话风格、快捷键）…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings (AI Service, Writing Style, Shortcuts)…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定（AI サービス、話し方、ショートカット）…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设置（AI 服务、说话风格、快捷键）…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定（AI 服務、說話風格、快速鍵）…"
+          }
+        }
+      }
+    },
+    "识别方式": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recognition"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認識方法"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "识别方式"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "識別方式"
+          }
+        }
+      }
+    },
+    "译": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tr"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訳"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯"
+          }
+        }
+      }
+    },
+    "译完以后": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After translating"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳したあと"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译完以后"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯完以後"
+          }
+        }
+      }
+    },
+    "译成哪种语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate to"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳先"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译成哪种语言"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯成哪種語言"
+          }
+        }
+      }
+    },
+    "译成外文后，在旁边显示它的母语意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "After translating, show what it says in your language"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳後、母語での意味を横に表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译成外文后，在旁边显示它的母语意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯成外文後，在旁邊顯示它的母語意思"
+          }
+        }
+      }
+    },
+    "译成：": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translate to:"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "翻訳先："
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译成："
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯成："
+          }
+        }
+      }
+    },
+    "译文框回到默认位置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translation card back in its default place"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "訳文カードを元の位置に戻しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "译文框回到默认位置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "譯文框回到預設位置"
+          }
+        }
+      }
+    },
+    "试一下": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try It"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試してみる"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "试一下"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "試一下"
+          }
+        }
+      }
+    },
+    "语言按钮（「中」）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language button (“中”)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "言語ボタン（「中」）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语言按钮（「中」）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "語言按鈕（「中」）"
+          }
+        }
+      }
+    },
+    "语音输入": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice input"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声入力"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语音输入"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "語音輸入"
+          }
+        }
+      }
+    },
+    "说完让 AI 整理一遍：去掉「嗯、呃」、停顿和重复，改掉听错的字（每次多用一次 AI）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI cleanup after you speak: remove “um”, pauses and repeats, and fix misheard words (uses AI once each time)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話し終えたら AI で整える：「えー」や間、言い直しを取り、聞き間違いを直す（毎回 AI を 1 回使います）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "说完让 AI 整理一遍：去掉「嗯、呃」、停顿和重复，改掉听错的字（每次多用一次 AI）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "說完讓 AI 整理一遍：去掉「嗯、呃」、停頓和重複，改掉聽錯的字（每次多用一次 AI）"
+          }
+        }
+      }
+    },
+    "说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speak"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話す"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "說話"
+          }
+        }
+      }
+    },
+    "说话风格（翻译、润色都按它）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing Style (for translation and polish)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "話し方のスタイル（翻訳・推敲に使用）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "说话风格（翻译、润色都按它）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "說話風格（翻譯、潤色都按它）"
+          }
+        }
+      }
+    },
+    "贴 3–5 段你自己写过的话（聊天、邮件都行），空一行隔开。只存在这台 Mac 上，润色、翻译时照着学口气，不学内容；输入法不会记你打过的字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste 3–5 things you have written yourself (chats or emails), separated by a blank line. They stay on this Mac. Polishing and translation copy your tone, not the content; the input method never records what you type."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分で書いた文を 3〜5 つ（チャットやメールなど）、空行で区切って貼り付けてください。この Mac にだけ保存され、推敲・翻訳で口調だけを参考にします（内容は使いません）。入力した文字は記録しません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "贴 3–5 段你自己写过的话（聊天、邮件都行），空一行隔开。只存在这台 Mac 上，润色、翻译时照着学口气，不学内容；输入法不会记你打过的字"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "貼 3–5 段你自己寫過的話（聊天、郵件都行），空一行隔開。只存在這台 Mac 上，潤色、翻譯時照著學口氣，不學內容；輸入法不會記你打過的字"
+          }
+        }
+      }
+    },
+    "越": {
+      "comment": "输入语言按钮：越南文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vi"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越"
+          }
+        }
+      }
+    },
+    "越南文（Telex）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vietnamese (Telex)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ベトナム語（Telex）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越南文（Telex）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "越南文（Telex）"
+          }
+        }
+      }
+    },
+    "输入文字，回车完成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type, then press Return"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力して Return で確定"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入文字，回车完成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入文字，按 Return 完成"
+          }
+        }
+      }
+    },
+    "输入法马上重启：点一下输入框就是新版": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The input method is restarting: click a text field to use the new version"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力方法を再起動します：入力欄をクリックすると新しいバージョンになります"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入法马上重启：点一下输入框就是新版"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入法馬上重啟：點一下輸入框就是新版"
+          }
+        }
+      }
+    },
+    "输入语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input languages"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力言語"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入语言"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入語言"
+          }
+        }
+      }
+    },
+    "输入语言和翻译快捷键": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input Languages and Translation Shortcuts"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力言語と翻訳ショートカット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入语言和翻译快捷键"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入語言和翻譯快速鍵"
+          }
+        }
+      }
+    },
+    "输入语言：": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input language:"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力する言語："
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入语言："
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入語言："
+          }
+        }
+      }
+    },
+    "还没接上 AI 服务：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No AI service connected yet: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI サービスが未接続です：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没接上 AI 服务：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒接上 AI 服務：%@"
+          }
+        }
+      }
+    },
+    "还没有": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None yet"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "まだありません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没有"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒有"
+          }
+        }
+      }
+    },
+    "还没连接 ChatGPT：%@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT isn't connected: %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ChatGPT が未接続です：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还没连接 ChatGPT：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒連接 ChatGPT：%@"
+          }
+        }
+      }
+    },
+    "还装着另一份输入法：%@。两份会抢，请删掉它，留下这一份。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Another copy of the input method is installed: %@. The two conflict; please delete it and keep this one."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力方法がもう一つインストールされています：%@。競合するので削除して、こちらを残してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还装着另一份输入法：%@。两份会抢，请删掉它，留下这一份。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還裝著另一份輸入法：%@。兩份會搶，請刪掉它，留下這一份。"
+          }
+        }
+      }
+    },
+    "这个 AI 服务还没填好，暂时用 Mac 自带翻译": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This AI service isn't set up yet, so Mac Translation is used for now"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この AI サービスは未設定のため、今は Mac 標準の翻訳を使います"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个 AI 服务还没填好，暂时用 Mac 自带翻译"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這個 AI 服務還沒填好，暫時用 Mac 內建翻譯"
+          }
+        }
+      }
+    },
+    "这句%@的意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What this %@ says"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この%@の意味"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这句%@的意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這句%@的意思"
+          }
+        }
+      }
+    },
+    "这段短一个假名  ⇧←": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shorten this segment  ⇧←"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文節を短く  ⇧←"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这段短一个假名  ⇧←"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這段短一個假名  ⇧←"
+          }
+        }
+      }
+    },
+    "这段长一个假名  ⇧→": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lengthen this segment  ⇧→"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文節を長く  ⇧→"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这段长一个假名  ⇧→"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這段長一個假名  ⇧→"
+          }
+        }
+      }
+    },
+    "这种语言还不能在本机识别：系统设置 › 键盘 › 听写，加上这种语言": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This language can't be recognized on this Mac yet: add it in System Settings › Keyboard › Dictation"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この言語はまだ端末内で認識できません：システム設定 › キーボード › 音声入力 で追加してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这种语言还不能在本机识别：系统设置 › 键盘 › 听写，加上这种语言"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這種語言還不能在本機辨識：系統設定 › 鍵盤 › 聽寫，加上這種語言"
+          }
+        }
+      }
+    },
+    "选中别人的字": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Text you select"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択した文字"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中别人的字"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選中別人的字"
+          }
+        }
+      }
+    },
+    "选中回复：选中对方的话再打自己的意思，按对方的语言出商务 · 敬语回复": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply to selection: select their message, type what you mean, and get a polite business reply in their language"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択して返信：相手の文を選んで言いたいことを入力すると、相手の言語で丁寧なビジネス返信に"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中回复：选中对方的话再打自己的意思，按对方的语言出商务 · 敬语回复"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選中回覆：選中對方的話再打自己的意思，按對方的語言出商務 · 敬語回覆"
+          }
+        }
+      }
+    },
+    "选中外文按两下 ⌘C 看意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select Foreign Text, Press ⌘C Twice to See Its Meaning"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外国語を選んで ⌘C を2回押すと意味を表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中外文按两下 ⌘C 看意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取外文按兩下 ⌘C 看意思"
+          }
+        }
+      }
+    },
+    "选中外文时译成": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selected foreign text into"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選んだ外国語の翻訳先"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中外文时译成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取外文時譯成"
+          }
+        }
+      }
+    },
+    "选中外文连按两下 ⌘C，在鼠标旁显示中文意思": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select foreign text and press ⌘C twice to see its meaning next to the pointer"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外国語を選んで ⌘C を2回押すと、ポインタのそばに意味を表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中外文连按两下 ⌘C，在鼠标旁显示中文意思"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取外文連按兩下 ⌘C，在滑鼠旁顯示中文意思"
+          }
+        }
+      }
+    },
+    "选中外文连按两下 ⌘C：看中文意思\n⌃⌥A（能改）：截图 · 画框、箭头、马赛克、提取文字、翻译、钉在屏幕上、保存\n⌃1、⌃2…（每种语言旁边的键）：把打的这句（或刚上屏的、选中的字）译成它 · 选中字连按两下 Control：译成键号最小的另一种语言 · ⌃`：润色\nTab / ⇧Tab：候选往后 / 往前选一个（日文就是选预测候选）· `：把这句做成表情包\n单按 Shift：轮流换打开的输入语言 · ⇧+字母：这个词打字母（iPhone）· 回车：字母原样上屏 · Esc：清掉正在打的字母\n日文：空格 分段转换 · ←→ 换一段 · ⇧←→ 这段长短 · 回车 上屏 · F6 平假名 · F7 F8 片假名 · F9 F10 字母": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select foreign text and press ⌘C twice: see the meaning\n⌃⌥A (changeable): screenshot · boxes, arrows, mosaic, extract text, translate, pin, save\n⌃1, ⌃2… (the key next to each language): translate the sentence (or the text you just inserted or selected) into it · Select text and press Control twice: into the other language with the lowest key number · ⌃`: polish\nTab / ⇧Tab: next / previous candidate (in Japanese, picks a predicted word) · `: make a sticker\nTap Shift: cycle through the input languages you turned on · ⇧+letter: type this word in letters (iPhone) · Return: insert the letters as typed · Esc: clear the letters being typed\nJapanese: Space converts by segment · ←→ next segment · ⇧←→ resize segment · Return confirm · F6 hiragana · F7 F8 katakana · F9 F10 letters"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外国語を選んで ⌘C を2回：意味を表示\n⌃⌥A（変更可）：スクリーンショット · 四角、矢印、モザイク、文字の抽出、翻訳、ピン留め、保存\n⌃1・⌃2…（各言語の横のキー）：入力した文（または確定したばかりの文・選んだ文）をその言語に訳す · 文字を選んで Control を2回：キー番号がいちばん小さいほかの言語へ · ⌃`：推敲\nTab / ⇧Tab：次 / 前の候補（日本語では予測候補を選ぶ）· `：スタンプにする\nShift だけ押す：オンにした入力言語を順番に切り替え · ⇧+英字：この単語は英字（iPhone）· Enter：入力した英字のまま確定 · Esc：入力中の英字を消す\n日本語：スペース 文節変換 · ←→ 文節を移動 · ⇧←→ 文節の長さ · Enter 確定 · F6 ひらがな · F7 F8 カタカナ · F9 F10 英字"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中外文连按两下 ⌘C：看中文意思\n⌃⌥A（能改）：截图 · 画框、箭头、马赛克、提取文字、翻译、钉在屏幕上、保存\n⌃1、⌃2…（每种语言旁边的键）：把打的这句（或刚上屏的、选中的字）译成它 · 选中字连按两下 Control：译成键号最小的另一种语言 · ⌃`：润色\nTab / ⇧Tab：候选往后 / 往前选一个（日文就是选预测候选）· `：把这句做成表情包\n单按 Shift：轮流换打开的输入语言 · ⇧+字母：这个词打字母（iPhone）· 回车：字母原样上屏 · Esc：清掉正在打的字母\n日文：空格 分段转换 · ←→ 换一段 · ⇧←→ 这段长短 · 回车 上屏 · F6 平假名 · F7 F8 片假名 · F9 F10 字母"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選中外文連按兩下 ⌘C：看中文意思\n⌃⌥A（能改）：截圖 · 畫框、箭頭、馬賽克、擷取文字、翻譯、釘在螢幕上、儲存\n⌃1、⌃2…（每種語言旁邊的鍵）：把打的這句（或剛上屏的、選中的字）譯成它 · 選中字連按兩下 Control：譯成鍵號最小的另一種語言 · ⌃`：潤色\nTab / ⇧Tab：候選往後 / 往前選一個（日文就是選預測候選）· `：把這句做成表情包\n單按 Shift：輪流換打開的輸入語言 · ⇧+字母：這個詞打字母（iPhone）· 回車：字母原樣上屏 · Esc：清掉正在打的字母\n日文：空格 分段轉換 · ←→ 換一段 · ⇧←→ 這段長短 · 回車 上屏 · F6 平假名 · F7 F8 片假名 · F9 F10 字母"
+          }
+        }
+      }
+    },
+    "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「自由输入法 Typefly」。已经开着也不行时，先删掉它再加一次（装新版后系统有时还认旧的）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating selected text with a shortcut and replying to a selection don't work yet: turn on “Typefly” in System Settings › Privacy & Security › Accessibility. If it is already on and still doesn't work, remove it and add it again (after an update macOS sometimes still remembers the old copy)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択したテキストのショートカット翻訳と返信が使えません：システム設定 › プライバシーとセキュリティ › アクセシビリティで「Typefly」をオンにしてください。オンなのに使えないときは、一度削除してから追加し直してください（更新後、古いものを覚えていることがあります）。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「自由输入法 Typefly」。已经开着也不行时，先删掉它再加一次（装新版后系统有时还认旧的）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取文字按快捷鍵翻譯、選取回覆用不了：要在系統設定 › 隱私權與安全性 › 輔助使用裡打開「自由輸入法 Typefly」。已經開著也不行時，先刪掉它再加一次（裝新版後系統有時還認舊的）。"
+          }
+        }
+      }
+    },
+    "选中文字按快捷键翻译的按键监听没开起来。点「一键修复」重开。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The key listener for translating selected text isn't running. Click “Fix it” to restart it."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択テキスト翻訳のキー監視が動いていません。「ワンクリック修復」で再起動します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中文字按快捷键翻译的按键监听没开起来。点「一键修复」重开。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取文字按快捷鍵翻譯的按鍵監聽沒開起來。點「一鍵修復」重開。"
+          }
+        }
+      }
+    },
+    "选中文字翻译要先开一个权限": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating selected text needs one permission"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選んで翻訳するには許可が1つ必要です"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中文字翻译要先开一个权限"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取文字翻譯要先開一個權限"
+          }
+        }
+      }
+    },
+    "选了几种，打字时字下面那排按钮最左边就有几个（比如「中 日」），点一下就换；单按 Shift 换到下一种": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The languages you pick appear at the left of the button row while you type (for example 中 / あ). Click to switch; tap Shift for the next one."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選んだ言語が、入力中のボタン列の左端に出ます（例：中 / あ）。クリックで切り替え、Shift 単押しで次の言語へ。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选了几种，打字时字下面那排按钮最左边就有几个（比如「中 日」），点一下就换；单按 Shift 换到下一种"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選了幾種，打字時字下面那排按鈕最左邊就有幾個（比如「簡 日」），點一下就換；單按 Shift 換到下一種"
+          }
+        }
+      }
+    },
+    "选择…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇…"
+          }
+        }
+      }
+    },
+    "钉在屏幕上": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pin to screen"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画面にピン留め"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "钉在屏幕上"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "釘在螢幕上"
+          }
+        }
+      }
+    },
+    "韩": {
+      "comment": "输入语言按钮：韩文",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "한"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韓"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韩"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韓"
+          }
+        }
+      }
+    },
+    "韩文（两班式）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korean (2-set)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韓国語（2ボル式）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韩文（两班式）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "韓文（兩班式）"
+          }
+        }
+      }
+    },
+    "马赛克": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mosaic"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "モザイク"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "马赛克"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "馬賽克"
+          }
+        }
+      }
+    },
+    "麦克风开不起来，看看是不是被别的 App 占着": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't start the microphone; another app may be using it"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "マイクを開始できません。ほかの App が使っていないか確認してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "麦克风开不起来，看看是不是被别的 App 占着"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "麥克風開不起來，看看是不是被別的 App 佔著"
+          }
+        }
+      }
+    },
+    "右 ⌃": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right ⌃"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌃"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌃"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⌃"
+          }
+        }
+      }
+    },
+    "fn（🌐）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fn (🌐)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fn（🌐）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fn（🌐）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fn（🌐）"
+          }
+        }
+      }
+    },
+    "按一下要用的键…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Press the key to use…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使うキーを押してください…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按一下要用的键…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按一下要用的鍵…"
+          }
+        }
+      }
+    },
+    "用 fn 说话前，先把「系统设置 › 键盘 › 按下 🌐 键时」改成「不执行任何操作」，不然松开时会换输入法或打开表情。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before talking with fn, set System Settings › Keyboard › “Press 🌐 key to” to “Do Nothing”, or releasing it will switch input sources or open emoji."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "fn で話す前に「システム設定 › キーボード › 🌐キーを押して」を「何もしない」にしてください。そのままだと離したときに入力ソースが切り替わったり絵文字が開いたりします。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 fn 说话前，先把「系统设置 › 键盘 › 按下 🌐 键时」改成「不执行任何操作」，不然松开时会换输入法或打开表情。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 fn 說話前，先把「系統設定 › 鍵盤 › 按下 🌐 鍵時」改成「不執行任何動作」，不然放開時會換輸入法或打開表情符號。"
+          }
+        }
+      }
+    },
+    "打开键盘设置": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Keyboard Settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボード設定を開く"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开键盘设置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開鍵盤設定"
+          }
+        }
+      }
+    },
+    "语音输入要在用自由输入法 Typefly 打字时才能用：先在菜单栏切换到自由输入法": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice input works while you type with Typefly: switch to Typefly in the menu bar first."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音声入力は Typefly で入力しているときに使えます。先にメニューバーで Typefly に切り替えてください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "语音输入要在用自由输入法 Typefly 打字时才能用：先在菜单栏切换到自由输入法"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "語音輸入要在用自由輸入法 Typefly 打字時才能用：先在選單列切換到自由輸入法"
+          }
+        }
+      }
+    },
+    "先点一下要打字的地方，再按住说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click where you want to type, then hold the key to talk."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力したい場所をクリックしてから、キーを押したまま話してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先点一下要打字的地方，再按住说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "先點一下要打字的地方，再按住說話"
+          }
+        }
+      }
+    },
+    "左 ⌘": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left ⌘"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌘"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌘"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌘"
+          }
+        }
+      }
+    },
+    "左 ⇧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left ⇧"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⇧"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⇧"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⇧"
+          }
+        }
+      }
+    },
+    "左 ⌥": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left ⌥"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌥"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌥"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌥"
+          }
+        }
+      }
+    },
+    "左 ⌃": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left ⌃"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌃"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌃"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左 ⌃"
+          }
+        }
+      }
+    },
+    "右 ⇧": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right ⇧"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⇧"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⇧"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "右 ⇧"
+          }
+        }
+      }
+    },
+    "Esc 说话时用来取消，不能拿来按住说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc cancels while you talk, so it can't be the talk key."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc は話している途中の取り消しに使うため、話すキーにはできません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 说话时用来取消，不能拿来按住说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esc 說話時用來取消，不能拿來按住說話"
+          }
+        }
+      }
+    },
+    "大写锁定键 Mac 只告诉开关、不告诉按着没有，不能拿来按住说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS only reports Caps Lock on/off, not whether it's held, so it can't be the talk key."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caps Lock は macOS がオン／オフしか伝えず、押しているかどうかが分からないため、話すキーにはできません"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大写锁定键 Mac 只告诉开关、不告诉按着没有，不能拿来按住说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大寫鎖定鍵 Mac 只告訴開關、不告訴按著沒有，不能拿來按住說話"
+          }
+        }
+      }
+    },
+    "单按一下 Shift 还是换输入语言；按住超过 0.25 秒才开始说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A quick Shift tap still switches the input language; hold it for more than 0.25 s to talk."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shift を軽く押すと今まで通り入力言語が切り替わります。0.25 秒以上押し続けると話せます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "单按一下 Shift 还是换输入语言；按住超过 0.25 秒才开始说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "單按一下 Shift 還是換輸入語言；按住超過 0.25 秒才開始說話"
+          }
+        }
+      }
+    },
+    "这个键平时打字也要用：短按照常打字，按住超过 0.25 秒才开始说话": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This key is also used for typing: a quick press types as usual; hold it for more than 0.25 s to talk."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このキーは普段の入力にも使います。軽く押せば今まで通り入力され、0.25 秒以上押し続けると話せます"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这个键平时打字也要用：短按照常打字，按住超过 0.25 秒才开始说话"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這個鍵平時打字也要用：短按照常打字，按住超過 0.25 秒才開始說話"
+          }
+        }
+      }
+    },
+    "按住说话要先在「系统设置 › 隐私与安全性 › 辅助功能」里打开自由输入法 Typefly，才认得出按住和松开（没打开时只能用单个修饰键，有的 App 里没反应）。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold-to-talk needs Typefly turned on in System Settings › Privacy & Security › Accessibility to tell when the key is held and released (without it, only single modifier keys work, and not in every app)."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "押したまま話すには「システム設定 › プライバシーとセキュリティ › アクセシビリティ」で Typefly をオンにしてください。オフのままだと修飾キー単体しか使えず、反応しないアプリもあります。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住说话要先在「系统设置 › 隐私与安全性 › 辅助功能」里打开自由输入法 Typefly，才认得出按住和松开（没打开时只能用单个修饰键，有的 App 里没反应）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住說話要先在「系統設定 › 隱私權與安全性 › 輔助使用」裡打開自由輸入法 Typefly，才認得出按住和放開（沒打開時只能用單個修飾鍵，有的 App 裡沒反應）。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

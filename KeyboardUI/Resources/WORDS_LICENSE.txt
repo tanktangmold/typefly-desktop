@@ -1,0 +1,15 @@
+常用词表（words_en / ru / ko / vi / es / fr / de / pt.txt）
+来源：FrequencyWords by Hermit Dave（https://github.com/hermitdave/FrequencyWords），
+根据 OpenSubtitles 2018（http://opus.nlpl.eu/OpenSubtitles2018.php）统计的词频。
+内容许可：Creative Commons Attribution-ShareAlike 4.0（https://creativecommons.org/licenses/by-sa/4.0/）。
+葡萄牙文（words_pt.txt）用的是巴西葡萄牙文那份（pt_br）。
+改动：每种语言前 5 万词里只留 macOS 系统词典认可的词（德文名词改成大写开头），保留前 4 万个，按原来的词频排序。
+英文（words_en.txt）：en_50k 里只留 macOS 系统词典认可的词，专有名词改成大写开头（michael → Michael），i 改成 I，保留前 3 万个，按原来的词频排序。
+另外插入了为这个 App 写的词（tools/words_extra/<语言>.txt：人名、地名、公司和品牌、新词、聊天用语、法文 c'est 这类带撇号的词），名次是手定的；合并脚本 tools/merge_words_extra.py。
+本目录里这些词表按同样的 CC BY-SA 4.0 许可提供。
+
+泰文词表（words_th.txt）
+来源：PyThaiNLP 的 tnc_freq.txt（泰国国家语料库词频），https://github.com/PyThaiNLP/pythainlp
+许可：Creative Commons Zero 1.0（公共领域）。按次数排序，取前 4 万个泰文词。
+
+生成脚本：tools/make_word_lists.swift、tools/make_english_words.swift、tools/merge_words_extra.py
