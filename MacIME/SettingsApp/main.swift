@@ -61,24 +61,34 @@ func clearQuarantine(_ url: URL) {
     p.waitUntilExit()
 }
 
-/// 用 ditto 复制（保留签名、扩展属性）；先删旧的
+/// 用 ditto 复制（保留签名、扩展属性）；
 func replace(_ dest: URL, with src: URL) throws {
     let fm = FileManager.default
     try fm.createDirectory(at: dest.deletingLastPathComponent(), withIntermediateDirectories: true)
-    if fm.fileExists(atPath: dest.path) { try fm.removeItem(at: dest) }
+    // 先在旁边的临时文件夹里复制完整，再换上：复制到一半出错（磁盘满）时旧版还在
+    let tmp = try fm.url(for: .itemReplacementDirectory, in: .userDomainMask, appropriateFor: dest, create: true)
+    defer { try? fm.removeItem(at: tmp) }
+    let staged = tmp.appendingPathComponent(dest.lastPathComponent)
     let p = Process()
     p.executableURL = URL(fileURLWithPath: "/usr/bin/ditto")
-    p.arguments = [src.path, dest.path]
+    p.arguments = [src.path, staged.path]
     try p.run()
     p.waitUntilExit()
     guard p.terminationStatus == 0 else { throw CocoaError(.fileWriteUnknown) }
-    clearQuarantine(dest)
+    clearQuarantine(staged)
+    if fm.fileExists(atPath: dest.path) { _ = try fm.replaceItemAt(dest, withItemAt: staged) } else { try fm.moveItem(at: staged, to: dest) }
 }
 
-/// 安装包带的输入法装进系统（没装或版本不同才装）。回装了哪一版；没带输入法（开发时的设置 App）回 nil
+/// 装着的比 new 新或一样新：不用装。旧的设置 App 留在「应用程序」里时，点开它不能把新版输入法换回旧版
+func upToDate(_ installed: URL, _ new: String) -> Bool {
+    guard let old = version(installed) else { return false }
+    return old.compare(new, options: .numeric) != .orderedAscending
+}
+
+/// 安装包带的输入法装进系统（没装或装的是旧版才装）。回装了哪一版；没带输入法（开发时的设置 App）回 nil
 func installBundledIME() throws -> String? {
     guard FileManager.default.fileExists(atPath: bundledIME.path), let new = version(bundledIME) else { return nil }
-    if FileManager.default.fileExists(atPath: imeURL.path), version(imeURL) == new { return nil }
+    if FileManager.default.fileExists(atPath: imeURL.appendingPathComponent("Contents/MacOS/Typefly").path), upToDate(imeURL, new) { return nil }
     // 旧版在跑：先停掉（系统下次要用时会开新版）
     for app in NSRunningApplication.runningApplications(withBundleIdentifier: imeID) { app.forceTerminate() }
     Thread.sleep(forTimeInterval: 0.5)
@@ -93,7 +103,7 @@ func installSelfIfNeeded() {
     let inApps = path.hasPrefix("/Applications/") || path.hasPrefix(userApps.path + "/")
     guard !inApps else { return }
     let dest = userApps.appendingPathComponent(Bundle.main.bundleURL.lastPathComponent)
-    if let mine = version(Bundle.main.bundleURL), version(dest) == mine { return }
+    if let mine = version(Bundle.main.bundleURL), upToDate(dest, mine) { return }
     try? replace(dest, with: Bundle.main.bundleURL)
 }
 

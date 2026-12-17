@@ -1,6 +1,9 @@
 import AppKit
 import InputMethodKit
 
+// 输入法另开一个自己来问：新启动的进程有没有屏幕录制权限（PermissionFix）
+if CommandLine.arguments.contains(PermissionFix.checkArgument) { exit(CGPreflightScreenCaptureAccess() ? 0 : 1) }
+
 if let i = CommandLine.arguments.firstIndex(of: "--render-stickers"), i + 1 < CommandLine.arguments.count {
     SelfTest.renderStickers(to: CommandLine.arguments[i + 1])
     exit(0)
@@ -33,7 +36,7 @@ if CommandLine.arguments.contains("--bubble-selftest") {
     MainActor.assumeIsolated { BubbleSelfTest.run() }
 }
 
-// 开发用：Typefly --upgrade-selftest：升级清理、装完检查、一键修复
+// 开发用：Typefly --upgrade-selftest：升级清理、装完检查
 if CommandLine.arguments.contains("--upgrade-selftest") {
     MainActor.assumeIsolated { UpgradeSelfTest.run() }
 }
@@ -105,7 +108,7 @@ MainActor.assumeIsolated { ClipboardWatcher.shared.start() }
 MainActor.assumeIsolated { SelectionTranslator.shared.start() }
 // 任何 App 里选中字按语言键（⌃1…）、连按两下 Control：译成那种语言（能改就替换，只读就弹气泡）
 MainActor.assumeIsolated { SelectionShortcut.shared.startWhenTrusted() }
-DebugLog.write("启动 \(AppInfo.version) 辅助功能权限 \(SelectionTranslator.trusted)")
+DebugLog.write("启动 \(AppInfo.version) 辅助功能权限 \(SelectionTranslator.trusted) 屏幕录制权限 \(CGPreflightScreenCaptureAccess())")
 // 「自由输入法 Typefly 设置」App（启动台、Spotlight）点开时：输入法在跑就由它打开设置面板
 DistributedNotificationCenter.default().addObserver(forName: .init("com.typefly.openSettings"), object: nil, queue: .main) { _ in
     MainActor.assumeIsolated { SettingsWindowController.shared.show() }
@@ -124,6 +127,7 @@ MainActor.assumeIsolated { ScreenshotHotKey.shared.register() }
 DistributedNotificationCenter.default().addObserver(forName: ScreenshotHotKey.changedNote, object: nil, queue: .main) { _ in
     MainActor.assumeIsolated { ScreenshotHotKey.shared.register() }
 }
+MainActor.assumeIsolated { PermissionFix.resumeScreenshotIfNeeded() }
 // 加载扩展：装了「屏幕向导」就在后台打开它（双击 Control、⌃⌥G 由它自己管）
 Extensions.loadInstalled()
 NSApplication.shared.run()

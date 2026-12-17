@@ -16,6 +16,8 @@
 	<string>com.tank.inputmethod.Typefly</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<key>LSHasLocalizedDisplayName</key>
+	<true/>
 	<key>CFBundleName</key>
 	<string>Typefly</string>
 	<key>CFBundlePackageType</key>
@@ -85,7 +87,7 @@
 	<key>TISIntendedLanguage</key>
 	<string>zh-Hans</string>
 	<key>TypeflyExtensionAPI</key>
-	<integer>2</integer>
+	<integer>3</integer>
 	<key>tsInputMethodCharacterRepertoireKey</key>
 	<array>
 		<string>Hans</string>

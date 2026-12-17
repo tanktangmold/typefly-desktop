@@ -74,11 +74,18 @@ if [[ ! -f $OUT/icon/Assets.car || -n "$(find $ROOT/App/AppIcon.icon -newer $OUT
 fi
 cp $OUT/icon/Assets.car $OUT/icon/AppIcon.icns $APP/Contents/Resources/
 ID=$(security find-identity -v -p codesigning | awk -F'"' '/Apple Development/{print $2; exit}')
+# 1.0.90：屏幕录制、辅助功能这些权限跟着「签名要求」走。开发签名默认只认这一张证书，和 Developer ID 的正式版互不相认，
+# 换装后系统设置里开关还开着、实际不给权限。这里改成认「同一个团队」，开发版拿到的权限换成正式版也有效
+REQ=()
+if [[ -n "$ID" ]]; then
+  OU=$(security find-certificate -c "$ID" -p | openssl x509 -noout -subject -nameopt multiline | awk -F' = ' '/organizationalUnitName/{print $2; exit}')
+  [[ -n "$OU" ]] && REQ=(-r "=designated => identifier \"com.tank.inputmethod.Typefly\" and anchor apple generic and certificate leaf[subject.OU] = \"$OU\"")
+fi
 if [[ "$1" == "--release" ]]; then
   # 发布：release.sh 再用 Developer ID 重签、公证；这里先带上 hardened runtime 和权限（麦克风）
   codesign --force --sign "$ID" --options runtime --entitlements Typefly.entitlements --timestamp=none $APP
 else
-  codesign --force --sign "${ID:--}" --timestamp=none $APP
+  codesign --force --sign "${ID:--}" "${REQ[@]}" --timestamp=none $APP
 fi
 echo "built $APP ($VERSION)"
 # 「自由输入法 Typefly 设置」：带图标的小 App，放 ~/Applications，启动台、Spotlight 找得到；点开叫输入法打开设置（SettingsApp/main.swift）
@@ -112,3 +119,6 @@ if [[ "$1" == "--install" ]]; then
   echo $VERSION > VERSION
   echo "installed $DEST — 版本 $VERSION（输入法菜单最下面、设置面板标题旁应显示这个号）"
 fi
+# 只留装好的那份登记在系统里：build、release 里的副本注销掉。副本多了，系统设置的权限列表里会出现好几个名字差不多的，开错一个就不生效（12-18）
+LSREG=/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister
+find "$PWD/$OUT" "$PWD/release" -name "Typefly*.app" -prune 2>/dev/null | while read -r a; do $LSREG -u "$a" >/dev/null 2>&1 || true; done

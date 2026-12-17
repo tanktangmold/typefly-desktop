@@ -224,23 +224,11 @@ final class MacSettingsModel: ObservableObject {
     @Published var axTrusted = SelectionTranslator.trusted
     /// 装完检查出的问题（没有就不显示那一节）
     @Published var problems: [Upgrade.Problem] = Upgrade.problems()
-    /// 一键修复：先问一句；修完显示修了什么
-    @Published var confirmRepair = false
-    @Published var repairDone: [String] = []
-
     func refreshProblems() {
         let p = Upgrade.problems()
         if p != problems { problems = p }
     }
 
-    func repair() {
-        let r = Upgrade.repair()
-        repairDone = r.done
-        shortcutVersion += 1
-        refreshProblems()
-        // 还在跑旧版：重启输入法进程，系统下次要用时就开新版
-        if r.needsRestart { DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) { exit(0) } }
-    }
     /// 「中 日 英」里出现哪几种
     @Published var modes: Set<String> = Set(InputMode.enabled.map(\.rawValue))
 
@@ -562,12 +550,6 @@ struct MacSettingsView: View {
         }
         .formStyle(.grouped)
         .scrollContentBackground(.hidden)
-        .alert("一键修复", isPresented: $m.confirmRepair) {
-            Button("修复") { m.repair() }
-            Button("取消", role: .cancel) {}
-        } message: {
-            Text("会：翻译、润色快捷键恢复默认（你改过的键会改回去）；删掉旧版留下、已经不用的设置；译文框回到默认位置；重开按键监听；还在用旧版时重启输入法。\n不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量记录。")
-        }
     }
 
     @ViewBuilder private var languagesPage: some View {
@@ -795,20 +777,6 @@ struct MacSettingsView: View {
     }
 
     @ViewBuilder private var helpPage: some View {
-            Section {
-                HStack(alignment: .center) {
-                    Text("新版用不了、快捷键不灵时点这里：快捷键恢复默认，删掉旧版留下的设置，重开按键监听。常用词、AI 服务和 Key、输入语言、说话风格都不动。")
-                        .font(.caption).foregroundStyle(.secondary)
-                    Spacer()
-                    Button("一键修复") { m.confirmRepair = true }
-                }
-                if !m.repairDone.isEmpty {
-                    Text(m.repairDone.map { "✓ " + $0 }.joined(separator: "\n")).font(.caption)
-                }
-            } header: {
-                Text("修复")
-            }
-
             Section("快捷键") {
                 Text("""
                 选中外文连按两下 ⌘C：看中文意思
@@ -893,14 +861,12 @@ struct MacSettingsView: View {
                             Button("去打开") { SelectionTranslator.askForPermission() }
                         case .duplicate(let path):
                             Button("在访达里显示") { NSWorkspace.shared.activateFileViewerSelecting([URL(fileURLWithPath: path)]) }
-                        default:
+                        case .oldVersionRunning:
+                            Button("重启输入法") { PermissionFix.restart(thenScreenshot: false) }
+                        case .keyListenerOff:
                             EmptyView()
                         }
                     }
-                }
-                HStack {
-                    Spacer()
-                    Button("一键修复") { m.confirmRepair = true }.buttonStyle(.borderedProminent)
                 }
             } header: {
                 Text("要修一下")
@@ -1036,7 +1002,7 @@ enum SettingsPage: String, CaseIterable, Identifiable {
         case .voice: String(localized: "语音输入")
         case .screenshot: String(localized: "截图")
         case .ai: String(localized: "AI 服务")
-        case .help: String(localized: "帮助与修复")
+        case .help: String(localized: "帮助")
         }
     }
     var symbol: String {

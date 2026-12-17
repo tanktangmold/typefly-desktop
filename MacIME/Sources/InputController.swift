@@ -2418,7 +2418,7 @@ final class TypeflyInputController: IMKInputController {
 
     override func menu() -> NSMenu! {
         let m = NSMenu()
-        // 装完检查出问题（还在用旧版、没给辅助功能权限、装了两份…）：第一行提示，点开设置面板最上面有说明和「一键修复」
+        // 装完检查出问题（还在用旧版、没给辅助功能权限、装了两份…）：第一行提示，点开设置面板最上面有说明和办法
         if !MainActor.assumeIsolated({ Upgrade.problems() }).isEmpty {
             m.addItem(NSMenuItem(title: String(localized: "⚠︎ 有地方要修一下：打开设置…"), action: #selector(showSettings(_:)), keyEquivalent: ""))
             m.addItem(.separator())

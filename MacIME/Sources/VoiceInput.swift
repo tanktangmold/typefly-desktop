@@ -166,8 +166,8 @@ final class VoiceInput {
 
     static func message(_ f: Failure) -> String {
         switch f {
-        case .noMicrophone: return String(localized: "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「自由输入法 Typefly」")
-        case .noSpeech: return String(localized: "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「自由输入法 Typefly」")
+        case .noMicrophone: return String(localized: "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「Typefly」")
+        case .noSpeech: return String(localized: "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「Typefly」")
         case .notOnDevice: return String(localized: "这种语言还不能在本机识别：系统设置 › 键盘 › 听写，加上这种语言")
         case .audio: return String(localized: "麦克风开不起来，看看是不是被别的 App 占着")
         }

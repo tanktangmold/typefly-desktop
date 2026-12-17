@@ -51,16 +51,6 @@ final class SelectionShortcut {
         DebugLog.write("全局语言键：开始")
     }
 
-    /// 一键修复：关掉再开（权限换过、监听被系统停掉时）
-    func restart() {
-        if let tap {
-            CGEvent.tapEnable(tap: tap, enable: false)
-            CFMachPortInvalidate(tap)
-            self.tap = nil
-        }
-        start()
-    }
-
     /// 权限后来才给：隔一会儿再试
     func startWhenTrusted() {
         start()

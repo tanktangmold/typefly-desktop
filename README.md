@@ -8,7 +8,7 @@
 
 | 系统 | 安装包 | 要求 |
 |---|---|---|
-| Mac | [Typefly-Mac-1.0.88.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.88.dmg) | Apple 芯片（M 系列），macOS 26.4 以上 |
+| Mac | [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg) | Apple 芯片（M 系列），macOS 26.4 以上 |
 | Windows | [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe) | 64 位 Windows 10 / 11 |
 
 所有版本见 [Releases](https://github.com/tanktangmold/typefly-desktop/releases)。安装、权限、卸载请看 [安装说明](安装说明.md)。
@@ -105,7 +105,7 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 
 **Typefly is a keyboard with built-in AI translation: type in your own language, press one key, and it is translated before it is sent.** The desktop version is a free trial for now.
 
-- **Mac**: [Typefly-Mac-1.0.88.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.88.dmg). Needs Apple silicon and macOS 26.4 or later. Signed with Developer ID and notarized by Apple.
+- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg). Needs Apple silicon and macOS 26.4 or later. Signed with Developer ID and notarized by Apple.
 - **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe). Needs 64-bit Windows 10/11. Not code-signed yet: at the SmartScreen warning, choose More info › Run anyway.
 - Check the SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt) before installing.
 - Install, permissions and uninstall steps are in [安装说明.md](安装说明.md) (Chinese).
@@ -123,7 +123,7 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 
 **Typefly は AI 翻訳つきの入力方式です。母国語で入力し、キーを一つ押すと外国語に翻訳して入力されます。** デスクトップ版は現在無料でお試しいただけます。
 
-- **Mac**: [Typefly-Mac-1.0.88.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.88.dmg)。Apple シリコン、macOS 26.4 以降が必要です。Developer ID で署名し、Apple の公証を受けています。
+- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg)。Apple シリコン、macOS 26.4 以降が必要です。Developer ID で署名し、Apple の公証を受けています。
 - **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe)。64 ビット版 Windows 10/11 が必要です。まだコード署名がないため、SmartScreen の警告では「詳細情報 › 実行」を選んでください。
 - インストールの前に、[SHA256SUMS.txt](SHA256SUMS.txt) と SHA-256 を照合してください。
 - iPhone 版: [App Store の Typefly](https://apps.apple.com/app/id6838579900)。

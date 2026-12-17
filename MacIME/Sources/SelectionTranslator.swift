@@ -31,10 +31,17 @@ final class SelectionTranslator {
 
     /// 打开「辅助功能」设置（系统会先弹一个带「打开系统设置」按钮的提示，并把自由输入法加进列表）
     static func askForPermission() {
-        let opts = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary
-        if !AXIsProcessTrustedWithOptions(opts),
-           let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") {
-            NSWorkspace.shared.open(url)
+        guard !trusted else { return }
+        Task.detached {
+            // 开关开着却没权限：那条认的是旧版，删掉再按这一版申请
+            PermissionFix.resetEntry("Accessibility")
+            await MainActor.run {
+                let opts = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true] as CFDictionary
+                if !AXIsProcessTrustedWithOptions(opts),
+                   let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility") {
+                    NSWorkspace.shared.open(url)
+                }
+            }
         }
     }
 

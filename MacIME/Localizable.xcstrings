@@ -645,34 +645,6 @@
         }
       }
     },
-    "一键修复": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fix it"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ワンクリック修復"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一键修复"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "一鍵修復"
-          }
-        }
-      }
-    },
     "上一页  -": {
       "localizations": {
         "en": {
@@ -1038,34 +1010,6 @@
         }
       }
     },
-    "会：翻译、润色快捷键恢复默认（你改过的键会改回去）；删掉旧版留下、已经不用的设置；译文框回到默认位置；重开按键监听；还在用旧版时重启输入法。\n不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量记录。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Will: reset the translate and polish shortcuts to the defaults (keys you changed go back); remove unused settings left by old versions; move the translation card back to its default place; restart the key listener; restart the input method if an old version is still running.\nWon't touch: your words, AI service and key, input languages, writing style, usage records."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "実行すること：翻訳・推敲のショートカットを初期設定に戻す（変更したキーも戻ります）、古いバージョンが残した不要な設定を削除、訳文カードを元の位置に戻す、キー監視を再起動、古いバージョンが動いていれば入力方法を再起動。\nそのまま：登録した単語、AI サービスとキー、入力言語、話し方、使用量の記録。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "会：翻译、润色快捷键恢复默认（你改过的键会改回去）；删掉旧版留下、已经不用的设置；译文框回到默认位置；重开按键监听；还在用旧版时重启输入法。\n不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量记录。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "會：翻譯、潤色快捷鍵恢復預設（你改過的鍵會改回去）；刪掉舊版留下、已經不用的設定；譯文框回到預設位置；重開按鍵監聽；還在用舊版時重啟輸入法。\n不動：常用詞、AI 服務和 Key、打開的輸入語言、說話風格、用量記錄。"
-          }
-        }
-      }
-    },
     "俄": {
       "comment": "输入语言按钮：俄文",
       "localizations": {
@@ -1203,34 +1147,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "儲存到"
-          }
-        }
-      }
-    },
-    "修复": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fix"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "修復"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "修复"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "修復"
           }
         }
       }
@@ -1477,34 +1393,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "寫成回覆上屏"
-          }
-        }
-      }
-    },
-    "删掉旧版留下的设置 %lld 个": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Removed %lld settings left by old versions"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "古いバージョンの設定を %lld 件削除しました"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "删掉旧版留下的设置 %lld 个"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "刪掉舊版留下的設定 %lld 個"
           }
         }
       }
@@ -1985,34 +1873,6 @@
         }
       }
     },
-    "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「自由输入法 Typefly」，系统让退出重开时点「退出并重新打开」（输入法会自己重新启动）。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In System Settings › Privacy & Security › Screen & System Audio Recording, turn on “Typefly”. If macOS asks to quit and reopen, click “Quit & Reopen” (the input method restarts by itself).\nThe screen is captured only when you press the screenshot key; shots are not stored or uploaded unless you click Save."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "「システム設定 › プライバシーとセキュリティ › 画面とシステムオーディオ録音」で「Typefly」をオンにしてください。終了して再度開くよう求められたら「終了して再度開く」をクリック（入力方式は自動で再起動します）。\n画面を撮るのはスクリーンショットのキーを押したときだけです。撮った画像は保存も送信もしません（「保存」を押したときだけ選んだフォルダに書き込みます）。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「自由输入法 Typefly」，系统让退出重开时点「退出并重新打开」（输入法会自己重新启动）。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "在「系統設定 › 隱私權與安全性 › 螢幕與系統錄音」裡打開「自由輸入法 Typefly」，系統要求結束並重新開啟時點「結束並重新開啟」（輸入法會自己重新啟動）。\n只在按截圖鍵時拍一次螢幕，截下來的圖不存、不上傳；點「儲存」才寫進你選的資料夾。"
-          }
-        }
-      }
-    },
     "在任何 App 里选中文字按 ⌃数字 翻译、选中回复，要先在系统设置里允许「自由输入法 Typefly」（辅助功能）": {
       "localizations": {
         "en": {
@@ -2461,34 +2321,6 @@
         }
       }
     },
-    "已经装了新版 %@，现在还在用旧版 %@。点「一键修复」换成新版。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "New version %@ is installed, but the old version %@ is still running. Click “Fix it” to switch."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新しいバージョン %@ をインストール済みですが、まだ古いバージョン %@ が動いています。「ワンクリック修復」で切り替えます。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已经装了新版 %@，现在还在用旧版 %@。点「一键修复」换成新版。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "已經裝了新版 %@，現在還在用舊版 %@。點「一鍵修復」換成新版。"
-          }
-        }
-      }
-    },
     "已连接": {
       "localizations": {
         "en": {
@@ -2541,34 +2373,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "已連接 ChatGPT，可以關掉這個頁面，回到 Typefly 設定視窗。"
-          }
-        }
-      }
-    },
-    "帮助与修复": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Help & repair"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ヘルプと修復"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "帮助与修复"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "幫助與修復"
           }
         }
       }
@@ -2878,34 +2682,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "打字、選取自己的字時譯成（可多選）。跟這段字同一種語言的不會出現：打日文時沒有「譯成日文」"
-          }
-        }
-      }
-    },
-    "打开了辅助功能设置，请打开「自由输入法 Typefly」": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opened Accessibility settings; please turn on “Typefly”"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "アクセシビリティ設定を開きました。「Typefly」をオンにしてください"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "打开了辅助功能设置，请打开「自由输入法 Typefly」"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "打開了輔助使用設定，請打開「自由輸入法 Typefly」"
           }
         }
       }
@@ -3358,62 +3134,6 @@
         }
       }
     },
-    "按键监听已重开": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Key listener restarted"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キー監視を再起動しました"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按键监听已重开"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按鍵監聽已重開"
-          }
-        }
-      }
-    },
-    "按键监听还是开不起来，请重启电脑": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The key listener still won't start; please restart your Mac"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "キー監視が起動しません。Mac を再起動してください"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按键监听还是开不起来，请重启电脑"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "按鍵監聽還是開不起來，請重新開機"
-          }
-        }
-      }
-    },
     "换成%@": {
       "localizations": {
         "en": {
@@ -3690,34 +3410,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "中斷 ChatGPT 連線"
-          }
-        }
-      }
-    },
-    "新版用不了、快捷键不灵时点这里：快捷键恢复默认，删掉旧版留下的设置，重开按键监听。常用词、AI 服务和 Key、输入语言、说话风格都不动。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "If the new version doesn't work or shortcuts stop responding, click here: shortcuts go back to the defaults, settings left by old versions are removed and the key listener restarts. Your words, AI service and key, input languages and writing style stay as they are."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新しいバージョンが動かない・ショートカットが効かないときはここをクリック：ショートカットを初期設定に戻し、古いバージョンの設定を削除し、キー監視を再起動します。登録した単語、AI サービスとキー、入力言語、話し方はそのままです。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新版用不了、快捷键不灵时点这里：快捷键恢复默认，删掉旧版留下的设置，重开按键监听。常用词、AI 服务和 Key、输入语言、说话风格都不动。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "新版用不了、快捷鍵不靈時點這裡：快捷鍵恢復預設，刪掉舊版留下的設定，重開按鍵監聽。常用詞、AI 服務和 Key、輸入語言、說話風格都不動。"
           }
         }
       }
@@ -5014,34 +4706,6 @@
         }
       }
     },
-    "翻译、润色快捷键恢复默认": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Translate and polish shortcuts reset to defaults"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "翻訳・推敲のショートカットを初期設定に戻しました"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "翻译、润色快捷键恢复默认"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "翻譯、潤色快捷鍵恢復預設"
-          }
-        }
-      }
-    },
     "翻译不了": {
       "localizations": {
         "en": {
@@ -5570,7 +5234,7 @@
         }
       }
     },
-    "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「自由输入法 Typefly」": {
+    "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「Typefly」": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -5587,18 +5251,18 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「自由输入法 Typefly」"
+            "value": "要语音识别权限：系统设置 › 隐私与安全性 › 语音识别，打开「Typefly」"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "要語音辨識權限：系統設定 › 隱私權與安全性 › 語音辨識，打開「自由輸入法 Typefly」"
+            "value": "要語音辨識權限：系統設定 › 隱私權與安全性 › 語音辨識，打開「Typefly」"
           }
         }
       }
     },
-    "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「自由输入法 Typefly」": {
+    "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「Typefly」": {
       "localizations": {
         "en": {
           "stringUnit": {
@@ -5615,13 +5279,13 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「自由输入法 Typefly」"
+            "value": "要麦克风权限：系统设置 › 隐私与安全性 › 麦克风，打开「Typefly」"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "要麥克風權限：系統設定 › 隱私權與安全性 › 麥克風，打開「自由輸入法 Typefly」"
+            "value": "要麥克風權限：系統設定 › 隱私權與安全性 › 麥克風，打開「Typefly」"
           }
         }
       }
@@ -5846,34 +5510,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "譯成："
-          }
-        }
-      }
-    },
-    "译文框回到默认位置": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Translation card back in its default place"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "訳文カードを元の位置に戻しました"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "译文框回到默认位置"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "譯文框回到預設位置"
           }
         }
       }
@@ -6155,34 +5791,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "輸入文字，按 Return 完成"
-          }
-        }
-      }
-    },
-    "输入法马上重启：点一下输入框就是新版": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The input method is restarting: click a text field to use the new version"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "入力方法を再起動します：入力欄をクリックすると新しいバージョンになります"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "输入法马上重启：点一下输入框就是新版"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "輸入法馬上重啟：點一下輸入框就是新版"
           }
         }
       }
@@ -6687,62 +6295,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "選中外文連按兩下 ⌘C：看中文意思\n⌃⌥A（能改）：截圖 · 畫框、箭頭、馬賽克、擷取文字、翻譯、釘在螢幕上、儲存\n⌃1、⌃2…（每種語言旁邊的鍵）：把打的這句（或剛上屏的、選中的字）譯成它 · 選中字連按兩下 Control：譯成鍵號最小的另一種語言 · ⌃`：潤色\nTab / ⇧Tab：候選往後 / 往前選一個（日文就是選預測候選）· `：把這句做成表情包\n單按 Shift：輪流換打開的輸入語言 · ⇧+字母：這個詞打字母（iPhone）· 回車：字母原樣上屏 · Esc：清掉正在打的字母\n日文：空格 分段轉換 · ←→ 換一段 · ⇧←→ 這段長短 · 回車 上屏 · F6 平假名 · F7 F8 片假名 · F9 F10 字母"
-          }
-        }
-      }
-    },
-    "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「自由输入法 Typefly」。已经开着也不行时，先删掉它再加一次（装新版后系统有时还认旧的）。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Translating selected text with a shortcut and replying to a selection don't work yet: turn on “Typefly” in System Settings › Privacy & Security › Accessibility. If it is already on and still doesn't work, remove it and add it again (after an update macOS sometimes still remembers the old copy)."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択したテキストのショートカット翻訳と返信が使えません：システム設定 › プライバシーとセキュリティ › アクセシビリティで「Typefly」をオンにしてください。オンなのに使えないときは、一度削除してから追加し直してください（更新後、古いものを覚えていることがあります）。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「自由输入法 Typefly」。已经开着也不行时，先删掉它再加一次（装新版后系统有时还认旧的）。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選取文字按快捷鍵翻譯、選取回覆用不了：要在系統設定 › 隱私權與安全性 › 輔助使用裡打開「自由輸入法 Typefly」。已經開著也不行時，先刪掉它再加一次（裝新版後系統有時還認舊的）。"
-          }
-        }
-      }
-    },
-    "选中文字按快捷键翻译的按键监听没开起来。点「一键修复」重开。": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "The key listener for translating selected text isn't running. Click “Fix it” to restart it."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選択テキスト翻訳のキー監視が動いていません。「ワンクリック修復」で再起動します。"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "选中文字按快捷键翻译的按键监听没开起来。点「一键修复」重开。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "選取文字按快捷鍵翻譯的按鍵監聽沒開起來。點「一鍵修復」重開。"
           }
         }
       }
@@ -7444,6 +6996,174 @@
           "stringUnit": {
             "state": "translated",
             "value": "按住說話要先在「系統設定 › 隱私權與安全性 › 輔助使用」裡打開自由輸入法 Typefly，才認得出按住和放開（沒打開時只能用單個修飾鍵，有的 App 裡沒反應）。"
+          }
+        }
+      }
+    },
+    "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「Typefly」。打开后输入法会自己重启，再按一次截图键就行。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In System Settings › Privacy & Security › Screen & System Audio Recording, turn on “Typefly”. The input method then restarts by itself; press the screenshot key again.\nThe screen is captured only when you press the screenshot key; shots are not stored or uploaded unless you click Save."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「システム設定 › プライバシーとセキュリティ › 画面とシステムオーディオ録音」で「Typefly」をオンにしてください。オンにすると入力方式が自動で再起動するので、もう一度スクリーンショットのキーを押してください。\n画面を撮るのはスクリーンショットのキーを押したときだけです。撮った画像は保存も送信もしません（「保存」を押したときだけ選んだフォルダに書き込みます）。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「Typefly」。打开后输入法会自己重启，再按一次截图键就行。\n只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在「系統設定 › 隱私權與安全性 › 螢幕與系統錄音」裡打開「Typefly」。打開後輸入法會自己重新啟動，再按一次截圖鍵就行。\n只在按截圖鍵時拍一次螢幕，截下來的圖不存、不上傳；點「儲存」才寫進你選的資料夾。"
+          }
+        }
+      }
+    },
+    "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「Typefly」。没有开关、页面叫「系统与App保护覆盖」的，点「+」加「Typefly」，再选「覆盖系统保护」。已经开着也不行时，点「去打开」，会清掉旧版留下的那条，再打开一次就好。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Translating selected text and replying to a selection don’t work yet: turn on “Typefly” in System Settings › Privacy & Security › Accessibility. If that page is called “System & App Protection Override”, click +, add “Typefly”, then choose “Override System Protections”. If it’s already on, click “Open” to clear the entry left by an older version, then turn it on again."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択した文字の翻訳と返信が使えません。「システム設定 › プライバシーとセキュリティ › アクセシビリティ」で「Typefly」をオンにしてください。ページ名が「システムとアプリの保護の上書き」の場合は、「+」で「Typefly」を追加し、「システム保護を上書き」を選んでください。すでにオンなのに使えないときは「開く」を押すと古いバージョンの項目が消えるので、もう一度オンにしてください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「Typefly」。没有开关、页面叫「系统与App保护覆盖」的，点「+」加「Typefly」，再选「覆盖系统保护」。已经开着也不行时，点「去打开」，会清掉旧版留下的那条，再打开一次就好。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取文字按快捷鍵翻譯、選取回覆用不了：要在系統設定 › 隱私權與安全性 › 輔助使用裡打開「Typefly」。沒有開關、頁面叫「覆蓋系統與App防護」的，點「+」加入「Typefly」，再選「覆蓋系統防護」。已經開著也不行時，點「去打開」，會清掉舊版留下的那條，再打開一次就好。"
+          }
+        }
+      }
+    },
+    "已经装了新版 %@，现在还在用旧版 %@。重启输入法就换成新版。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ is installed, but %@ is still running. Restart the input method to switch."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新しいバージョン %@ をインストール済みですが、まだ %@ が動いています。入力方式を再起動すると切り替わります。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已经装了新版 %@，现在还在用旧版 %@。重启输入法就换成新版。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已經裝了新版 %@，現在還在用舊版 %@。重新啟動輸入法就換成新版。"
+          }
+        }
+      }
+    },
+    "选中文字按快捷键翻译的按键监听没开起来，请重启电脑。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The key listener for translating selected text couldn’t start. Please restart your Mac."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択した文字を翻訳するキーの監視を開始できません。Mac を再起動してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选中文字按快捷键翻译的按键监听没开起来，请重启电脑。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選取文字按快捷鍵翻譯的按鍵監聽沒開起來，請重新啟動電腦。"
+          }
+        }
+      }
+    },
+    "重启输入法": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart Input Method"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "入力方式を再起動"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重启输入法"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新啟動輸入法"
+          }
+        }
+      }
+    },
+    "帮助": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ヘルプ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "帮助"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "說明"
           }
         }
       }

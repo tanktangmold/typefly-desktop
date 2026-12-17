@@ -77,4 +77,5 @@ rm -f $DMG
 hdiutil create -volname "Typefly $VERSION" -srcfolder $STAGE -fs HFS+ -format UDZO -ov $DMG >/dev/null
 (cd release && shasum -a 256 Typefly-Mac-$VERSION.dmg > Typefly-Mac-$VERSION.dmg.sha256)
 cat release/Typefly-Mac-$VERSION.dmg.sha256
+find "$PWD/release" -name "Typefly*.app" -prune | while read -r a; do /System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister -u "$a" >/dev/null 2>&1 || true; done   # 见 build.sh 最后
 echo "done $DMG"

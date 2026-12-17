@@ -60,6 +60,9 @@ enum Extensions {
             reply(["ok": false, "error": "failed", "message": "bad request"])
             return
         }
+        let wantsLines = req["lines"] as? Bool == true
+        let wantsModels = req["models"] as? Bool == true
+        let model = req["model"] as? String ?? ""
         // 向导的「上网查」：[{"type": "web_search"}]（API 2 起）
         let tools = req["tools"] as? [[String: Any]]
         Access.unlocked = true
@@ -67,6 +70,34 @@ enum Extensions {
         Task.detached {
             defer { finished.signal() }
             do {
+                // 选了哪个 AI 服务、订阅里有哪些模型（只有名字）：向导挑快的那个
+                if wantsModels {
+                    let settings = SettingsStore.shared
+                    let list = settings.provider == .chatgpt ? try await ChatGPTClient.models().map(\.id) : []
+                    reply(["ok": true, "answer": ["models": list, "current": settings.chatgptModel, "chatgpt": settings.provider == .chatgpt]])
+                    return
+                }
+                // 连着做：AI 写完一行就交一行 {"line": "…"}，最后照旧一个 {"ok": true, …}（API 3 起）
+                if wantsLines {
+                    var sent = 0
+                    func pass(_ text: String, end: Bool) {
+                        var all = text.components(separatedBy: "\n")
+                        if !end { all.removeLast() }   // 最后一行还没写完
+                        while sent < all.count {
+                            let line = all[sent].trimmingCharacters(in: .whitespaces)
+                            sent += 1
+                            guard !line.isEmpty, var data = try? JSONSerialization.data(withJSONObject: ["line": line]) else { continue }
+                            data.append(0x0A)
+                            FileHandle.standardOutput.write(data)
+                        }
+                    }
+                    let text = try await Translator().lines(system: system, user: user, image: image, model: model) { pass($0, end: false) }
+                    await MainActor.run { pass(text, end: true) }
+                    var out: [String: Any] = ["ok": true, "answer": [String: Any]()]
+                    if let usage = AIUsage.last { out["usage"] = usage }
+                    reply(out)
+                    return
+                }
                 let answer = try await Translator().look(system: system, user: user, image: image, schema: schema, tools: tools)
                 // 用量（token 数，不含任何文字）一起交回去：向导按步骤、按任务算花了多少
                 var out: [String: Any] = ["ok": true, "answer": answer]
@@ -82,7 +113,8 @@ enum Extensions {
                 reply(["ok": false, "error": "failed", "message": (error as? LocalizedError)?.errorDescription ?? error.localizedDescription])
             }
         }
-        finished.wait()
+        // 主线程不能堵死：边写边交的那几行在主线程上写
+        while finished.wait(timeout: .now()) != .success { RunLoop.main.run(mode: .default, before: Date(timeIntervalSinceNow: 0.01)) }
     }
 
     /// 启动这个进程的是不是屏幕向导：和输入法同一个开发者（Team ID）签名，标识是 com.tank.Typefly.Guide

@@ -1,14 +1,13 @@
 import AppKit
 import ApplicationServices
 
-/// 升级清理、装完检查、一键修复。
+/// 升级清理、装完检查。
 /// 用户 12-15：「升级时……强制删除可能会有冲突、导致我没办法使用新版本的旧东西」。
 ///
 /// - 升级清理：删掉的功能留下的设置，统一记在 `obsolete` 这一张表里。每次换了版本，第一次启动时全部删一遍（删过的再删也没事）。
 ///   以后删一个功能：把它存的设置名加一行，别的地方不用另写。
 /// - 装完检查：`problems()` 只看几样会让新版用不了的事，有问题时设置面板最上面写出来，输入法菜单第一行提示；没问题什么都不显示。
-/// - 一键修复：快捷键恢复默认、删旧设置、忘掉框的位置、重开按键监听；还在跑旧版就重启输入法。
-///   不动：常用词、AI 服务和 Key、打开的输入语言、说话风格、用量。
+/// - 「一键修复」1.0.91 删了（用户 12-18：一点就卡、没有修复作用）：旧设置启动时自动清，按键监听自动重开，权限由 PermissionFix 处理。
 enum Upgrade {
     struct Obsolete {
         let since: String
@@ -69,11 +68,11 @@ enum Upgrade {
         var text: String {
             switch self {
             case .oldVersionRunning(let v):
-                return String(localized: "已经装了新版 \(v)，现在还在用旧版 \(AppInfo.version)。点「一键修复」换成新版。")
+                return String(localized: "已经装了新版 \(v)，现在还在用旧版 \(AppInfo.version)。重启输入法就换成新版。")
             case .noAccessibility:
-                return String(localized: "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「自由输入法 Typefly」。已经开着也不行时，先删掉它再加一次（装新版后系统有时还认旧的）。")
+                return String(localized: "选中文字按快捷键翻译、选中回复用不了：要在系统设置 › 隐私与安全性 › 辅助功能里打开「Typefly」。没有开关、页面叫「系统与App保护覆盖」的，点「+」加「Typefly」，再选「覆盖系统保护」。已经开着也不行时，点「去打开」，会清掉旧版留下的那条，再打开一次就好。")
             case .keyListenerOff:
-                return String(localized: "选中文字按快捷键翻译的按键监听没开起来。点「一键修复」重开。")
+                return String(localized: "选中文字按快捷键翻译的按键监听没开起来，请重启电脑。")
             case .duplicate(let path):
                 return String(localized: "还装着另一份输入法：\(path)。两份会抢，请删掉它，留下这一份。")
             }
@@ -91,7 +90,8 @@ enum Upgrade {
         if !SelectionTranslator.trusted {
             list.append(.noAccessibility)
         } else if isInputMethodProcess, !SelectionShortcut.shared.isRunning {
-            list.append(.keyListenerOff)
+            SelectionShortcut.shared.start()   // 先自己开，开不了才说
+            if !SelectionShortcut.shared.isRunning { list.append(.keyListenerOff) }
         }
         list += duplicates().map { .duplicate(path: $0) }
         return list
@@ -126,31 +126,5 @@ enum Upgrade {
             }
         }
         return found
-    }
-
-    // MARK: - 一键修复
-
-    /// 修了什么（显示给用户）。needsRestart = 要重启输入法换成新版
-    @MainActor static func repair() -> (done: [String], needsRestart: Bool) {
-        var done: [String] = []
-        Shortcuts.reset()
-        done.append(String(localized: "翻译、润色快捷键恢复默认"))
-        let removed = removeObsolete()
-        done.append(String(localized: "删掉旧版留下的设置 \(removed) 个"))
-        BubblePanel.forgetPosition()
-        done.append(String(localized: "译文框回到默认位置"))
-        if SelectionTranslator.trusted {
-            if isInputMethodProcess { SelectionShortcut.shared.restart() }
-            if isInputMethodProcess {
-                done.append(SelectionShortcut.shared.isRunning ? String(localized: "按键监听已重开") : String(localized: "按键监听还是开不起来，请重启电脑"))
-            }
-        } else {
-            SelectionTranslator.askForPermission()
-            done.append(String(localized: "打开了辅助功能设置，请打开「自由输入法 Typefly」"))
-        }
-        let old = isInputMethodProcess && (installedVersion().map { $0 != AppInfo.version } ?? false)
-        if old { done.append(String(localized: "输入法马上重启：点一下输入框就是新版")) }
-        DebugLog.write("一键修复：删旧设置 \(removed) 个，重启 \(old)")
-        return (done, old)
     }
 }

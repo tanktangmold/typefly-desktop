@@ -143,9 +143,6 @@ struct Translator {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { throw TranslateError.emptyText }
         if !ignoresTrial { try Self.checkAccess() }
-        #if DEBUG
-        if let demo = await Demo.translation(of: trimmed, to: target.code) { return demo }
-        #endif
         // 没选 AI 服务（或 AI 服务没填好）时用 iPhone 自带翻译：不发给任何服务商，不用同意
         if settings.usesAppleTranslation {
             return try await AppleTranslation.translate(trimmed, from: source, to: target.code)
@@ -186,6 +183,9 @@ struct Translator {
         let trimmed = text.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !trimmed.isEmpty else { throw TranslateError.emptyText }
         try Self.checkAccess()
+        #if DEBUG
+        if let demo = await Demo.translation(of: trimmed, to: native.code) { return demo }   // 拍视频：演示数据里写好的回译
+        #endif
         if settings.usesAppleTranslation || settings.provider == .apple {
             return try await AppleTranslation.translate(trimmed, from: source, to: native.code)
         }
@@ -572,6 +572,23 @@ struct Translator {
         }
         guard let obj = Self.parseJSONObject(raw) else { throw TranslateError.badResponse }
         return obj
+    }
+
+    /// 屏幕向导连着做的时候用（Mac 的 --ext-ai，"lines": true）：AI 一行写一个动作，边写边交出去，不等整段写完。
+    /// model 空的就用设置里选的那个；少想（quick），图片和说明同 look
+    func lines(system: String, user: String, image: Data, model: String = "", progress: ChatGPTClient.Progress? = nil) async throws -> String {
+        let images = image.isEmpty ? [] : [image]
+        try Self.checkAccess()
+        guard settings.isConfigured, !settings.usesAppleTranslation, settings.provider != .apple else { throw TranslateError.notConfigured }
+        guard settings.aiConsent else { throw TranslateError.needsConsent }
+        switch settings.provider {
+        case .claude: return try await callClaude(system: system, user: user, schema: nil, images: images)
+        case .chatgpt:
+            return try await ChatGPTClient.complete(model: model.isEmpty ? settings.chatgptModel : model, instructions: system, input: user,
+                                                    images: images, quick: true, progress: progress)
+        case .openAICompatible: return try await callOpenAICompatible(system: system, user: user, images: images)
+        case .apple: throw TranslateError.notConfigured
+        }
     }
 
     /// 能不能把图片交给 AI 服务看（选了 AI 服务并同意过；只用 iPhone 自带翻译时不行）

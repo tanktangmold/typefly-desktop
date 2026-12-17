@@ -26,7 +26,7 @@ final class ScreenshotHotKey {
 
     static let changedNote = Notification.Name("com.typefly.screenshotKeyChanged")
 
-    /// 按设置里的键注册（改了键、一键修复后再调一次）。
+    /// 按设置里的键注册（改了键后再调一次）。
     /// 只有输入法进程拿这个键；从「设置」App 打开的设置面板改了键，通知输入法进程重新注册
     @discardableResult func register() -> OSStatus {
         guard Upgrade.isInputMethodProcess || CommandLine.arguments.contains("--screenshot-selftest") else {
@@ -178,14 +178,31 @@ final class Screenshot {
         let d = UserDefaults.standard
         let asked = d.bool(forKey: "screenshotAskedPermission")
         d.set(true, forKey: "screenshotAskedPermission")
-        // 第一次：系统弹框（用户自己点）；以后系统不再弹，打开「系统设置」那一页
-        if !asked { CGRequestScreenCaptureAccess() } else if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture") {
+        starting = true
+        Task.detached {
+            // 开关已经打开、只是这个进程启动得早：重启一下接着截
+            if PermissionFix.screenGrantedForNewProcess() {
+                await MainActor.run { PermissionFix.restart(thenScreenshot: true) }
+                return
+            }
+            // 问过还是没有：系统里那条可能认的是旧版，删掉再按这一版申请
+            if asked { PermissionFix.resetEntry("ScreenCapture") }
+            await MainActor.run { self.requestPermission(asked: asked) }
+        }
+    }
+
+    private func requestPermission(asked: Bool) {
+        starting = false
+        DebugLog.write("截图：没有屏幕录制权限（问过 \(asked)），重新申请")
+        CGRequestScreenCaptureAccess()
+        if asked, let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture") {
             NSWorkspace.shared.open(url)
         }
         BubblePanel.shared.show(title: String(localized: "截图要先打开屏幕录制权限"), text: String(localized: """
-        在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「自由输入法 Typefly」，系统让退出重开时点「退出并重新打开」（输入法会自己重新启动）。
+        在「系统设置 › 隐私与安全性 › 屏幕与系统录音」里打开「Typefly」。打开后输入法会自己重启，再按一次截图键就行。
         只在按截图键时拍一次屏幕，截下来的图不存、不上传；点「保存」才写进你选的文件夹。
         """), near: NSRect(origin: NSEvent.mouseLocation, size: .zero), seconds: 14)
+        PermissionFix.restartWhenScreenGranted()
     }
 
     // MARK: 拷贝、保存、钉住
