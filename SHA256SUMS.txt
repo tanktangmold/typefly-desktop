@@ -1,2 +1,2 @@
 2195bd3c14a68a81f42c7fddaaabf2afb86c04bde1fe9ee8653dcdfec72b70d6  Typefly-Mac-1.0.88.dmg
-045cb08356b01488e0dc3f757077d4b0e2f81dfdf13f165c1eaacec091734a71  Typefly-Windows-0.9.11-Setup.exe
+729e1ba96163e75884562ad1e2b1e334e2bd8e3610fe715f0f27fea4338f10f3  Typefly-Windows-0.9.12-Setup.exe

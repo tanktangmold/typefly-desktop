@@ -12,6 +12,7 @@ ManifestDPIAware true
 !include "MUI2.nsh"
 !include "x64.nsh"
 !include "LogicLib.nsh"
+!include "WinVer.nsh"
 
 !ifndef VERSION
   !error "要传 -DVERSION=x.y.z"
@@ -65,22 +66,29 @@ LangString FinishText ${LANG_TRADCHINESE} "已裝好 自由輸入法 Typefly ${V
 LangString FinishText ${LANG_JAPANESE} "Typefly ${VERSION} をインストールしました。$\r$\n$\r$\nキーボードをまだ追加していない場合は、開いた「言語と地域」で「中国語 (簡体字、中国)」› 言語のオプション › キーボードの追加 › Typefly を追加してください（中国語を追加していない場合は、先に追加します）。$\r$\n$\r$\nタスクバー右下の青い「中」が Typefly です。右クリックで設定を開けます（タイトル横に ${VERSION}）。アンインストール：設定 › アプリ › インストールされているアプリ › Typefly。"
 LangString FinishText ${LANG_ENGLISH} "Typefly ${VERSION} is installed.$\r$\n$\r$\nIf you haven't added the keyboard yet, in the Language & region page that just opened: Chinese (Simplified, China) › Language options › Add a keyboard › Typefly (add Chinese (Simplified) first if it isn't listed).$\r$\n$\r$\nThe blue 中 in the taskbar is Typefly; right-click it for Settings (the title shows ${VERSION}). To uninstall: Settings › Apps › Installed apps › Typefly."
 
-LangString Not64 ${LANG_SIMPCHINESE} "自由输入法 Typefly 只支持 64 位 Windows 10 / 11。"
-LangString Not64 ${LANG_TRADCHINESE} "自由輸入法 Typefly 只支援 64 位元 Windows 10 / 11。"
-LangString Not64 ${LANG_JAPANESE} "Typefly は 64 ビット版 Windows 10 / 11 専用です。"
-LangString Not64 ${LANG_ENGLISH} "Typefly needs 64-bit Windows 10 or 11."
-LangString Failed ${LANG_SIMPCHINESE} "没装好。上面的详细信息里写着原因，可以截图发给我们。"
-LangString Failed ${LANG_TRADCHINESE} "沒裝好。上面的詳細資訊裡寫著原因，可以截圖傳給我們。"
-LangString Failed ${LANG_JAPANESE} "インストールできませんでした。上の詳細に理由が出ています。スクリーンショットを送ってください。"
-LangString Failed ${LANG_ENGLISH} "Installation failed. The details above show why; please send us a screenshot."
+LangString Not64 ${LANG_SIMPCHINESE} "自由输入法 Typefly 只支持 64 位（x64）Windows 10 / 11，不支持 ARM 版。"
+LangString Not64 ${LANG_TRADCHINESE} "自由輸入法 Typefly 只支援 64 位元（x64）Windows 10 / 11，不支援 ARM 版。"
+LangString Not64 ${LANG_JAPANESE} "Typefly は 64 ビット (x64) 版 Windows 10 / 11 専用です。ARM 版には対応していません。"
+LangString Not64 ${LANG_ENGLISH} "Typefly needs 64-bit (x64) Windows 10 or 11. Windows on ARM is not supported."
+LangString Failed ${LANG_SIMPCHINESE} "没装好，原来的版本没有动。上面的详细信息里写着日志文件在哪，可以把它发给我们。"
+LangString UnFailed ${LANG_SIMPCHINESE} "没卸载干净，可以再试一次。上面的详细信息里写着日志文件在哪。"
+LangString Failed ${LANG_TRADCHINESE} "沒裝好，原來的版本沒有動。上面的詳細資訊裡寫著記錄檔在哪，可以把它傳給我們。"
+LangString UnFailed ${LANG_TRADCHINESE} "沒解除安裝完成，可以再試一次。上面的詳細資訊裡寫著記錄檔在哪。"
+LangString Failed ${LANG_JAPANESE} "インストールできませんでした（以前のバージョンはそのままです）。上の詳細にログファイルの場所が出ています。そのファイルを送ってください。"
+LangString UnFailed ${LANG_JAPANESE} "アンインストールできませんでした。もう一度お試しください。上の詳細にログファイルの場所が出ています。"
+LangString Failed ${LANG_ENGLISH} "Installation failed; your previous version was kept. The details above show where the log file is. Please send it to us."
+LangString UnFailed ${LANG_ENGLISH} "Uninstall failed; please try again. The details above show where the log file is."
 
 !define UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\Typefly"
 ; 64 位 PowerShell（安装程序本身是 32 位：直接用 System32 会被换成 32 位的那份，注册表、Program Files 都会错位）
 !define PS '"$WINDIR\Sysnative\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -ExecutionPolicy Bypass -File'
 
 Function .onInit
+  ; ARM 版 Windows 也算「64 位」，但里面的程序载入不了 x64 的输入法：不装
   ${IfNot} ${RunningX64}
-    MessageBox MB_ICONSTOP "$(Not64)"
+  ${OrIf} ${IsNativeARM64}
+  ${OrIfNot} ${AtLeastWin10}
+    MessageBox MB_ICONSTOP "$(Not64)" /SD IDOK
     Abort
   ${EndIf}
   SetRegView 64
@@ -91,13 +99,19 @@ Function un.onInit
 FunctionEnd
 
 Section "Typefly"
+  InitPluginsDir   ; 静默安装（/S）没有界面，不先建的话 $PLUGINSDIR 是空的，文件会解到 C:\pkg
   SetOutPath "$PLUGINSDIR\pkg"
   File /r "${PKG}/files/*.*"
   DetailPrint "install.ps1 -Installer"
-  nsExec::ExecToLog '${PS} "$PLUGINSDIR\pkg\install.ps1" -Installer'
+  StrCpy $1 ""
+  ${If} ${Silent}
+    StrCpy $1 " -SilentSetup"   ; 静默安装：装完不打开设置
+  ${EndIf}
+  nsExec::ExecToLog '${PS} "$PLUGINSDIR\pkg\install.ps1" -Installer$1'
   Pop $0
   ${If} $0 != 0
-    MessageBox MB_ICONSTOP "$(Failed)"
+    MessageBox MB_ICONSTOP "$(Failed)" /SD IDOK
+    SetErrorLevel 2
     SetOutPath "$TEMP"
     Abort
   ${EndIf}
@@ -119,7 +133,18 @@ SectionEnd
 Section "Uninstall"
   nsExec::ExecToLog '${PS} "$INSTDIR\uninstall.ps1" -Installer'
   Pop $0
+  ${If} $0 != 0
+    ; 没卸好：卸载入口留着，能再试一次
+    MessageBox MB_ICONSTOP "$(UnFailed)" /SD IDOK
+    SetErrorLevel 2
+    Abort
+  ${EndIf}
   DeleteRegKey HKLM "${UNINST_KEY}"
+  ; 还被开着的程序占用的，重启时由 Windows 删掉
+  Delete /REBOOTOK "$INSTDIR\TypeflyIME64.dll"
+  Delete /REBOOTOK "$INSTDIR\TypeflyIME32.dll"
+  Delete /REBOOTOK "$INSTDIR\*.old"
+  Delete "$INSTDIR\uninstall.ps1"
   Delete "$INSTDIR\Uninstall Typefly.exe"
   RMDir "$INSTDIR"
 SectionEnd

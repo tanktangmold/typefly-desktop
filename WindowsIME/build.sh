@@ -3,7 +3,8 @@
 #   ./build.sh          编译 64 位和 32 位输入法 DLL 和后台程序 Typefly.exe（~/.dotnet/dotnet），放到 build/Typefly-Windows-<版本>/，再压成 zip
 set -e
 cd "${0:A:h}"
-VERSION=0.9.11
+VERSION=0.9.12
+export LC_ALL=en_US.UTF-8   # 没有 UTF-8 环境时 makensis 读不了中文脚本（Bad text encoding）
 IFS=. read MAJ MIN PAT <<< "$VERSION"
 ROOT=..
 OUT=build
@@ -61,7 +62,11 @@ for f in $PKG/安装.cmd $PKG/卸载.cmd $PKG/诊断/*.cmd $PKG/使用说明.txt
   perl -pi -e 's/\r?\n/\r\n/' "$f"
 done
 for f in $PKG/files/install.ps1 $PKG/files/uninstall.ps1 $PKG/使用说明.txt; do
+  # 只能有一个 BOM：源文件自己带着时先去掉再加。到 0.9.11 为止 install.ps1 有两个，PowerShell 就不认 param，
+  # 安装程序传的 -Installer 丢了，装完在看不见的窗口里等人按回车
+  perl -0777 -pi -e 's/^(?:\xEF\xBB\xBF)+//' "$f"
   printf '\xEF\xBB\xBF' | cat - "$f" > "$f.tmp" && mv "$f.tmp" "$f"
+  [[ "$(head -c 6 "$f" | xxd -p)" != efbbbfefbbbf* ]] || { echo "两个 BOM：$f"; exit 1; }
 done
 # 用 Python 打 zip：中文文件名带 UTF-8 标记，Windows 解压不会乱码
 python3 - $OUT Typefly-Windows-$VERSION <<'PY'
