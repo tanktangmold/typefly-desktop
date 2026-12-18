@@ -1,17 +1,19 @@
-# 自由输入法 Typefly · 电脑版（Mac / Windows）
+# Typefly AI 电脑输入法（Mac / Windows）
 
-**自由输入法 Typefly 是一个带 AI 翻译的输入法：用你的母语打字，按一个键就译成外文上屏，和外国人交流无障碍。** 电脑版目前免费试用。
+**Typefly AI 电脑输入法（自由输入法 Typefly 的电脑版）是一个带 AI 翻译的输入法：用你的母语打字，按一个键就译成外文上屏，和外国人交流无障碍。** 电脑版目前免费试用。
 
 [English](#english) · [日本語](#日本語)
+
+> 想让 AI 替你在电脑上点按、办事？那是另一个工具 **[Typefly Desk（小飞）](https://github.com/tanktangmold/typefly-desk)**，和这个输入法是两个东西。
 
 ## 下载
 
 | 系统 | 安装包 | 要求 |
 |---|---|---|
-| Mac | [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg) | Apple 芯片（M 系列），macOS 26.4 以上 |
-| Windows | [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe) | 64 位 Windows 10 / 11 |
+| Mac | [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Mac-1.0.94.dmg) | Apple 芯片（M 系列），macOS 26.4 以上 |
+| Windows | [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe) | 64 位 Windows 10 / 11 |
 
-所有版本见 [Releases](https://github.com/tanktangmold/typefly-desktop/releases)。安装、权限、卸载请看 [安装说明](安装说明.md)。
+所有版本见 [Releases](https://github.com/tanktangmold/typefly-keyboard/releases)。安装、权限、卸载请看 [安装说明](安装说明.md)。
 
 **下载后先核对 SHA-256**，和 [SHA256SUMS.txt](SHA256SUMS.txt) 对得上再安装：
 
@@ -103,10 +105,12 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 
 ## English
 
-**Typefly is a keyboard with built-in AI translation: type in your own language, press one key, and it is translated before it is sent.** The desktop version is a free trial for now.
+> Looking for the assistant that clicks through apps for you? That is a separate tool: **[Typefly Desk](https://github.com/tanktangmold/typefly-desk)**.
 
-- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg). Needs Apple silicon and macOS 26.4 or later. Signed with Developer ID and notarized by Apple.
-- **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe). Needs 64-bit Windows 10/11. Not code-signed yet: at the SmartScreen warning, choose More info › Run anyway.
+**Typefly AI Keyboard for Mac & Windows is a keyboard with built-in AI translation: type in your own language, press one key, and it is translated before it is sent.** The desktop version is a free trial for now.
+
+- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Mac-1.0.94.dmg). Needs Apple silicon and macOS 26.4 or later. Signed with Developer ID and notarized by Apple.
+- **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe). Needs 64-bit Windows 10/11. Not code-signed yet: at the SmartScreen warning, choose More info › Run anyway.
 - Check the SHA-256 against [SHA256SUMS.txt](SHA256SUMS.txt) before installing.
 - Install, permissions and uninstall steps are in [安装说明.md](安装说明.md) (Chinese).
 - iPhone app: [Typefly on the App Store](https://apps.apple.com/app/id6838579900).
@@ -123,8 +127,8 @@ Mac 版用 Developer ID 签名并经苹果公证。Windows 版暂时没有代码
 
 **Typefly は AI 翻訳つきの入力方式です。母国語で入力し、キーを一つ押すと外国語に翻訳して入力されます。** デスクトップ版は現在無料でお試しいただけます。
 
-- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Mac-1.0.94.dmg)。Apple シリコン、macOS 26.4 以降が必要です。Developer ID で署名し、Apple の公証を受けています。
-- **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-desktop/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe)。64 ビット版 Windows 10/11 が必要です。まだコード署名がないため、SmartScreen の警告では「詳細情報 › 実行」を選んでください。
+- **Mac**: [Typefly-Mac-1.0.94.dmg](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Mac-1.0.94.dmg)。Apple シリコン、macOS 26.4 以降が必要です。Developer ID で署名し、Apple の公証を受けています。
+- **Windows**: [Typefly-Windows-0.9.12-Setup.exe](https://github.com/tanktangmold/typefly-keyboard/releases/latest/download/Typefly-Windows-0.9.12-Setup.exe)。64 ビット版 Windows 10/11 が必要です。まだコード署名がないため、SmartScreen の警告では「詳細情報 › 実行」を選んでください。
 - インストールの前に、[SHA256SUMS.txt](SHA256SUMS.txt) と SHA-256 を照合してください。
 - iPhone 版: [App Store の Typefly](https://apps.apple.com/app/id6838579900)。
 - **ソースコードとライセンス**: このリポジトリはデスクトップ版のソースです（iPhone 版は含みません）。[PolyForm Noncommercial 1.0.0](LICENSE.md) に個人向けの追加許諾を付けています。個人は仕事を含めて無料で使え、非営利目的ならソースの閲覧・改変・ビルドもできます。販売・同梱、商用製品やサービスへのコード利用、企業での一括導入には商用ライセンスが必要です（tank.tang.mold@gmail.com）。
